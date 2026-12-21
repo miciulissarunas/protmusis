@@ -36,12 +36,12 @@
   .players-head{font-size:1.5vw;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:1vw}
   .players-head b{color:var(--text);font-size:2.2vw}
   .chips{display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;min-height:7vw;max-height:22vw;overflow:hidden;margin:0 -.4vw 2.5vw}
-  .chip{margin:.4vw;padding:.6vw 1.3vw;border-radius:5vw;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:1.6vw;animation:pop .35s ease-out}
+  .chip{margin:.4vw;padding:.6vw 1.3vw;border-radius:5vw;background:linear-gradient(180deg,#14234f,#0b1636);border:1px solid rgba(227,174,69,.55);font-weight:700;font-size:1.6vw;animation:pop .35s ease-out}
   .chip.off{opacity:.4}
   .chip.done{background:rgba(37,194,110,.18);border-color:rgba(37,194,110,.6)}
   .chip .pts{color:var(--gold);margin-left:.6vw}
   .hint{color:var(--muted);margin-top:1vw;font-size:1.3vw}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:2vw;padding:2.5vw;text-align:center}
+  .card{background:linear-gradient(180deg,#14234f,#0a1433);border:.3vw solid #e3ae45;box-shadow:0 0 0 .15vw #7a4f14,0 1.5vw 4vw rgba(0,0,0,.5);border-radius:2vw;padding:2.5vw;text-align:center}
   .join-title{font-size:2vw;font-weight:800;margin-bottom:1.2vw}
   #qr{width:19vw;height:19vw;border-radius:1vw;background:#fff;padding:.6vw;display:block;margin:0 auto}
   .join-or{color:var(--muted);margin-top:1.2vw;font-size:1.3vw}
@@ -73,29 +73,38 @@
   .qmedia .map{width:100%;height:100%;border-radius:1vw;overflow:hidden;box-shadow:0 1vw 3vw rgba(0,0,0,.45)}
   .qmedia .err{color:var(--muted)}
   #s-question.has-media .qbody{min-height:52vh}
-  #s-question.has-media .options{margin-top:1vw}
-  #s-question.has-media .opt{min-height:0;padding:1vw 1.4vw;flex-direction:row;align-items:center}
-  #s-question.has-media .opt .letter{width:2.6vw;height:2.6vw;font-size:1.4vw;margin:0 1vw 0 0;flex:0 0 2.6vw}
-  #s-question.has-media .otext{font-size:1.9vw}
-  #s-question.has-media .voters{margin:0 0 0 1vw}
   #s-question.has-media .qstatus{margin-top:1vw}
   .pin{width:28px;height:28px;border-radius:50%;background:#e2474b;border:4px solid #fff;box-shadow:0 0 0 0 rgba(226,71,75,.7);animation:ping 1.4s infinite}
   @keyframes ping{0%{box-shadow:0 0 0 0 rgba(226,71,75,.7)}100%{box-shadow:0 0 0 26px rgba(226,71,75,0)}}
-  .options{display:grid;grid-template-columns:1fr 1fr 1fr;grid-gap:2vw;margin-top:1.5vw}
-  .opt{position:relative;border-radius:1.6vw;padding:1.8vw 1.8vw 1.6vw;min-height:12vw;display:flex;flex-direction:column;
-    background:var(--card);border:.25vw solid transparent;transition:all .4s ease}
-  .opt-0{background:linear-gradient(160deg,rgba(47,124,246,.35),rgba(47,124,246,.12));border-color:rgba(47,124,246,.7)}
-  .opt-1{background:linear-gradient(160deg,rgba(240,138,36,.35),rgba(240,138,36,.12));border-color:rgba(240,138,36,.7)}
-  .opt-2{background:linear-gradient(160deg,rgba(163,90,216,.35),rgba(163,90,216,.12));border-color:rgba(163,90,216,.7)}
-  .letter{display:inline-flex;align-items:center;justify-content:center;width:3.6vw;height:3.6vw;border-radius:50%;font-weight:900;font-size:2vw;margin-bottom:1vw;color:#fff}
-  .opt-0 .letter{background:var(--a)} .opt-1 .letter{background:var(--b)} .opt-2 .letter{background:var(--c)}
-  .otext{font-size:2.3vw;font-weight:700;line-height:1.2}
-  .opt.wrong{opacity:.28;transform:scale(.97)}
-  .opt.correct{background:linear-gradient(160deg,rgba(37,194,110,.55),rgba(37,194,110,.2));border-color:var(--ok);transform:scale(1.03);box-shadow:0 0 3vw rgba(37,194,110,.45)}
-  .opt.correct .letter{background:var(--ok)}
-  .opt .tick{position:absolute;top:1.2vw;right:1.4vw;font-size:3vw;font-weight:900;color:#fff}
-  .voters{display:flex;flex-wrap:wrap;margin:1vw -.25vw 0}
-  .voter{font-size:1.2vw;padding:.25vw .8vw;border-radius:3vw;background:rgba(0,0,0,.3);margin:.25vw}
+  /* Atsakymai: tamsiai mėlynas fonas su auksiniu rėmeliu ir nukirstais galais (kaip telefone) */
+  .options{display:flex;flex-direction:column;margin-top:1vw;padding-right:4vw}
+  .opt{--cut:2vw;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:6.4vw;
+    padding:1vw 9vw;margin-bottom:1.1vw;text-align:center;
+    background:linear-gradient(180deg,#fff1b8 0%,#e8b64a 22%,#a8701f 50%,#e3ae45 78%,#7a4f14 100%);
+    clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% 100%,var(--cut) 100%);
+    filter:drop-shadow(0 .4vw .6vw rgba(0,0,0,.5));transition:opacity .4s,filter .4s}
+  .opt::before{content:"";position:absolute;inset:.35vw .45vw;z-index:0;
+    background:linear-gradient(180deg,#14234f 0%,#0b1636 55%,#081029 100%);
+    clip-path:polygon(0 0,calc(100% - var(--cut) + .2vw) 0,100% 100%,calc(var(--cut) - .2vw) 100%);
+    box-shadow:inset 0 .2vw 0 rgba(255,255,255,.12);transition:background .4s}
+  .opt > *{position:relative;z-index:1}
+  .opt-1{margin-left:2vw;margin-right:-2vw}
+  .opt-2{margin-left:4vw;margin-right:-4vw}
+  .opt .letter{position:absolute;left:4vw;top:50%;transform:translateY(-50%);font-weight:900;font-size:2vw;color:var(--gold)}
+  .otext{font-size:2.6vw;font-weight:800;letter-spacing:.05em;text-transform:uppercase;line-height:1.15;color:#fff}
+  .opt.wrong{opacity:.3}
+  .opt.correct{filter:drop-shadow(0 0 1.4vw rgba(37,194,110,.75))}
+  .opt.correct::before{background:linear-gradient(180deg,#22a862 0%,#137d44 55%,#0b5a30 100%)}
+  .opt.correct .letter{color:#fff}
+  .opt .tick{position:absolute;right:4.6vw;top:50%;transform:translateY(-50%);font-size:2.6vw;font-weight:900;color:#fff}
+  .voters{display:flex;flex-wrap:wrap;justify-content:center;margin-top:.4vw}
+  .voter{font-size:1.1vw;padding:.15vw .7vw;border-radius:3vw;background:rgba(0,0,0,.35);margin:.2vw;letter-spacing:0;text-transform:none}
+  /* Su paveikslu ar žemėlapiu – atsakymai kompaktiškai į tris stulpelius */
+  #s-question.has-media .options{display:grid;grid-template-columns:1fr 1fr 1fr;grid-gap:1.5vw;padding-right:0;margin-top:1vw}
+  #s-question.has-media .opt{--cut:1.4vw;margin:0;min-height:5.4vw;padding:.8vw 3.6vw}
+  #s-question.has-media .opt .letter{left:2.3vw;font-size:1.5vw}
+  #s-question.has-media .otext{font-size:1.75vw}
+  #s-question.has-media .opt .tick{right:2.5vw;font-size:2vw}
   .qstatus{margin-top:1.8vw;display:flex;flex-wrap:wrap;justify-content:center;min-height:3.4vw}
   .qstatus .chip{font-size:1.3vw;padding:.45vw 1vw}
   .banner{font-size:1.9vw;font-weight:800;color:var(--gold);text-align:center;width:100%;margin-bottom:.6vw}
@@ -105,7 +114,7 @@
   .screen-title{font-size:3.2vw;font-weight:900;text-align:center;margin-bottom:2.5vw}
   .screen-title small{display:block;font-size:1.5vw;color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.6vw}
   .board{width:70vw;margin:0 auto}
-  .row{display:flex;align-items:center;padding:1vw 1.8vw;margin-bottom:.8vw;border-radius:1.2vw;background:var(--card);border:1px solid var(--line);
+  .row{display:flex;align-items:center;padding:1vw 1.8vw;margin-bottom:.8vw;border-radius:1.2vw;background:linear-gradient(180deg,#14234f,#0b1636);border:1px solid rgba(227,174,69,.55);
     font-size:2vw;animation:slide .45s ease-out both}
   .row.top1{background:linear-gradient(90deg,rgba(246,196,69,.35),rgba(246,196,69,.08));border-color:rgba(246,196,69,.7)}
   .row .rk{width:4vw;font-weight:900;color:var(--muted)}

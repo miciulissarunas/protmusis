@@ -28,7 +28,7 @@ Telefonams:  http://192.168.1.23:3000/play
 - Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★). 20 klausimų žaidime: 2×★, 2×★★, 3×★★★, 5×★★★★ ir 8×★★★★★, nuo lengviausių iki sunkiausių.
 - Lentelėse rodomi taškai ir kiek klausimų iš kiek žaidėjas atsakė teisingai.
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
-- Bazėje yra per 900 klausimų, tarp jų – su paveikslais (atpažink paveikslą ar dailininką), šalių vėliavomis ir Vilniaus žemėlapiu. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
+- Bazėje yra per 1200 klausimų, tarp jų – su paveikslais (atpažink paveikslą ar dailininką), šalių vėliavomis ir Vilniaus žemėlapiu. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
 - Klausimai nesikartoja iš žaidimo į žaidimą, net ir perkrovus TV ar serverį, kol neišnaudojami visi to lygio klausimai. Panaudoti klausimai saugomi faile ~/.protmusis/used.json (kelią galima pakeisti kintamuoju DATA_DIR) ir TV naršyklėje.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 

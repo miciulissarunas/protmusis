@@ -1,0 +1,303 @@
+# lygis|kategorija|klausimas|teisingas|klaidingas|klaidingas[|media]
+1|Lietuva|Kuriame mieste yra Laisvės alėja?|Kaune|Vilniuje|Klaipėdoje
+1|Lietuva|Koks kurortas garsėja ilgu tiltu į jūrą ir Basanavičiaus gatve?|Palanga|Nida|Šventoji
+1|Lietuva|Kokia pagrindinė Vilniaus gatvė veda nuo Katedros aikštės į vakarus?|Gedimino prospektas|Laisvės alėja|Pilies gatvė
+1|Gamta|Kurio medžio vaisiai yra gilės?|Ąžuolo|Klevo|Liepos
+1|Gamta|Kuris gyvūnas miega kabodamas žemyn galva?|Šikšnosparnis|Pelėda|Voverė
+1|Gamta|Koks paukštis negali skristi ir gyvena Antarktidoje?|Pingvinas|Albatrosas|Kiras
+1|Mokslas|Kuri planeta yra trečia nuo Saulės?|Žemė|Marsas|Venera
+1|Mokslas|Kuo kvėpuoja žuvys?|Žiaunomis|Plaučiais|Oda
+1|Matematika|Kiek bus 100 padalinus iš 4?|25|20|40
+1|Matematika|Kiek minučių yra pusantros valandos?|90|80|100
+1|Maistas|Iš ko gaminami cepelinai?|Iš bulvių|Iš kvietinių miltų|Iš ryžių
+1|Maistas|Koks gėrimas gaminamas iš salyklo ir apynių?|Alus|Vynas|Sidras
+1|Maistas|Kokia daržovė yra pagrindinė barščių sudedamoji dalis?|Burokėliai|Moliūgai|Brokoliai
+1|Geografija|Kurioje šalyje yra Big Benas?|Jungtinėje Karalystėje|Airijoje|Kanadoje
+1|Geografija|Kurioje šalyje yra Venecija?|Italijoje|Kroatijoje|Graikijoje
+1|Geografija|Kurioje šalyje yra Holivudas?|JAV|Kanadoje|Jungtinėje Karalystėje
+1|Geografija|Kuriame žemyne yra Indija?|Azijoje|Afrikoje|Okeanijoje
+1|Technologijos|Ką reiškia santrumpa „DI“?|Dirbtinis intelektas|Duomenų internetas|Dvejetainė informacija
+1|Kalba|Kaip ispaniškai pasakyti „ačiū“?|Gracias|Merci|Grazie
+1|Kalba|Kaip prancūziškai pasakyti „labas“?|Bonjour|Hola|Hallo
+2|Lietuva|Kaip vadinasi Vilniaus senamiesčio vartai su stebuklinguoju Dievo Motinos paveikslu?|Aušros vartai|Trakų vartai|Rūdninkų vartai
+2|Lietuva|Kurioje Lietuvos vietovėje yra Raganų kalnas su medinėmis skulptūromis?|Juodkrantėje|Nidoje|Palangoje
+2|Lietuva|Kurią dieną švenčiama Valstybės (karaliaus Mindaugo karūnavimo) diena?|Liepos 6-ąją|Birželio 24-ąją|Rugsėjo 8-ąją
+2|Lietuva|Kuriame mieste yra „Žalgirio“ arena?|Kaune|Vilniuje|Panevėžyje
+2|Lietuva|Kuris Lietuvos nacionalinis parkas yra pajūryje?|Kuršių nerijos|Žemaitijos|Aukštaitijos
+2|Lietuva|Kaip vadinamas Lietuvos didžiausias elninis žvėris?|Briedis|Taurusis elnias|Stirna
+2|Istorija|Kas buvo Kleopatra?|Egipto valdovė|Romos imperatorienė|Graikų poetė
+2|Istorija|Kuri šalis 1941 m. užpuolė Perl Harborą?|Japonija|Vokietija|Italija
+2|Istorija|Kas buvo Markas Polas?|Venecijos keliautojas|Ispanijos karalius|Portugalų jūrininkas
+2|Istorija|Kokiai epochai priklauso Leonardas da Vinčis?|Renesansui|Barokui|Romantizmui
+2|Sportas|Kokioje sporto šakoje vartojamas terminas „ofsaidas“?|Futbole|Krepšinyje|Tenise
+2|Sportas|Kokioje sporto šakoje varžomasi dėl Stenlio taurės?|Ledo ritulyje|Krepšinyje|Beisbole
+2|Sportas|Kurioje šalyje vyksta Vimbldono teniso turnyras?|Jungtinėje Karalystėje|JAV|Prancūzijoje
+2|Sportas|Kiek kortų yra standartinėje kaladėje be džokerių?|52|54|36
+2|Geografija|Kurioje šalyje yra Tadž Mahalas?|Indijoje|Pakistane|Irane
+2|Geografija|Kurioje šalyje yra Sagrada Familia?|Ispanijoje|Portugalijoje|Italijoje
+2|Geografija|Kokia yra Baltarusijos sostinė?|Minskas|Gardinas|Brestas
+2|Geografija|Kokia yra Meksikos sostinė?|Meksikas|Gvadalachara|Kankūnas
+2|Geografija|Kuris yra didžiausias Turkijos miestas?|Stambulas|Ankara|Izmiras
+2|Geografija|Kuriame mieste yra Brandenburgo vartai?|Berlyne|Miunchene|Vienoje
+2|Geografija|Kuriame mieste stovi Kristaus Išganytojo statula ant Korkovado kalno?|Rio de Žaneire|San Paule|Buenos Airėse
+2|Geografija|Kuriame mieste yra Tauerio tiltas (Tower Bridge)?|Londone|Edinburge|Dubline
+2|Geografija|Kuriame mieste yra „Golden Gate“ tiltas?|San Franciske|Niujorke|Sietle
+2|Gamta|Kuri yra didžiausia katė pasaulyje?|Tigras|Liūtas|Jaguaras
+2|Gamta|Kurie gyvūnai stato užtvankas ant upelių?|Bebrai|Ūdros|Ondatros
+2|Gamta|Kuris paukštis laikomas taikos simboliu?|Balandis|Gulbė|Gandras
+2|Gamta|Kuris paukštis deda kiaušinius į kitų paukščių lizdus?|Gegutė|Šarka|Strazdas
+2|Gamta|Kur gyvena baltieji lokiai?|Arktyje|Antarktidoje|Himalajuose
+2|Gamta|Kuris gyvūnas gali keisti odos spalvą prisitaikydamas prie aplinkos?|Chameleonas|Iguana|Gekonas
+2|Gamta|Kurio medžio sparnuotos sėklos vaikų vadinamos „sraigtasparniais“?|Klevo|Beržo|Ąžuolo
+2|Mokslas|Kas yra fotosintezė?|Augalų maisto gamyba naudojant šviesą|Gyvūnų kvėpavimas|Uolienų irimas
+2|Mokslas|Kiek apytiksliai procentų Žemės paviršiaus dengia vanduo?|71 %|50 %|90 %
+2|Mokslas|Kokia yra anglies dioksido cheminė formulė?|CO₂|CO|C₂O
+2|Mokslas|Kaip vadinamas vandens virtimas garais?|Garavimas|Kondensacija|Sublimacija
+2|Matematika|Kiek procentų sudaro 3/4?|75 %|34 %|43 %
+2|Matematika|Kiek bus 2 + 2 × 2?|6|8|4
+2|Matematika|Kiek vienetų yra tuzine?|12|10|13
+2|Kultūra|Kurioje šalyje vyksta Kanų kino festivalis?|Prancūzijoje|Italijoje|Ispanijoje
+2|Kultūra|Kuriame mieste kasmet įteikiami „Oskarai“?|Los Andžele|Niujorke|Londone
+2|Kultūra|Kiek stygų turi smuikas?|4|5|6
+2|Kultūra|Iš kurios šalies kilusi samba?|Brazilijos|Kubos|Argentinos
+2|Maistas|Kurios šalies patiekalas yra takai (tacos)?|Meksikos|Ispanijos|Argentinos
+2|Maistas|Iš kokių grūdų gaminamas rizotas?|Ryžių|Kviečių|Kukurūzų
+2|Maistas|Koks sūris dedamas į graikiškas salotas?|Feta|Mocarela|Parmezanas
+2|Maistas|Iš kurios šalies kilęs sūris „Parmigiano Reggiano“?|Italijos|Prancūzijos|Šveicarijos
+2|Technologijos|Kuri bendrovė sukūrė „PlayStation“?|Sony|Nintendo|Microsoft
+2|Technologijos|Kurioje šalyje įkurta „Samsung“?|Pietų Korėjoje|Japonijoje|Kinijoje
+2|Technologijos|Kurioje šalyje įkurta IKEA?|Švedijoje|Danijoje|Norvegijoje
+2|Technologijos|Kaip vadinasi Lietuvoje įkurta dėvėtų drabužių prekybos platforma?|Vinted|Allegro|Zalando
+2|Kalba|Kaip itališkai neformaliai pasisveikinama?|Ciao|Hola|Salut
+2|Kalba|Kokia kalba yra oficiali Argentinoje?|Ispanų|Portugalų|Anglų
+2|Kalba|Kokiu raštu rašoma rusų kalba?|Kirilica|Lotyniškais rašmenimis|Glagolica
+3|Lietuva|Kuris miestas vadinamas „Šiaurės Jeruzale“?|Vilnius|Kaunas|Ryga
+3|Lietuva|Kaip trumpai vadinama aukščiausia Lietuvos krepšinio lyga?|LKL|NKL|RKL
+3|Lietuva|Kurio miesto simbolis yra Taravos Anikės skulptūra?|Klaipėdos|Palangos|Šilutės
+3|Lietuva|Kuriame mieste yra Lietuvos nacionalinis operos ir baleto teatras?|Vilniuje|Kaune|Klaipėdoje
+3|Lietuva|Kas parašė dainos „Lietuva brangi“ žodžius?|Maironis|Vincas Kudirka|Antanas Baranauskas
+3|Lietuva|Kas 1926–1940 m. buvo Lietuvos Respublikos prezidentas?|Antanas Smetona|Kazys Grinius|Aleksandras Stulginskis
+3|Istorija|Kuriais metais Jurijus Gagarinas skrido į kosmosą?|1961|1957|1969
+3|Istorija|Kuris JAV prezidentas buvo nužudytas Dalase 1963 m.?|Džonas F. Kenedis|Abrahamas Linkolnas|Ričardas Niksonas
+3|Istorija|Kokia imperija buvo valdoma iš Konstantinopolio iki 1453 m.?|Bizantijos|Osmanų|Šventosios Romos
+3|Istorija|Kuriame mieste pasirašyta JAV Nepriklausomybės deklaracija?|Filadelfijoje|Vašingtone|Bostone
+3|Istorija|Kuri šalis į orbitą išsiuntė šunį Laiką?|SSRS|JAV|Kinija
+3|Sportas|Kiek trunka vienas profesionalaus bokso raundas?|3 min|2 min|5 min
+3|Sportas|Kurioje šalyje vyksta „Roland Garros“ teniso turnyras?|Prancūzijoje|Ispanijoje|Australijoje
+3|Sportas|Kokioje sporto šakoje išgarsėjo Žydrūnas Savickas?|Galiūnų sporte|Imtynėse|Bokse
+3|Sportas|Kas futbole vadinama „hat-trick“?|Trys vieno žaidėjo įvarčiai per rungtynes|Trys pergalės iš eilės|Trys geltonos kortelės
+3|Sportas|Kuriame mieste vyks 2028 m. vasaros olimpinės žaidynės?|Los Andžele|Brisbene|Paryžiuje
+3|Sportas|Kuriame mieste vyko 2016 m. vasaros olimpinės žaidynės?|Rio de Žaneire|Londone|Tokijuje
+3|Sportas|Kuriame mieste vyko 2012 m. vasaros olimpinės žaidynės?|Londone|Pekine|Atėnuose
+3|Sportas|Kuriame mieste vyko 2008 m. vasaros olimpinės žaidynės?|Pekine|Sidnėjuje|Atėnuose
+3|Sportas|Kiek figūrų kiekvienas žaidėjas turi šachmatų partijos pradžioje?|16|12|20
+3|Sportas|Kurioje šalyje buvo išrastas krepšinis?|JAV|Kanadoje|Jungtinėje Karalystėje
+3|Geografija|Kokia yra Irano sostinė?|Teheranas|Isfahanas|Širazas
+3|Geografija|Kokia yra Irako sostinė?|Bagdadas|Basra|Mosulas
+3|Geografija|Kokia yra Šiaurės Korėjos sostinė?|Pchenjanas|Seulas|Kesongas
+3|Geografija|Kokia yra Serbijos sostinė?|Belgradas|Novi Sadas|Nišas
+3|Geografija|Kuris vandenynas yra mažiausias?|Arkties|Indijos|Pietų
+3|Geografija|Kurios šalies šventa upe laikomas Gangas?|Indijos|Kinijos|Tailando
+3|Geografija|Kokia upė teka per Romą?|Tibras|Po|Arnas
+3|Geografija|Kokia upė teka per Varšuvą?|Vysla|Oderis|Bugas
+3|Geografija|Kokia upė teka per Rygą?|Dauguva|Lielupė|Gauja
+3|Geografija|Kuriame mieste yra Karlo tiltas?|Prahoje|Budapešte|Krokuvoje
+3|Geografija|Kuriame mieste yra Šv. Vasilijaus Palaimintojo soboras?|Maskvoje|Sankt Peterburge|Kyjive
+3|Geografija|Kurioje šalyje yra Noišvanšteino pilis?|Vokietijoje|Austrijoje|Šveicarijoje
+3|Geografija|Kuriame mieste stovi Burdž Chalifa?|Dubajuje|Abu Dabyje|Dohoje
+3|Geografija|Kurioje šalyje yra Stounhendžas?|Jungtinėje Karalystėje|Airijoje|Prancūzijoje
+3|Geografija|Kurioje šalyje yra Uluru (Ayers Rock)?|Australijoje|Naujojoje Zelandijoje|Pietų Afrikoje
+3|Mokslas|Kokia yra valgomosios druskos cheminė formulė?|NaCl|KCl|NaOH
+3|Mokslas|Kuri planeta garsėja Didžiąja raudonąja dėme?|Jupiteris|Marsas|Saturnas
+3|Mokslas|Kieno pavarde pavadintas galios vienetas vatas?|Džeimso Vato|Alesandro Voltos|Andrė Amperio
+3|Mokslas|Kokiomis dujomis pripildomi nedegūs balionai, kylantys į viršų?|Heliu|Vandeniliu|Azotu
+3|Mokslas|Kas yra šviesmetis?|Atstumas, kurį šviesa nukeliauja per metus|Laikas, per kurį šviesa pasiekia Žemę|Šviesos stiprumo vienetas
+3|Mokslas|Koks cheminis elementas sudaro deimantą?|Anglis|Silicis|Boras
+3|Mokslas|Kas yra plienas?|Geležies ir anglies lydinys|Vario ir alavo lydinys|Gryna geležis
+3|Mokslas|Kas suformulavo tris klasikinės mechanikos judėjimo dėsnius?|Isaacas Newtonas|Galilėjus Galilėjus|Johanas Kepleris
+3|Mokslas|Kokia skale dažniausiai matuojamas žemės drebėjimų stiprumas?|Richterio|Boforto|Moso
+3|Mokslas|Kaip vadinamas mokslas apie žemės drebėjimus?|Seismologija|Vulkanologija|Meteorologija
+3|Mokslas|Kuris cheminis elementas žymimas simboliu „Ne“?|Neonas|Nikelis|Natris
+3|Gamta|Kuri yra didžiausia pasaulio žuvis?|Banginis ryklys|Baltasis ryklys|Mėlynasis banginis
+3|Gamta|Koks gyvūnas yra Komodo varanas?|Driežas|Gyvatė|Krokodilas
+3|Matematika|Kiek bus 15 × 15?|225|215|255
+3|Matematika|Kiek kvadratinių metrų yra hektare?|10 000|1 000|100 000
+3|Matematika|Kiek litrų telpa į vieną kubinį metrą?|1000|100|10 000
+3|Matematika|Koks yra skaičių 2, 4 ir 9 vidurkis?|5|4|6
+3|Matematika|Kuris iš šių skaičių yra pirminis?|29|27|39
+3|Matematika|Kiek bus (−3) × (−4)?|12|−12|−7
+3|Matematika|Kiek bus 1/2 + 1/3?|5/6|2/5|1/6
+3|Matematika|Kiek bus 15 % nuo 60?|9|6|15
+3|Matematika|Statusis trikampis turi statinius 3 ir 4. Kokio ilgio jo įžambinė?|5|6|7
+3|Matematika|Kiek bus 2 penktuoju laipsniu?|32|25|64
+3|Matematika|Kam lygi kvadratinė šaknis iš 169?|13|12|14
+3|Matematika|Koks kitas sekos narys: 1, 4, 9, 16, 25, …?|36|30|49
+3|Kultūra|Kas parašė „Tris muškietininkus“?|Aleksandras Diuma|Viktoras Hugo|Žiulis Vernas
+3|Kultūra|Kas parašė „Alisą Stebuklų šalyje“?|Liuisas Kerolas|Čarlzas Dikensas|Oskaras Vaildas
+3|Kultūra|Kas parašė „Tomo Sojerio nuotykius“?|Markas Tvenas|Džekas Londonas|Hermanas Melvilis
+3|Kultūra|Kas parašė „Oliverį Tvistą“?|Čarlzas Dikensas|Viljamas Tekerėjus|Tomas Hardis
+3|Kultūra|Kuris instrumentas yra didžiausias simfoninio orkestro styginis?|Kontrabosas|Violončelė|Altas
+3|Kultūra|Kas sukūrė baletą „Spragtukas“?|Piotras Čaikovskis|Sergejus Rachmaninovas|Nikolajus Rimskis-Korsakovas
+3|Kultūra|Kieno kūrinio dalis „Odė džiaugsmui“ tapo Europos himnu?|Liudviko van Bethoveno|Franco Listo|Johaneso Bramso
+3|Kultūra|Kurioje šalyje gimė Frederikas Šopenas?|Lenkijoje|Prancūzijoje|Austrijoje
+3|Kultūra|Iš kurios šalies kilęs tango?|Argentinos|Ispanijos|Brazilijos
+3|Kultūra|Kokia kalba parašyta „Iliada“?|Senovės graikų|Lotynų|Hebrajų
+3|Maistas|Kurios šalies patiekalas yra „pad thai“?|Tailando|Vietnamo|Indonezijos
+3|Maistas|Kurios šalies patiekalas yra musaka?|Graikijos|Italijos|Ispanijos
+3|Maistas|Kaip vadinasi šalta pomidorų sriuba, kilusi iš Ispanijos?|Gaspačas|Minestronė|Bujabesas
+3|Maistas|Iš ko gaminamas tofu?|Iš sojų pupelių|Iš ryžių|Iš avinžirnių
+3|Technologijos|Kurioje šalyje įkurta „Nokia“?|Suomijoje|Švedijoje|Norvegijoje
+3|Technologijos|Kurioje šalyje įkurta „Spotify“?|Švedijoje|JAV|Danijoje
+3|Technologijos|Kurioje šalyje sukurtas žaidimas „Minecraft“?|Švedijoje|JAV|Suomijoje
+3|Technologijos|Kurioje šalyje sukurtas žaidimas „Angry Birds“?|Suomijoje|Švedijoje|Japonijoje
+3|Kalba|Kokia kalba yra oficiali Egipte?|Arabų|Egiptiečių|Koptų
+4|Lietuva|Kuriais metais vyko Pilėnų gynyba?|1336|1236|1410
+4|Lietuva|Kas vadovavo Pilėnų gynybai?|Margiris|Kęstutis|Traidenis
+4|Lietuva|Kuris LDK valdovas į Lietuvą atsikėlė karaimus ir totorius?|Vytautas|Gediminas|Algirdas
+4|Lietuva|Kokia didžiausia Lietuvos sala?|Rusnės sala|Kiaulės Nugara|Pilies sala
+4|Lietuva|Kokia lietuviška bendrovė sukūrė „NordVPN“?|Nord Security|Vinted|Telesoftas
+4|Istorija|Kas pirmasis pasiekė Pietų ašigalį (1911 m.)?|Rualas Amundsenas|Robertas Skotas|Ernestas Šekltonas
+4|Istorija|Kurioje saloje gimė Napoleonas Bonapartas?|Korsikoje|Sardinijoje|Sicilijoje
+4|Istorija|Kas kartu su Tenzingu Norgėjumi pirmasis įkopė į Everestą?|Edmundas Hilaris|Džordžas Malory|Reinholdas Mesneris
+4|Istorija|Kas atgaivino šiuolaikines olimpines žaidynes?|Pjeras de Kubertenas|Džeimsas Neismitas|Averis Brandedžas
+4|Sportas|Kas išrado krepšinį?|Džeimsas Neismitas|Maiklas Džordanas|Pjeras de Kubertenas
+4|Sportas|Kurioje šalyje kilo golfas?|Škotijoje|Anglijoje|Nyderlanduose
+4|Sportas|Kiek žaidėjų vienos komandos žaidžia regbio sąjungos rungtynes?|15|13|11
+4|Sportas|Kiek taškų reikia surinkti, kad laimėtum setą stalo tenise?|11|21|15
+4|Geografija|Kokia yra Filipinų sostinė?|Manila|Sebu|Davao
+4|Geografija|Kokia yra Malaizijos sostinė?|Kvala Lumpūras|Džordžtaunas|Malaka
+4|Geografija|Kokia yra Saudo Arabijos sostinė?|Rijadas|Džida|Meka
+4|Geografija|Kokia yra Sirijos sostinė?|Damaskas|Alepas|Homsas
+4|Geografija|Kokia yra Libano sostinė?|Beirutas|Tripolis|Sidonas
+4|Geografija|Kokia yra Afganistano sostinė?|Kabulas|Kandaharas|Heratas
+4|Geografija|Kokia yra Nepalo sostinė?|Katmandu|Pokhara|Timpu
+4|Geografija|Kokia yra Alžyro sostinė?|Alžyras|Oranas|Konstantina
+4|Geografija|Kokia yra Tuniso sostinė?|Tunisas|Sfaksas|Susas
+4|Geografija|Kokia yra Panamos sostinė?|Panama|Kolonas|San Chosė
+4|Geografija|Kurioje šalyje yra Materhorno kalnas (pasienyje su Italija)?|Šveicarijoje|Austrijoje|Prancūzijoje
+4|Geografija|Kokia upė teka per Florenciją?|Arnas|Tibras|Po
+4|Geografija|Kokia upė teka per Prahą?|Vltava|Elbė|Morava
+4|Geografija|Kokia upė teka per Kyjivą?|Dniepras|Dniestras|Bugas
+4|Geografija|Kokia upė teka vakarine Manhatano puse Niujorke?|Hudsonas|Misisipė|Potomakas
+4|Geografija|Kuriame mieste yra Atomiumas?|Briuselyje|Amsterdame|Paryžiuje
+4|Geografija|Kuriame mieste yra Alhambra?|Granadoje|Sevilijoje|Kordoboje
+4|Geografija|Kuriame mieste stovi „Petronas“ dangoraižiai-dvyniai?|Kvala Lumpūre|Singapūre|Bankoke
+4|Geografija|Kurioje šalyje yra Mon Sen Mišelio sala-vienuolynas?|Prancūzijoje|Belgijoje|Ispanijoje
+4|Geografija|Kurioje šalyje yra Plitvicų ežerai?|Kroatijoje|Slovėnijoje|Bosnijoje ir Hercegovinoje
+4|Geografija|Kurioje šalyje yra Kapadokija?|Turkijoje|Graikijoje|Armėnijoje
+4|Geografija|Kurioje šalyje yra Halongo įlanka?|Vietname|Tailande|Filipinuose
+4|Mokslas|Kaip vadinamas tiesioginis kietos medžiagos virtimas dujomis?|Sublimacija|Garavimas|Kondensacija
+4|Mokslas|Kieno vardu pavadintas temperatūros vienetas kelvinas?|Lordo Kelvino|Andrešo Celsijaus|Danielio Farenheito
+4|Mokslas|Kokių metalų lydinys yra bronza?|Vario ir alavo|Geležies ir anglies|Vario ir cinko
+4|Mokslas|Kokių metalų lydinys yra žalvaris?|Vario ir cinko|Vario ir alavo|Geležies ir nikelio
+4|Mokslas|Kas pirmasis teleskopu pastebėjo keturis didžiausius Jupiterio palydovus?|Galilėjus Galilėjus|Johanas Kepleris|Isaacas Newtonas
+4|Mokslas|Kaip vadinamas žemiausias Žemės atmosferos sluoksnis?|Troposfera|Stratosfera|Mezosfera
+4|Mokslas|Kokia skale matuojamas vėjo stiprumas?|Boforto|Richterio|Moso
+4|Mokslas|Kokia skale matuojamas mineralų kietumas?|Moso|Boforto|Richterio
+4|Mokslas|Kokia apytiksliai yra Saulės paviršiaus temperatūra?|Apie 5 500 °C|Apie 550 °C|Apie 55 000 °C
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Si“?|Silicis|Siera|Sidabras
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „S“?|Siera|Silicis|Stroncis
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Ca“?|Kalcis|Kalis|Kadmis
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Cl“?|Chloras|Kalcis|Chromas
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Pt“?|Platina|Plutonis|Paladis
+4|Gamta|Kiek kojų turi krabas (kartu su žnyplėmis)?|10|8|6
+4|Matematika|Kam lygu 10 % nuo 10 % skaičiaus 1000?|10|100|1
+4|Matematika|Kiek bus 12 % nuo 250?|30|25|35
+4|Matematika|Koks kitas sekos narys: 2, 3, 5, 7, 11, 13, …?|17|15|19
+4|Matematika|Kiek bus 999 × 3?|2997|2979|2799
+4|Matematika|Kiek stačiųjų kampų gali turėti trikampis?|1|2|3
+4|Matematika|Kokia yra priešingų lošimo kauliuko sienelių taškų suma?|7|6|8
+4|Kultūra|Kas parašė „Drakulą“?|Bremas Stokeris|Merė Šeli|Edgaras Alanas Po
+4|Kultūra|Kas parašė „Frankenšteiną“?|Merė Šeli|Bremas Stokeris|Džeinė Ostin
+4|Kultūra|Kas parašė „Doriano Grėjaus portretą“?|Oskaras Vaildas|Bernardas Šo|Čarlzas Dikensas
+4|Kultūra|Kas parašė „Lobių salą“?|Robertas Luisas Stivensonas|Danielis Defo|Džonatanas Sviftas
+4|Kultūra|Kas parašė „Guliverio keliones“?|Džonatanas Sviftas|Danielis Defo|Lorensas Sternas
+4|Kultūra|Kas 1697 m. išleido pasakų rinkinį su „Pelene“ ir „Raudonkepuraite“?|Šarlis Pero|Broliai Grimai|H. K. Andersenas
+4|Maistas|Kurios šalies patiekalas yra bujabesas?|Prancūzijos|Ispanijos|Italijos
+4|Maistas|Iš ko Europoje dažniausiai gaminamas cukrus?|Iš cukrinių runkelių|Iš cukranendrių|Iš kukurūzų
+4|Technologijos|Kurios šalies programuotojai sukūrė „Skype“ technologiją?|Estijos|Suomijos|Latvijos
+4|Technologijos|Kurioje šalyje sukurtas žaidimas „Tetris“?|SSRS|Japonijoje|JAV
+4|Kalba|Kiek oficialių kalbų turi Belgija?|3|2|4
+5|Lietuva|Kurį Lietuvos prezidentą nuvertė 1926 m. valstybės perversmas?|Kazys Grinius|Aleksandras Stulginskis|Antanas Smetona
+5|Lietuva|Kokia 1422 m. sutartis nustatė Lietuvos ir Kryžiuočių ordino sieną beveik penkiems šimtmečiams?|Melno taika|Torunės taika|Salyno sutartis
+5|Lietuva|Kas sukūrė dainos „Lietuva brangi“ muziką?|Juozas Naujalis|Česlovas Sasnauskas|Mikas Petrauskas
+5|Lietuva|Kas parašė komediją „Amerika pirtyje“, suvaidintą 1899 m. Palangoje?|Keturakis (Juozas Vilkutaitis)|Žemaitė|Vydūnas
+5|Lietuva|Koks tikrasis Mažosios Lietuvos rašytojo ir filosofo Vydūno vardas?|Vilius Storosta|Martynas Jankus|Jurgis Zauerveinas
+5|Lietuva|Kas vadinamas „Mažosios Lietuvos patriarchu“?|Martynas Jankus|Vydūnas|Kristijonas Donelaitis
+5|Lietuva|Kurio rajono Salantų apylinkėse yra Orvidų sodyba-muziejus?|Kretingos|Plungės|Skuodo
+5|Istorija|Kuriais metais pirmą kartą įkopta į Everestą?|1953|1924|1961
+5|Geografija|Kokia yra Jordanijos sostinė?|Amanas|Akaba|Irbidas
+5|Geografija|Kokia yra Kambodžos sostinė?|Pnompenis|Siem Ryapas|Vientianas
+5|Geografija|Kokia yra Ganos sostinė?|Akra|Kumasis|Lomė
+5|Geografija|Kokia yra Senegalo sostinė?|Dakaras|Bamakas|Nuakšotas
+5|Geografija|Kokia yra Angolos sostinė?|Luanda|Maputas|Lusaka
+5|Geografija|Kokia yra Zimbabvės sostinė?|Hararė|Bulavajas|Lusaka
+5|Geografija|Kokia yra Ugandos sostinė?|Kampala|Nairobis|Kigalis
+5|Geografija|Kokia yra Ruandos sostinė?|Kigalis|Kampala|Bužumbūra
+5|Geografija|Kokia yra Madagaskaro sostinė?|Antananaryvas|Tamatavė|Viktorija
+5|Geografija|Kokia yra Jamaikos sostinė?|Kingstonas|Montego Bėjus|Nasau
+5|Geografija|Kokia yra Kosta Rikos sostinė?|San Chosė|Limonas|Managva
+5|Geografija|Kokia yra Bolivijos konstitucinė sostinė?|Sukrė|La Pasas|Kočabamba
+5|Geografija|Kokia yra Lichtenšteino sostinė?|Vaducas|Šanas|Balcersas
+5|Geografija|Kokia yra Andoros sostinė?|Andora la Velja|Eskaldes-Engordanis|Kanilas
+5|Geografija|Kokia upė teka per Kaliningradą?|Prieglius|Nemunas|Vysla
+5|Geografija|Kurioje šalyje yra senovinis Teotihuakano miestas?|Meksikoje|Peru|Gvatemaloje
+5|Mokslas|Kas suformulavo planetų judėjimo dėsnius apie elipsines orbitas?|Johanas Kepleris|Tycho Brahė|Galilėjus Galilėjus
+5|Mokslas|Kuriame atmosferos sluoksnyje yra ozono sluoksnis?|Stratosferoje|Troposferoje|Termosferoje
+5|Mokslas|Kaip vadinamas superkontinentas, egzistavęs prieš maždaug 300 milijonų metų?|Pangėja|Gondvana|Laurazija
+5|Mokslas|Kokio tipo uoliena yra granitas?|Magminė|Nuosėdinė|Metamorfinė
+5|Mokslas|Kokio tipo uoliena yra marmuras?|Metamorfinė|Magminė|Nuosėdinė
+5|Mokslas|Kokio tipo uoliena yra kalkakmenis?|Nuosėdinė|Magminė|Metamorfinė
+5|Mokslas|Kaip vadinama supermasyvi juodoji skylė mūsų galaktikos centre?|Šaulio A*|Andromeda X-1|Gulbės X-1
+5|Mokslas|Kuris žmonių pagamintas zondas pirmasis išskrido už heliosferos ribų?|„Voyager 1“|„Pioneer 10“|„New Horizons“
+5|Mokslas|Kiek apytiksliai laiko šviesa keliauja nuo Mėnulio iki Žemės?|Apie 1,3 sekundės|Apie 8 minutes|Apie 1 valandą
+5|Mokslas|Kuris cheminis elementas žymimas simboliu „Zn“?|Cinkas|Cirkonis|Alavas
+5|Mokslas|Kuris cheminis elementas žymimas simboliu „U“?|Uranas|Vanadis|Volframas
+5|Matematika|Koks kitas sekos narys: 2, 6, 12, 20, 30, …?|42|40|36
+5|Matematika|Kiek briaunų turi tetraedras?|6|4|8
+5|Matematika|Kiek viršūnių turi oktaedras?|6|8|12
+5|Matematika|Kokia tikimybė iš 52 kortų kaladės ištraukti tūzą?|1/13|1/4|1/52
+5|Matematika|Kiek iš viso taškų yra ant įprasto lošimo kauliuko?|21|18|24
+5|Sportas|Kuriame mieste vyks 2032 m. vasaros olimpinės žaidynės?|Brisbene|Los Andžele|Madride
+5|Kalba|Kokia kalba (be anglų) yra oficiali Pakistane?|Urdu|Hindi|Bengalų
+5|Kalba|Kokia kalba yra oficiali Mozambike?|Portugalų|Prancūzų|Anglų
+3|Vėliavos|Kurios šalies vėliava?|Baltarusijos|Lietuvos|Ukrainos|flag:by
+4|Vėliavos|Kurios šalies vėliava?|Filipinų|Čekijos|Kubos|flag:ph
+4|Vėliavos|Kurios šalies vėliava?|Malaizijos|JAV|Liberijos|flag:my
+4|Vėliavos|Kurios šalies vėliava?|Irano|Tadžikistano|Indijos|flag:ir
+4|Vėliavos|Kurios šalies vėliava?|Libano|Kanados|Peru|flag:lb
+4|Vėliavos|Kurios šalies vėliava?|Maroko|Vietnamo|Tuniso|flag:ma
+4|Vėliavos|Kurios šalies vėliava?|Albanijos|Juodkalnijos|Serbijos|flag:al
+4|Vėliavos|Kurios šalies vėliava?|Šiaurės Makedonijos|Kirgizijos|Japonijos|flag:mk
+4|Vėliavos|Kurios šalies vėliava?|Bosnijos ir Hercegovinos|Ukrainos|Švedijos|flag:ba
+4|Vėliavos|Kurios šalies vėliava?|Vatikano|San Marino|Monako|flag:va
+4|Vėliavos|Kurios šalies vėliava?|Dramblio Kaulo Kranto|Airijos|Italijos|flag:ci
+4|Vėliavos|Kurios šalies vėliava?|Šiaurės Korėjos|Pietų Korėjos|Kinijos|flag:kp
+4|Vėliavos|Kurios šalies vėliava?|Singapūro|Indonezijos|Turkijos|flag:sg
+5|Vėliavos|Kurios šalies vėliava?|Irako|Sirijos|Egipto|flag:iq
+5|Vėliavos|Kurios šalies vėliava?|Sirijos|Egipto|Irako|flag:sy
+5|Vėliavos|Kurios šalies vėliava?|Jungtinių Arabų Emyratų|Kuveito|Jordanijos|flag:ae
+5|Vėliavos|Kurios šalies vėliava?|Kuveito|Jungtinių Arabų Emyratų|Jordanijos|flag:kw
+5|Vėliavos|Kurios šalies vėliava?|Jordanijos|Sudano|Kuveito|flag:jo
+5|Vėliavos|Kurios šalies vėliava?|Tuniso|Turkijos|Alžyro|flag:tn
+5|Vėliavos|Kurios šalies vėliava?|Alžyro|Pakistano|Tuniso|flag:dz
+5|Vėliavos|Kurios šalies vėliava?|Venesuelos|Kolumbijos|Ekvadoro|flag:ve
+5|Vėliavos|Kurios šalies vėliava?|Ekvadoro|Kolumbijos|Venesuelos|flag:ec
+5|Vėliavos|Kurios šalies vėliava?|Panamos|Čilės|Dominikos Respublikos|flag:pa
+5|Vėliavos|Kurios šalies vėliava?|Dominikos Respublikos|Panamos|Haičio|flag:do
+5|Vėliavos|Kurios šalies vėliava?|Gvatemalos|Nikaragvos|Salvadoro|flag:gt
+5|Vėliavos|Kurios šalies vėliava?|Hondūro|Nikaragvos|Salvadoro|flag:hn
+5|Vėliavos|Kurios šalies vėliava?|Juodkalnijos|Albanijos|Serbijos|flag:me
+5|Vėliavos|Kurios šalies vėliava?|Lichtenšteino|Haičio|Andoros|flag:li
+5|Vėliavos|Kurios šalies vėliava?|San Marino|Monako|Vatikano|flag:sm
+5|Vėliavos|Kurios šalies vėliava?|Kamerūno|Senegalo|Gvinėjos|flag:cm
+5|Vėliavos|Kurios šalies vėliava?|Ruandos|Gabono|Bolivijos|flag:rw
+5|Vėliavos|Kurios šalies vėliava?|Ugandos|Kenijos|Malavio|flag:ug
+5|Vėliavos|Kurios šalies vėliava?|Zimbabvės|Zambijos|Malavio|flag:zw
+5|Vėliavos|Kurios šalies vėliava?|Namibijos|Botsvanos|Tanzanijos|flag:na
+5|Vėliavos|Kurios šalies vėliava?|Botsvanos|Namibijos|Estijos|flag:bw
+5|Vėliavos|Kurios šalies vėliava?|Somalio|Vietnamo|Kenijos|flag:so
+5|Vėliavos|Kurios šalies vėliava?|Fidžio|Tuvalu|Naujosios Zelandijos|flag:fj
+5|Vėliavos|Kurios šalies vėliava?|Papua Naujosios Gvinėjos|Saliamono Salų|Fidžio|flag:pg
+5|Vėliavos|Kurios šalies vėliava?|Trinidado ir Tobago|Jamaikos|Bahamų|flag:tt
+5|Vėliavos|Kurios šalies vėliava?|Bahamų|Jamaikos|Kazachstano|flag:bs
