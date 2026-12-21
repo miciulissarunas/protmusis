@@ -1,0 +1,17 @@
+{
+  "name": "protmusis",
+  "version": "1.0.0",
+  "description": "Viktorina TV ekranui, valdoma telefonais (Socket.io)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

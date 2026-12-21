@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b1028">
+<title>Protmūšis — žaidėjas</title>
+<style>
+  :root{
+    --bg:#0b1028; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14);
+    --text:#f3f4fb; --muted:#9aa2c7; --gold:#f6c445; --gold2:#ffdf7e;
+    --a:#2f7cf6; --b:#f08a24; --c:#a35ad8; --ok:#25c26e; --bad:#e2474b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);
+    background:radial-gradient(ellipse at 50% -20%,#2a3478 0%,#161c44 40%,var(--bg) 80%) fixed;
+    -webkit-user-select:none;user-select:none;overscroll-behavior:none}
+  .screen{display:none;min-height:100%;padding:24px 18px calc(24px + env(safe-area-inset-bottom));flex-direction:column}
+  .screen.show{display:flex}
+  .mid{margin:auto 0;text-align:center}
+  .logo{font-weight:900;letter-spacing:.12em;font-size:36px;text-align:center;
+    background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#c9902a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .muted{color:var(--muted)}
+  .small{font-size:13px}
+  h2{font-size:26px;margin:10px 0}
+  label{display:block;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin:22px 0 8px}
+  input{width:100%;font:inherit;font-size:22px;font-weight:700;padding:14px 16px;border-radius:14px;border:2px solid var(--line);
+    background:rgba(0,0,0,.25);color:var(--text);outline:none;-webkit-user-select:text;user-select:text}
+  input:focus{border-color:var(--gold)}
+  #in-room{letter-spacing:.3em;text-align:center;font-size:30px}
+  .btn{display:block;width:100%;font:inherit;font-size:20px;font-weight:800;border:0;border-radius:14px;padding:16px;margin-top:26px;cursor:pointer;
+    color:#1b1300;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+  .btn:active{transform:scale(.98)}
+  .btn:disabled{opacity:.5}
+  .link{background:none;border:0;color:var(--muted);font:inherit;text-decoration:underline;margin-top:22px;padding:8px}
+  .err{color:#ff8a8d;margin-top:14px;min-height:20px;text-align:center;font-weight:600}
+  .emoji{font-size:64px;line-height:1.2}
+  .pill{display:inline-block;padding:6px 14px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-weight:700;margin-top:12px}
+
+  /* Klausimas */
+  .qtop{display:flex;justify-content:space-between;align-items:center;font-weight:800}
+  .qtop .num{color:var(--gold)}
+  .qtop .sec{font-size:28px;font-variant-numeric:tabular-nums}
+  .qtop .sec.danger{color:#ff8a8d}
+  .bar{height:8px;border-radius:8px;background:rgba(255,255,255,.1);margin:10px 0 16px;overflow:hidden}
+  .bar > div{height:100%;width:100%;background:var(--gold);border-radius:8px;transform-origin:left center}
+  .bar.danger > div{background:var(--bad)}
+  .qtext{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:14px}
+  .answers{display:flex;flex-direction:column;flex:1}
+  .ans{flex:1;min-height:84px;display:flex;align-items:center;text-align:left;border:0;border-radius:18px;margin-bottom:12px;padding:14px 18px;
+    font:inherit;font-size:19px;font-weight:800;color:#fff;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .ans:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .ans .l{flex:0 0 52px;height:52px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:26px;margin-right:14px}
+  .ans-0{background:var(--a)} .ans-1{background:var(--b)} .ans-2{background:var(--c)}
+
+  .big-letter{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:900;color:#fff}
+  .res-icon{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:900;color:#fff}
+  .res-icon.ok{background:var(--ok);box-shadow:0 0 40px rgba(37,194,110,.5)}
+  .res-icon.bad{background:var(--bad);box-shadow:0 0 40px rgba(226,71,75,.4)}
+  .res-icon.none{background:#5a6188}
+  .gain{font-size:34px;font-weight:900;color:var(--ok)}
+  .stat{display:flex;justify-content:center;margin-top:22px}
+  .stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 6px;min-width:110px}
+  .stat b{display:block;font-size:26px}
+  .stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .correct-box{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:700}
+  .offline{position:fixed;top:0;left:0;right:0;background:var(--bad);color:#fff;text-align:center;padding:8px;font-weight:700;font-size:14px;display:none;z-index:9}
+</style>
+</head>
+<body>
+<div class="offline" id="offline">Ryšys nutrūko — jungiamasi…</div>
+
+<!-- Prisijungimas -->
+<section id="p-join" class="screen show">
+  <div class="mid" style="text-align:left">
+    <div class="logo">PROTMŪŠIS</div>
+    <p class="muted" style="text-align:center;margin-top:6px">Prisijunk prie žaidimo TV ekrane</p>
+    <form id="join-form" autocomplete="off">
+      <label for="in-room">Kambario kodas</label>
+      <input id="in-room" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="0000">
+      <label for="in-name">Tavo vardas</label>
+      <input id="in-name" maxlength="16" placeholder="Pvz. Jonas" autocomplete="nickname">
+      <button class="btn" type="submit" id="btn-join">Prisijungti</button>
+      <p class="err" id="join-err"></p>
+    </form>
+  </div>
+</section>
+
+<!-- Laukiamasis -->
+<section id="p-lobby" class="screen">
+  <div class="mid">
+    <div class="emoji">🎮</div>
+    <h2>Labas, <span id="lb-name"></span>!</h2>
+    <p class="muted">Tavo vardas jau matosi ekrane.<br>Laukiam kitų žaidėjų…</p>
+    <div class="pill" id="lb-count"></div>
+    <div id="host-box" style="display:none">
+      <button class="btn" id="btn-host-start">Pradėti žaidimą ▸</button>
+      <p class="muted small" style="margin-top:10px">★ Tu esi vedėjas — pradėk, kai visi prisijungs.</p>
+    </div>
+    <button class="link" id="btn-leave">Išeiti</button>
+  </div>
+</section>
+
+<!-- Klausimas -->
+<section id="p-question" class="screen">
+  <div class="qtop"><span class="num" id="q-num"></span><span class="sec" id="q-sec">60</span></div>
+  <div class="bar" id="q-bar"><div id="q-bar-fill"></div></div>
+  <div class="qtext" id="q-text"></div>
+  <div class="answers" id="q-answers"></div>
+</section>
+
+<!-- Atsakyta -->
+<section id="p-answered" class="screen">
+  <div class="mid">
+    <div class="big-letter" id="ad-letter">A</div>
+    <h2>Atsakymas priimtas</h2>
+    <p class="muted" id="ad-text"></p>
+    <div class="pill" id="ad-count"></div>
+  </div>
+</section>
+
+<!-- Rezultatas -->
+<section id="p-result" class="screen">
+  <div class="mid">
+    <div class="res-icon" id="rs-icon">✓</div>
+    <h2 id="rs-title"></h2>
+    <div class="gain" id="rs-gain"></div>
+    <div class="correct-box" id="rs-correct"></div>
+    <div class="stat">
+      <div><b id="rs-score">0</b><span>Taškai</span></div>
+      <div><b id="rs-rank">-</b><span>Vieta</span></div>
+    </div>
+    <p class="muted small" style="margin-top:18px" id="rs-next"></p>
+  </div>
+</section>
+
+<!-- Pabaiga -->
+<section id="p-final" class="screen">
+  <div class="mid">
+    <div class="emoji" id="fn-emoji" style="font-size:90px">🏆</div>
+    <h2 id="fn-title"></h2>
+    <p class="muted" id="fn-sub"></p>
+    <div class="stat">
+      <div><b id="fn-score">0</b><span>Taškai</span></div>
+      <div><b id="fn-correct">0</b><span>Teisingi</span></div>
+    </div>
+    <div id="fn-host" style="display:none"><button class="btn" id="btn-again">Žaisti dar kartą ▸</button></div>
+    <p class="muted small" style="margin-top:16px" id="fn-wait">Žiūrėk į TV ekraną</p>
+  </div>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script>
+(function () {
+  var socket = io();
+  var LETTERS = ['A', 'B', 'C'];
+  var S = null, joined = false, deadline = 0, builtQ = -1, myPick = null, wakeLock = null;
+
+  function $(id) { return document.getElementById(id); }
+  function show(id) {
+    var all = document.querySelectorAll('.screen');
+    for (var i = 0; i < all.length; i++) all[i].classList.toggle('show', all[i].id === id);
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function store(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  var pid = load('pm_pid');
+  if (!pid) { pid = Math.random().toString(36).slice(2) + Date.now().toString(36); store('pm_pid', pid); }
+
+  var urlRoom = (new URLSearchParams(location.search).get('room') || '').replace(/\D/g, '').slice(0, 4);
+  var savedRoom = load('pm_room'), savedName = load('pm_name') || '';
+  $('in-room').value = urlRoom || savedRoom || '';
+  $('in-name').value = savedName;
+  if (!$('in-room').value) $('in-room').focus(); else if (!savedName) $('in-name').focus();
+
+  // ---------- Prisijungimas ----------
+  function join(room, name) {
+    $('btn-join').disabled = true;
+    $('join-err').textContent = '';
+    socket.emit('player:join', { room: room, name: name, pid: pid }, function (r) {
+      $('btn-join').disabled = false;
+      if (!r || !r.ok) {
+        joined = false;
+        store('pm_active', null);
+        $('join-err').textContent = (r && r.error) || 'Nepavyko prisijungti.';
+        show('p-join');
+        return;
+      }
+      joined = true;
+      store('pm_room', room); store('pm_name', name); store('pm_active', '1');
+      requestWake();
+    });
+  }
+
+  $('join-form').onsubmit = function (e) {
+    e.preventDefault();
+    var room = $('in-room').value.replace(/\D/g, '');
+    var name = $('in-name').value.trim();
+    if (room.length !== 4) { $('join-err').textContent = 'Kodas turi būti iš 4 skaitmenų.'; return; }
+    if (!name) { $('join-err').textContent = 'Įvesk savo vardą.'; return; }
+    join(room, name);
+  };
+
+  socket.on('connect', function () {
+    $('offline').style.display = 'none';
+    // Automatiškai grįžtam į žaidimą (pvz., užsirakinus telefonui ar perkrovus puslapį)
+    var room = load('pm_room'), name = load('pm_name');
+    if (load('pm_active') && room && name && (!urlRoom || urlRoom === room)) join(room, name);
+  });
+  socket.on('disconnect', function () { if (joined) $('offline').style.display = 'block'; });
+
+  $('btn-leave').onclick = function () {
+    socket.emit('player:leave');
+    joined = false; store('pm_active', null);
+    show('p-join');
+  };
+  $('btn-host-start').onclick = function () { socket.emit('host:start'); };
+  $('btn-again').onclick = function () { socket.emit('host:start'); };
+
+  // ---------- Būsena ----------
+  socket.on('state', function (s) {
+    if (!joined) return;
+    S = s;
+    deadline = Date.now() + (s.remainingMs || 0);
+    render();
+  });
+
+  function render() {
+    var y = S.you;
+    if (S.state === 'lobby') {
+      show('p-lobby');
+      $('lb-name').textContent = y.name;
+      $('lb-count').textContent = 'Žaidėjų: ' + S.playerCount;
+      $('host-box').style.display = y.isHost ? '' : 'none';
+      builtQ = -1;
+    } else if (S.state === 'question') {
+      if (builtQ !== S.qIndex) { buildQuestion(); }
+      if (y.answer === null && myPick === null) show('p-question');
+      else showAnswered(y.answer !== null ? y.answer : myPick);
+    } else if (S.state === 'reveal' || S.state === 'scores') {
+      showResult();
+    } else if (S.state === 'final') {
+      showFinal();
+    }
+  }
+
+  function buildQuestion() {
+    builtQ = S.qIndex; myPick = null;
+    $('q-num').textContent = (S.qIndex + 1) + ' / ' + S.total;
+    $('q-text').textContent = S.question.text;
+    var html = '';
+    for (var i = 0; i < 3; i++) {
+      html += '<button class="ans ans-' + i + '" data-i="' + i + '"><span class="l">' + LETTERS[i] + '</span><span>' + esc(S.question.options[i]) + '</span></button>';
+    }
+    $('q-answers').innerHTML = html;
+    var btns = $('q-answers').querySelectorAll('.ans');
+    for (var j = 0; j < btns.length; j++) btns[j].onclick = pick;
+  }
+
+  function pick(e) {
+    if (!S || S.state !== 'question' || myPick !== null) return;
+    var i = Number(e.currentTarget.getAttribute('data-i'));
+    myPick = i;
+    socket.emit('player:answer', i);
+    if (navigator.vibrate) navigator.vibrate(40);
+    showAnswered(i);
+  }
+
+  function showAnswered(i) {
+    show('p-answered');
+    var el = $('ad-letter');
+    el.textContent = LETTERS[i];
+    el.style.background = ['var(--a)', 'var(--b)', 'var(--c)'][i];
+    $('ad-text').textContent = S.question ? S.question.options[i] : '';
+    $('ad-count').textContent = 'Atsakė ' + S.answeredCount + ' / ' + S.playerCount;
+  }
+
+  function showResult() {
+    show('p-result');
+    var y = S.you, ok = y.answer !== null && y.answer === S.correct;
+    var icon = $('rs-icon');
+    icon.className = 'res-icon ' + (ok ? 'ok' : y.answer === null ? 'none' : 'bad');
+    icon.textContent = ok ? '✓' : y.answer === null ? '⏱' : '✗';
+    $('rs-title').textContent = ok ? 'Teisingai!' : y.answer === null ? 'Neatsakei laiku' : 'Neteisingai';
+    $('rs-gain').textContent = ok ? '+' + y.gained : '';
+    $('rs-correct').innerHTML = S.question ? 'Teisingas atsakymas: <b>' + LETTERS[S.correct] + '</b> — ' + esc(S.question.options[S.correct]) : '';
+    $('rs-score').textContent = y.score;
+    $('rs-rank').textContent = y.rank + ' / ' + S.playerCount;
+    $('rs-next').textContent = S.qIndex + 1 >= S.total ? 'Tai buvo paskutinis klausimas!' : 'Kitas klausimas tuoj…';
+  }
+
+  function showFinal() {
+    show('p-final');
+    var y = S.you;
+    var emoji = y.rank === 1 ? '🏆' : y.rank === 2 ? '🥈' : y.rank === 3 ? '🥉' : '👏';
+    $('fn-emoji').textContent = emoji;
+    $('fn-title').textContent = y.rank === 1 ? 'Tu laimėjai!' : 'Tavo vieta: ' + y.rank;
+    var leader = S.top && S.top[0];
+    $('fn-sub').textContent = y.rank === 1 ? 'Šaunuolis! Esi protingiausias šiame kambaryje.' :
+      (leader ? 'Laimėjo ' + leader.name + ' (' + leader.score + ' tšk.)' : '');
+    $('fn-score').textContent = y.score;
+    $('fn-correct').textContent = y.correctCount + ' / ' + S.total;
+    $('fn-host').style.display = y.isHost ? '' : 'none';
+    $('fn-wait').style.display = y.isHost ? 'none' : '';
+    if (navigator.vibrate && y.rank === 1) navigator.vibrate([80, 60, 80, 60, 160]);
+  }
+
+  // ---------- Laikmatis ----------
+  function tick() {
+    requestAnimationFrame(tick);
+    if (!S || S.state !== 'question') return;
+    var ms = Math.max(0, deadline - Date.now());
+    var sec = Math.ceil(ms / 1000), danger = sec <= 10;
+    $('q-sec').textContent = sec;
+    $('q-sec').classList.toggle('danger', danger);
+    $('q-bar').classList.toggle('danger', danger);
+    $('q-bar-fill').style.transform = 'scaleX(' + (ms / (S.questionTime * 1000)).toFixed(4) + ')';
+  }
+  requestAnimationFrame(tick);
+
+  // ---------- Ekranas neužgęsta ----------
+  function requestWake() {
+    if (!('wakeLock' in navigator) || wakeLock) return;
+    navigator.wakeLock.request('screen').then(function (l) {
+      wakeLock = l;
+      l.addEventListener('release', function () { wakeLock = null; });
+    }).catch(function () {});
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && joined) requestWake();
+  });
+})();
+</script>
+</body>
+</html>

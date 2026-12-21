@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protmūšis — TV</title>
+<style>
+  :root{
+    --bg:#090d22; --bg2:#141a3d; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.12);
+    --text:#f3f4fb; --muted:#9aa2c7; --gold:#f6c445; --gold2:#ffdf7e;
+    --a:#2f7cf6; --b:#f08a24; --c:#a35ad8; --ok:#25c26e; --bad:#e2474b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden}
+  body{
+    font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);
+    background:radial-gradient(ellipse at 50% -10%, #26306e 0%, var(--bg2) 35%, var(--bg) 75%);
+    font-size:1.6vw;
+  }
+  .screen{position:absolute;top:0;left:0;right:0;bottom:0;display:none;padding:3.5vw 4vw}
+  .screen.show{display:flex;flex-direction:column}
+  .center{margin:auto;text-align:center}
+  .muted{color:var(--muted)}
+  .logo{font-weight:900;letter-spacing:.12em;font-size:3vw;
+    background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#c9902a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .logo.big{font-size:6vw;line-height:1}
+  .btn{font:inherit;font-weight:800;border:0;border-radius:1vw;padding:1.1vw 2.6vw;cursor:pointer;font-size:1.8vw;
+    color:#1b1300;background:linear-gradient(180deg,var(--gold2),var(--gold));box-shadow:0 .5vw 2vw rgba(246,196,69,.25)}
+  .btn:disabled{opacity:.35;cursor:default;box-shadow:none}
+  .btn:focus{outline:.3vw solid #fff;outline-offset:.3vw}
+
+  /* Lobby */
+  .lobby{display:grid;grid-template-columns:1.25fr 1fr;grid-gap:4vw;height:100%;align-items:center}
+  .tag{color:var(--muted);font-size:1.8vw;margin:1.2vw 0 3vw}
+  .players-head{font-size:1.5vw;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:1vw}
+  .players-head b{color:var(--text);font-size:2.2vw}
+  .chips{display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;min-height:7vw;max-height:22vw;overflow:hidden;margin:0 -.4vw 2.5vw}
+  .chip{margin:.4vw;padding:.6vw 1.3vw;border-radius:5vw;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:1.6vw;animation:pop .35s ease-out}
+  .chip.off{opacity:.4}
+  .chip.done{background:rgba(37,194,110,.18);border-color:rgba(37,194,110,.6)}
+  .chip .pts{color:var(--gold);margin-left:.6vw}
+  .hint{color:var(--muted);margin-top:1vw;font-size:1.3vw}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:2vw;padding:2.5vw;text-align:center}
+  .join-title{font-size:2vw;font-weight:800;margin-bottom:1.2vw}
+  #qr{width:19vw;height:19vw;border-radius:1vw;background:#fff;padding:.6vw;display:block;margin:0 auto}
+  .join-or{color:var(--muted);margin-top:1.2vw;font-size:1.3vw}
+  .join-url{font-size:1.9vw;font-weight:700;word-break:break-all}
+  .code{font-size:5vw;font-weight:900;letter-spacing:.25em;color:var(--gold);line-height:1.1;padding-left:.25em}
+
+  /* Question */
+  .qhead{display:flex;align-items:center;justify-content:space-between;font-size:1.6vw}
+  .qnum{font-weight:800;color:var(--gold);letter-spacing:.05em}
+  .qcat{color:var(--muted);text-transform:uppercase;letter-spacing:.15em;font-size:1.3vw}
+  .answered{font-weight:700}
+  .qbody{display:flex;align-items:center;flex:1;min-height:0}
+  .timer{position:relative;width:13vw;height:13vw;flex:0 0 13vw;margin-right:3.5vw}
+  .timer svg{width:100%;height:100%;transform:rotate(-90deg)}
+  .timer circle{fill:none;stroke-width:9}
+  .timer .track{stroke:rgba(255,255,255,.1)}
+  .timer .arc{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:339.29;stroke-dashoffset:0}
+  .timer.danger .arc{stroke:var(--bad)}
+  .timer-num{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:4.6vw;font-weight:900}
+  .timer.danger .timer-num{color:#ff8a8d;animation:pulse 1s infinite}
+  .qtext{font-size:3.4vw;line-height:1.2;font-weight:800}
+  .options{display:grid;grid-template-columns:1fr 1fr 1fr;grid-gap:2vw;margin-top:1.5vw}
+  .opt{position:relative;border-radius:1.6vw;padding:1.8vw 1.8vw 1.6vw;min-height:12vw;display:flex;flex-direction:column;
+    background:var(--card);border:.25vw solid transparent;transition:all .4s ease}
+  .opt-0{background:linear-gradient(160deg,rgba(47,124,246,.35),rgba(47,124,246,.12));border-color:rgba(47,124,246,.7)}
+  .opt-1{background:linear-gradient(160deg,rgba(240,138,36,.35),rgba(240,138,36,.12));border-color:rgba(240,138,36,.7)}
+  .opt-2{background:linear-gradient(160deg,rgba(163,90,216,.35),rgba(163,90,216,.12));border-color:rgba(163,90,216,.7)}
+  .letter{display:inline-flex;align-items:center;justify-content:center;width:3.6vw;height:3.6vw;border-radius:50%;font-weight:900;font-size:2vw;margin-bottom:1vw;color:#fff}
+  .opt-0 .letter{background:var(--a)} .opt-1 .letter{background:var(--b)} .opt-2 .letter{background:var(--c)}
+  .otext{font-size:2.3vw;font-weight:700;line-height:1.2}
+  .opt.wrong{opacity:.28;transform:scale(.97)}
+  .opt.correct{background:linear-gradient(160deg,rgba(37,194,110,.55),rgba(37,194,110,.2));border-color:var(--ok);transform:scale(1.03);box-shadow:0 0 3vw rgba(37,194,110,.45)}
+  .opt.correct .letter{background:var(--ok)}
+  .opt .tick{position:absolute;top:1.2vw;right:1.4vw;font-size:3vw;font-weight:900;color:#fff}
+  .voters{display:flex;flex-wrap:wrap;margin:1vw -.25vw 0}
+  .voter{font-size:1.2vw;padding:.25vw .8vw;border-radius:3vw;background:rgba(0,0,0,.3);margin:.25vw}
+  .qstatus{margin-top:1.8vw;display:flex;flex-wrap:wrap;justify-content:center;min-height:3.4vw}
+  .qstatus .chip{font-size:1.3vw;padding:.45vw 1vw}
+  .banner{font-size:1.9vw;font-weight:800;color:var(--gold);text-align:center;width:100%;margin-bottom:.6vw}
+  #s-question.reveal .timer{opacity:.15}
+
+  /* Scores */
+  .screen-title{font-size:3.2vw;font-weight:900;text-align:center;margin-bottom:2.5vw}
+  .screen-title small{display:block;font-size:1.5vw;color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.6vw}
+  .board{width:70vw;margin:0 auto}
+  .row{display:flex;align-items:center;padding:1vw 1.8vw;margin-bottom:.8vw;border-radius:1.2vw;background:var(--card);border:1px solid var(--line);
+    font-size:2vw;animation:slide .45s ease-out both}
+  .row.top1{background:linear-gradient(90deg,rgba(246,196,69,.35),rgba(246,196,69,.08));border-color:rgba(246,196,69,.7)}
+  .row .rk{width:4vw;font-weight:900;color:var(--muted)}
+  .row.top1 .rk{color:var(--gold)}
+  .row .nm{flex:1;font-weight:800}
+  .row .gain{width:9vw;text-align:right;color:var(--ok);font-weight:800}
+  .row .pts{width:10vw;text-align:right;font-weight:900}
+  .more{text-align:center;color:var(--muted);margin-top:.8vw}
+  .board.small .row{font-size:1.5vw;padding:.6vw 1.4vw}
+
+  /* Final */
+  .podium{display:flex;align-items:flex-end;justify-content:center;height:24vw;margin-bottom:2vw}
+  .pod{width:17vw;margin:0 1vw;text-align:center;animation:rise .8s ease-out both}
+  .pod .pname{font-size:2.2vw;font-weight:900;margin-bottom:.4vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pod .pscore{color:var(--muted);font-weight:700;margin-bottom:.8vw}
+  .pod .block{border-radius:1.2vw 1.2vw 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:1vw;font-size:4vw;font-weight:900}
+  .pod.p1 .block{height:14vw;background:linear-gradient(180deg,var(--gold2),#c9902a);color:#3a2700}
+  .pod.p2 .block{height:10vw;background:linear-gradient(180deg,#e7ebf5,#9aa3b8);color:#2a2f3c}
+  .pod.p3 .block{height:7vw;background:linear-gradient(180deg,#e7a46b,#9b5d2c);color:#3a1d06}
+  .pod.p1{animation-delay:.6s} .pod.p2{animation-delay:.3s}
+  .final-actions{text-align:center;margin-top:auto}
+  .final-actions .btn{margin:0 .6vw}
+  .btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
+
+  .corner{position:fixed;right:1.2vw;bottom:1vw;display:flex;align-items:center;z-index:5}
+  .mini{font:inherit;font-size:1.1vw;font-weight:700;color:var(--muted);background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:.7vw;padding:.4vw .9vw;margin-left:.5vw;cursor:pointer}
+  .mini:hover,.mini:focus{color:#fff;outline:none;border-color:var(--gold)}
+  .mini-code{font-size:1.1vw;color:var(--muted);margin-left:.8vw}
+  .offline{position:fixed;top:0;left:0;right:0;background:var(--bad);color:#fff;text-align:center;padding:.5vw;font-weight:700;display:none;z-index:10}
+
+  .confetti{position:fixed;top:-3vh;width:.8vw;height:1.4vw;z-index:4;animation:fall linear forwards;pointer-events:none}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+  @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+  @keyframes slide{from{transform:translateX(-3vw);opacity:0}to{transform:none;opacity:1}}
+  @keyframes rise{from{transform:translateY(8vw);opacity:0}to{transform:none;opacity:1}}
+  @keyframes pulse{50%{transform:scale(1.12)}}
+</style>
+</head>
+<body>
+<div class="offline" id="offline">Ryšys su serveriu nutrūko — jungiamasi iš naujo…</div>
+
+<section id="s-connecting" class="screen show">
+  <div class="center"><div class="logo big">PROTMŪŠIS</div><p class="muted" style="margin-top:2vw">Jungiamasi…</p></div>
+</section>
+
+<section id="s-lobby" class="screen">
+  <div class="lobby">
+    <div>
+      <div class="logo big">PROTMŪŠIS</div>
+      <p class="tag" id="tagline">20 klausimų · 60 sekundžių · 3 variantai</p>
+      <div class="players-head"><b id="lobby-count">0</b> žaidėjai prisijungė</div>
+      <div id="lobby-players" class="chips"></div>
+      <button id="btn-start" class="btn" disabled>Pradėti žaidimą ▸</button>
+      <p class="hint" id="start-hint">Laukiama bent vieno žaidėjo</p>
+    </div>
+    <div class="card">
+      <p class="join-title">Nuskenuok telefonu</p>
+      <img id="qr" alt="QR kodas">
+      <p class="join-or">arba atsidaryk</p>
+      <p class="join-url" id="join-base"></p>
+      <p class="join-or">ir įvesk kodą</p>
+      <p class="code" id="room-code">----</p>
+    </div>
+  </div>
+</section>
+
+<section id="s-question" class="screen">
+  <header class="qhead">
+    <div class="qnum" id="q-num"></div>
+    <div class="qcat" id="q-cat"></div>
+    <div class="answered" id="q-answered"></div>
+  </header>
+  <div class="qbody">
+    <div class="timer" id="timer">
+      <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle id="timer-arc" class="arc" cx="60" cy="60" r="54"/></svg>
+      <div class="timer-num" id="timer-num">60</div>
+    </div>
+    <h1 class="qtext" id="q-text"></h1>
+  </div>
+  <div class="options" id="q-options"></div>
+  <div class="qstatus" id="q-status"></div>
+</section>
+
+<section id="s-scores" class="screen">
+  <h2 class="screen-title"><small id="sc-sub"></small>Lyderių lentelė</h2>
+  <div class="board" id="sc-list"></div>
+</section>
+
+<section id="s-final" class="screen">
+  <h2 class="screen-title"><small>Žaidimas baigtas</small><span id="winner-title" class="logo" style="font-size:3.6vw">Nugalėtojas</span></h2>
+  <div class="podium" id="podium"></div>
+  <div class="board small" id="final-list"></div>
+  <div class="final-actions">
+    <button id="btn-again" class="btn">Žaisti dar kartą ▸</button>
+    <button id="btn-lobby" class="btn ghost">Į laukiamąjį</button>
+  </div>
+</section>
+
+<div class="corner">
+  <span class="mini-code" id="corner-code"></span>
+  <button class="mini" id="btn-next" style="display:none">Toliau ▸</button>
+  <button class="mini" id="btn-mute" title="Garsas (M)">🔊</button>
+  <button class="mini" id="btn-fs" title="Visas ekranas (F)">⛶</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script>
+(function () {
+  var socket = io();
+  var S = null, deadline = 0, lastSec = -1, audio = null, muted = false, confettiDone = false;
+  var LETTERS = ['A', 'B', 'C'];
+  var CIRC = 339.29;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function show(id) {
+    var all = document.querySelectorAll('.screen');
+    for (var i = 0; i < all.length; i++) all[i].classList.toggle('show', all[i].id === id);
+  }
+  function playersWord(n) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return 'žaidėjas prisijungė';
+    if (m10 === 0 || (m100 >= 11 && m100 <= 19)) return 'žaidėjų prisijungė';
+    return 'žaidėjai prisijungė';
+  }
+
+  // ---------- Ryšys ----------
+  socket.on('connect', function () {
+    $('offline').style.display = 'none';
+    var code = null;
+    try { code = sessionStorage.getItem('pm_tv_room'); } catch (e) {}
+    socket.emit('tv:hello', { code: code }, function (r) {
+      try { sessionStorage.setItem('pm_tv_room', r.code); } catch (e) {}
+    });
+  });
+  socket.on('disconnect', function () { $('offline').style.display = 'block'; });
+
+  socket.on('state', function (s) {
+    var prev = S;
+    S = s;
+    deadline = Date.now() + (s.remainingMs || 0);
+    render(prev);
+  });
+
+  // ---------- Atvaizdavimas ----------
+  function render(prev) {
+    $('corner-code').textContent = 'Kodas: ' + S.code;
+    var inGame = S.state === 'question' || S.state === 'reveal' || S.state === 'scores';
+    $('btn-next').style.display = inGame ? '' : 'none';
+
+    if (S.state === 'lobby') renderLobby();
+    else if (S.state === 'question' || S.state === 'reveal') renderQuestion(prev);
+    else if (S.state === 'scores') renderScores();
+    else if (S.state === 'final') renderFinal(prev);
+
+    var ps = prev ? prev.state : null;
+    if (S.state === 'question' && (ps !== 'question' || prev.qIndex !== S.qIndex)) { sound('start'); lastSec = -1; }
+    if (S.state === 'reveal' && ps !== 'reveal') sound('reveal');
+    if (S.state === 'final' && ps !== 'final') sound('win');
+    if (S.state !== 'final') confettiDone = false;
+  }
+
+  function renderLobby() {
+    show('s-lobby');
+    $('tagline').textContent = S.total + ' klausimų · ' + S.questionTime + ' sekundžių · 3 variantai';
+    if ($('qr').getAttribute('src') !== S.qr) $('qr').setAttribute('src', S.qr);
+    $('join-base').textContent = S.joinBase.replace(/^https?:\/\//, '');
+    $('room-code').textContent = S.code;
+    var n = S.players.length;
+    $('lobby-count').textContent = n;
+    $('lobby-count').nextSibling.textContent = ' ' + playersWord(n);
+    $('lobby-players').innerHTML = S.players.map(function (p) {
+      return '<span class="chip' + (p.connected ? '' : ' off') + '">' + (p.isHost ? '★ ' : '') + esc(p.name) + '</span>';
+    }).join('') || '<span class="muted">Kol kas niekas neprisijungė…</span>';
+    var btn = $('btn-start');
+    btn.disabled = n === 0;
+    $('start-hint').textContent = n === 0 ? 'Laukiama bent vieno žaidėjo' : 'Spausk čia arba ★ vedėjas gali pradėti iš telefono';
+    if (n > 0 && document.activeElement !== btn) btn.focus();
+  }
+
+  function renderQuestion(prev) {
+    show('s-question');
+    var q = S.question, isReveal = S.state === 'reveal';
+    $('s-question').classList.toggle('reveal', isReveal);
+    $('q-num').textContent = 'Klausimas ' + (S.qIndex + 1) + ' / ' + S.total;
+    $('q-cat').textContent = q.category || '';
+    $('q-text').textContent = q.text;
+    $('q-answered').textContent = 'Atsakė ' + S.answeredCount + ' / ' + S.players.length;
+
+    var html = '';
+    for (var i = 0; i < 3; i++) {
+      var cls = 'opt opt-' + i;
+      var extra = '';
+      if (isReveal) {
+        cls += i === S.correct ? ' correct' : ' wrong';
+        var voters = S.players.filter(function (p) { return p.answer === i; });
+        extra = (i === S.correct ? '<span class="tick">✓</span>' : '') +
+          '<div class="voters">' + voters.map(function (p) { return '<span class="voter">' + esc(p.name) + '</span>'; }).join('') + '</div>';
+      }
+      html += '<div class="' + cls + '"><span class="letter">' + LETTERS[i] + '</span><span class="otext">' + esc(q.options[i]) + '</span>' + extra + '</div>';
+    }
+    $('q-options').innerHTML = html;
+
+    if (isReveal) {
+      var winners = S.players.filter(function (p) { return p.gained > 0; });
+      winners.sort(function (a, b) { return b.gained - a.gained; });
+      $('q-status').innerHTML = winners.length
+        ? '<div class="banner">Teisingai atsakė ' + winners.length + ' iš ' + S.players.length + '</div>' +
+          winners.map(function (p) { return '<span class="chip done">' + esc(p.name) + '<span class="pts">+' + p.gained + '</span></span>'; }).join('')
+        : '<div class="banner" style="color:#ff8a8d">Niekas neatsakė teisingai 😬</div>';
+    } else {
+      var all = S.players.length && S.answeredCount >= S.players.filter(function (p) { return p.connected; }).length;
+      $('q-status').innerHTML = (all ? '<div class="banner">Visi atsakė!</div>' : '') +
+        S.players.map(function (p) {
+          return '<span class="chip' + (p.answered ? ' done' : '') + (p.connected ? '' : ' off') + '">' + (p.answered ? '✓ ' : '') + esc(p.name) + '</span>';
+        }).join('');
+    }
+  }
+
+  function rowsHtml(list, withGain) {
+    return list.map(function (p, i) {
+      return '<div class="row' + (p.rank === 1 ? ' top1' : '') + '" style="animation-delay:' + (i * 0.06) + 's">' +
+        '<span class="rk">' + p.rank + '.</span><span class="nm">' + esc(p.name) + '</span>' +
+        (withGain ? '<span class="gain">' + (p.gained ? '+' + p.gained : '') + '</span>' : '<span class="gain" style="color:var(--muted)">' + p.correctCount + ' ✓</span>') +
+        '<span class="pts">' + p.score + '</span></div>';
+    }).join('');
+  }
+
+  function renderScores() {
+    show('s-scores');
+    $('sc-sub').textContent = 'Po ' + (S.qIndex + 1) + ' iš ' + S.total + ' klausimų';
+    var max = 8, list = S.players.slice(0, max);
+    $('sc-list').innerHTML = rowsHtml(list, true) +
+      (S.players.length > max ? '<div class="more">…ir dar ' + (S.players.length - max) + '</div>' : '');
+  }
+
+  function renderFinal(prev) {
+    show('s-final');
+    var p = S.players;
+    var winners = p.filter(function (x) { return x.rank === 1; });
+    $('winner-title').textContent = !p.length ? 'Žaidimas baigtas' :
+      winners.length > 1 ? 'Lygiosios! 🏆' : '🏆 ' + winners[0].name;
+    var order = [1, 0, 2], html = '';
+    order.forEach(function (idx) {
+      var x = p[idx];
+      if (!x) return;
+      var place = Math.min(x.rank, 3);
+      html += '<div class="pod p' + place + '"><div class="pname">' + esc(x.name) + '</div><div class="pscore">' + x.score + ' tšk.</div><div class="block">' + x.rank + '</div></div>';
+    });
+    $('podium').innerHTML = html;
+    $('final-list').innerHTML = rowsHtml(p.slice(3, 9), false);
+    if (!prev || prev.state !== 'final') {
+      $('btn-again').focus();
+      if (!confettiDone) { confetti(); confettiDone = true; }
+    }
+  }
+
+  function confetti() {
+    var colors = ['#f6c445', '#2f7cf6', '#f08a24', '#a35ad8', '#25c26e', '#ffffff'];
+    for (var i = 0; i < 120; i++) {
+      var d = document.createElement('div');
+      d.className = 'confetti';
+      d.style.left = Math.random() * 100 + 'vw';
+      d.style.background = colors[i % colors.length];
+      d.style.animationDuration = (2.5 + Math.random() * 3) + 's';
+      d.style.animationDelay = (Math.random() * 1.5) + 's';
+      document.body.appendChild(d);
+      setTimeout((function (el) { return function () { el.remove(); }; })(d), 7500);
+    }
+  }
+
+  // ---------- Laikmatis ----------
+  function tick() {
+    requestAnimationFrame(tick);
+    if (!S || S.state !== 'question') return;
+    var ms = Math.max(0, deadline - Date.now());
+    var frac = ms / (S.questionTime * 1000);
+    $('timer-arc').style.strokeDashoffset = (CIRC * (1 - frac)).toFixed(2);
+    var sec = Math.ceil(ms / 1000);
+    if (sec !== lastSec) {
+      lastSec = sec;
+      $('timer-num').textContent = sec;
+      $('timer').classList.toggle('danger', sec <= 10);
+      if (sec <= 10 && sec > 0) sound('tick');
+    }
+  }
+  requestAnimationFrame(tick);
+
+  // ---------- Garsai ----------
+  function ensureAudio() {
+    if (!audio) { try { audio = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} }
+    if (audio && audio.state === 'suspended') audio.resume();
+  }
+  function tone(freq, dur, type, vol, when) {
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.type = type; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, when);
+    g.gain.exponentialRampToValueAtTime(vol, when + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, when + dur);
+    o.connect(g); g.connect(audio.destination);
+    o.start(when); o.stop(when + dur + 0.05);
+  }
+  function sound(kind) {
+    if (muted || !audio) return;
+    var t = audio.currentTime;
+    if (kind === 'tick') tone(lastSec <= 3 ? 1200 : 900, 0.07, 'square', 0.04, t);
+    if (kind === 'start') { tone(523, 0.14, 'triangle', 0.18, t); tone(784, 0.22, 'triangle', 0.18, t + 0.13); }
+    if (kind === 'reveal') [523, 659, 784, 1047].forEach(function (f, i) { tone(f, 0.22, 'triangle', 0.16, t + i * 0.09); });
+    if (kind === 'win') [523, 659, 784, 1047, 784, 1047].forEach(function (f, i) { tone(f, 0.3, 'triangle', 0.18, t + i * 0.14); });
+  }
+  document.addEventListener('click', ensureAudio);
+  document.addEventListener('keydown', ensureAudio);
+
+  // ---------- Valdymas ----------
+  function start() { if (S && S.players.length) socket.emit('host:start'); }
+  function next() { socket.emit('host:next'); }
+  function fullscreen() {
+    var d = document.documentElement;
+    if (!document.fullscreenElement) { (d.requestFullscreen || d.webkitRequestFullscreen || function () {}).call(d); }
+    else if (document.exitFullscreen) document.exitFullscreen();
+  }
+  function toggleMute() { muted = !muted; $('btn-mute').textContent = muted ? '🔇' : '🔊'; }
+
+  $('btn-start').onclick = start;
+  $('btn-again').onclick = start;
+  $('btn-lobby').onclick = function () { socket.emit('host:lobby'); };
+  $('btn-next').onclick = next;
+  $('btn-fs').onclick = fullscreen;
+  $('btn-mute').onclick = toggleMute;
+
+  document.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'm' || k === 'M') toggleMute();
+    else if (k === 'f' || k === 'F') fullscreen();
+    else if (k === 'ArrowRight' || k === 'n' || k === 'N') { if (S && /question|reveal|scores/.test(S.state)) next(); }
+    else if (k === 'Enter' && document.activeElement.tagName !== 'BUTTON') {
+      if (S && (S.state === 'lobby' || S.state === 'final')) start();
+    }
+  });
+})();
+</script>
+</body>
+</html>
