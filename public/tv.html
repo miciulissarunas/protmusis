@@ -367,7 +367,7 @@
       maxZoom: 18,
       attribution: 'Tiles &copy; Esri, Maxar, Earthstar Geographics'
     }).addTo(map);
-    map.setView([54.6980, 25.2600], 12);
+    map.setView([m.lat, m.lng], 14);
     L.marker([m.lat, m.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [28, 28], iconAnchor: [14, 14] }) }).addTo(map);
     setTimeout(function () { map.invalidateSize(); }, 50);
     return map;

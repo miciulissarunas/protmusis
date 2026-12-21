@@ -49,7 +49,7 @@ Klausimai yra faile `questions.json`. Formatas:
 { "level": 1, "category": "Lietuva", "question": "Kuri upė ilgiausia Lietuvoje?", "options": ["Nemunas", "Neris", "Venta"], "answer": 0 }
 ```
 
-`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). Klausimas gali turėti paveikslą: `"image": "https://..."` (arba `/img/flags/lt.svg` vėliavoms), arba žemėlapio tašką: `"map": {"lat": 54.68, "lng": 25.28}` – tada TV rodo Vilniaus žemėlapį be pavadinimų su pažymėtu tašku.
+`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). Klausimas gali turėti paveikslą: `"image": "https://..."` (arba `/img/flags/lt.svg` vėliavoms), arba žemėlapio tašką: `"map": {"lat": 54.68, "lng": 25.28}` – tada TV rodo palydovinį žemėlapį be pavadinimų, priartintą prie pažymėto taško.
 
 `answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
 

@@ -288,7 +288,7 @@
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 18, attribution: 'Tiles &copy; Esri'
       }).addTo(phoneMap);
-      phoneMap.setView([54.6980, 25.2600], 11);
+      phoneMap.setView([q.map.lat, q.map.lng], 14);
       L.marker([q.map.lat, q.map.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }) }).addTo(phoneMap);
       setTimeout(function () { phoneMap.invalidateSize(); }, 50);
     }
