@@ -52,6 +52,7 @@
   .qnum{font-weight:800;color:var(--gold);letter-spacing:.05em}
   .qcat{color:var(--muted);text-transform:uppercase;letter-spacing:.15em;font-size:1.3vw}
   .answered{font-weight:700}
+  .stars{color:var(--gold);letter-spacing:.15em;margin-left:.8vw}
   .qbody{display:flex;align-items:center;flex:1;min-height:0}
   .timer{position:relative;width:13vw;height:13vw;flex:0 0 13vw;margin-right:3.5vw}
   .timer svg{width:100%;height:100%;transform:rotate(-90deg)}
@@ -272,7 +273,9 @@
     var q = S.question, isReveal = S.state === 'reveal';
     $('s-question').classList.toggle('reveal', isReveal);
     $('q-num').textContent = 'Klausimas ' + (S.qIndex + 1) + ' / ' + S.total;
-    $('q-cat').textContent = q.category || '';
+    var lv = q.level || 1, stars = '';
+    for (var k = 1; k <= 5; k++) stars += k <= lv ? '★' : '☆';
+    $('q-cat').innerHTML = esc(q.category || '') + ' <span class="stars">' + stars + '</span>';
     $('q-text').textContent = q.text;
     $('q-answered').textContent = 'Atsakė ' + S.answeredCount + ' / ' + S.players.length;
 

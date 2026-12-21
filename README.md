@@ -25,8 +25,9 @@ Telefonams:  http://192.168.1.23:3000/play
 ## Taisyklės ir taškai
 
 - Kiekvienam klausimui skiriama 60 s. Jei visi atsako anksčiau, žaidimas iškart pereina toliau.
+- Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★), o 20 klausimų žaidime eina po 4 iš kiekvieno lygio, nuo lengviausių.
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
-- Kiekvieną žaidimą iš bazės parenkama 20 atsitiktinių klausimų, o atsakymų variantai sumaišomi.
+- Kiekvieną žaidimą klausimai kiekviename lygyje parenkami atsitiktinai, o atsakymų variantai sumaišomi.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 
 ## TV valdymas klaviatūra / pulteliu
@@ -43,10 +44,10 @@ Telefonams:  http://192.168.1.23:3000/play
 Klausimai yra faile `questions.json`. Formatas:
 
 ```json
-{ "category": "Lietuva", "question": "Kuri upė ilgiausia Lietuvoje?", "options": ["Nemunas", "Neris", "Venta"], "answer": 0 }
+{ "level": 1, "category": "Lietuva", "question": "Kuri upė ilgiausia Lietuvoje?", "options": ["Nemunas", "Neris", "Venta"], "answer": 0 }
 ```
 
-`answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
+`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). `answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
 
 ## Nustatymai (aplinkos kintamieji)
 
@@ -55,8 +56,8 @@ Klausimai yra faile `questions.json`. Formatas:
 | `PORT` | 3000 | Serverio portas |
 | `QUESTION_TIME` | 60 | Sekundės atsakymui |
 | `QUESTIONS_PER_GAME` | 20 | Klausimų skaičius žaidime |
-| `REVEAL_TIME` | 7 | Kiek sekundžių rodomas teisingas atsakymas |
-| `SCORES_TIME` | 6 | Kiek sekundžių rodoma lyderių lentelė |
+| `REVEAL_TIME` | 3.5 | Kiek sekundžių rodomas teisingas atsakymas |
+| `SCORES_TIME` | 2.5 | Kiek sekundžių rodoma lyderių lentelė |
 | `PUBLIC_URL` | – | Viešas adresas QR kodui, pvz. `https://protmusis.tavodomenas.lt` |
 
 Pvz.: `QUESTION_TIME=30 QUESTIONS_PER_GAME=10 npm start`

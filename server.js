@@ -17,8 +17,8 @@ const ALL_QUESTIONS = require('./questions.json');
 const PORT = Number(process.env.PORT) || 3000;
 const QUESTION_TIME = Number(process.env.QUESTION_TIME) || 60;          // sek. atsakyti
 const QUESTIONS_PER_GAME = Number(process.env.QUESTIONS_PER_GAME) || 20;
-const REVEAL_TIME = Number(process.env.REVEAL_TIME) || 7;               // sek. rodomas teisingas atsakymas
-const SCORES_TIME = Number(process.env.SCORES_TIME) || 6;               // sek. rodoma lentelė
+const REVEAL_TIME = Number(process.env.REVEAL_TIME) || 3.5;             // sek. rodomas teisingas atsakymas
+const SCORES_TIME = Number(process.env.SCORES_TIME) || 2.5;             // sek. rodoma lentelė
 const PUBLIC_URL = (process.env.PUBLIC_URL || '').replace(/\/+$/, '');  // pvz. https://zaidimas.mano.lt
 const MAX_PLAYERS = 50;
 const ROOM_TTL_MS = 30 * 60 * 1000;
@@ -67,12 +67,33 @@ function shuffle(arr) {
   return a;
 }
 
+// Sunkumas didėja: klausimai dalijami į 5 lygius po lygiai (20 klausimų → po 4 iš kiekvieno lygio)
+const LEVELS = 5;
 function prepareQuestions() {
-  return shuffle(ALL_QUESTIONS).slice(0, QUESTIONS_PER_GAME).map((q) => {
+  const pools = {};
+  shuffle(ALL_QUESTIONS).forEach((q) => {
+    const lv = Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
+    (pools[lv] = pools[lv] || []).push(q);
+  });
+  const picked = [];
+  for (let i = 0; i < QUESTIONS_PER_GAME; i++) {
+    const want = 1 + Math.floor((i * LEVELS) / QUESTIONS_PER_GAME);
+    // jei norimo lygio klausimų pritrūko – imam artimiausią lygį
+    let q = null;
+    for (let d = 0; d < LEVELS && !q; d++) {
+      for (const lv of [want + d, want - d]) {
+        if (pools[lv] && pools[lv].length) { q = pools[lv].pop(); break; }
+      }
+    }
+    if (!q) break;
+    picked.push(q);
+  }
+  return picked.map((q) => {
     const opts = shuffle(q.options.map((t, i) => ({ t, ok: i === q.answer })));
     return {
       text: q.question,
       category: q.category || '',
+      level: Number(q.level) || 1,
       options: opts.map((o) => o.t),
       correct: opts.findIndex((o) => o.ok),
     };
@@ -132,7 +153,7 @@ function broadcast(room) {
     code: room.code,
     qIndex: room.qIndex,
     total: room.questions.length || QUESTIONS_PER_GAME,
-    question: showQ && q ? { text: q.text, options: q.options, category: q.category } : null,
+    question: showQ && q ? { text: q.text, options: q.options, category: q.category, level: q.level } : null,
     correct: revealed && q ? q.correct : null,
     remainingMs: room.phaseEnd ? Math.max(0, room.phaseEnd - Date.now()) : 0,
     phaseMs: room.phaseDur,
@@ -229,7 +250,7 @@ function checkAllAnswered(room) {
   const active = [...room.players.values()].filter((p) => p.connected);
   if (active.length && active.every((p) => p.answer !== null)) {
     clearTimeout(room.timer);
-    room.timer = setTimeout(() => reveal(room), 1200);
+    room.timer = setTimeout(() => reveal(room), 600);
   }
 }
 
