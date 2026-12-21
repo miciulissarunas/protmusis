@@ -49,17 +49,30 @@
   .bar.danger > div{background:var(--bad)}
   .qtext{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:14px}
   .answers{display:flex;flex-direction:column}
-  .ans{display:flex;align-items:center;text-align:left;border:0;border-radius:14px;margin-bottom:10px;padding:10px 14px;min-height:56px;
-    font:inherit;font-size:17px;font-weight:800;color:#fff;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.25);line-height:1.2}
-  .ans:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
-  .ans .l{flex:0 0 36px;height:36px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:19px;margin-right:12px}
+  /* Atsakymai: tamsiai mėlynas fonas su auksiniu rėmeliu ir nukirstais galais */
+  .ans{--cut:16px;position:relative;display:flex;align-items:center;justify-content:center;border:0;margin:0 0 16px;padding:13px 34px;min-height:58px;
+    font:inherit;font-size:17px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;text-align:center;line-height:1.2;color:#fff;cursor:pointer;
+    background:linear-gradient(180deg,#fff1b8 0%,#e8b64a 22%,#a8701f 50%,#e3ae45 78%,#7a4f14 100%);
+    clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% 100%,var(--cut) 100%);
+    filter:drop-shadow(0 4px 6px rgba(0,0,0,.45));transition:transform .08s}
+  .ans::before{content:"";position:absolute;inset:4px 5px;z-index:0;
+    background:linear-gradient(180deg,#14234f 0%,#0b1636 55%,#081029 100%);
+    clip-path:polygon(0 0,calc(100% - var(--cut) + 3px) 0,100% 100%,calc(var(--cut) - 3px) 100%);
+    box-shadow:inset 0 2px 0 rgba(255,255,255,.12)}
+  .ans > span{position:relative;z-index:1}
+  .ans:active{transform:scale(.97)}
+  .ans:active::before{background:linear-gradient(180deg,#24397a 0%,#16275c 100%)}
+  .ans .l{position:absolute;left:24px;top:50%;transform:translateY(-50%);font-size:14px;font-weight:900;color:#f6c445;letter-spacing:0}
+  .ans-1{margin-left:8px;margin-right:-8px}
+  .ans-2{margin-left:16px;margin-right:-16px}
+  .answers{padding-right:16px}
   .qmedia{margin:0 0 14px;text-align:center}
   .qmedia > img{max-width:100%;max-height:30vh;border-radius:10px;background:#fff}
   .qmedia .map{height:30vh;border-radius:10px;overflow:hidden}
   .pin{width:20px;height:20px;border-radius:50%;background:#e2474b;border:3px solid #fff}
-  .ans-0{background:var(--a)} .ans-1{background:var(--b)} .ans-2{background:var(--c)}
 
-  .big-letter{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:900;color:#fff}
+  .big-letter{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:900;color:#f6c445;
+    background:radial-gradient(circle at 50% 35%,#1d2f66,#0a1433);border:5px solid #e3ae45;box-shadow:0 0 0 2px #7a4f14,0 10px 30px rgba(0,0,0,.5)}
   .res-icon{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:900;color:#fff}
   .res-icon.ok{background:var(--ok);box-shadow:0 0 40px rgba(37,194,110,.5)}
   .res-icon.bad{background:var(--bad);box-shadow:0 0 40px rgba(226,71,75,.4)}
@@ -307,7 +320,6 @@
     show('p-answered');
     var el = $('ad-letter');
     el.textContent = LETTERS[i];
-    el.style.background = ['var(--a)', 'var(--b)', 'var(--c)'][i];
     $('ad-text').textContent = S.question ? S.question.options[i] : '';
     $('ad-count').textContent = 'Atsakė ' + S.answeredCount + ' / ' + S.playerCount;
   }
