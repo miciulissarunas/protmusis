@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#0b1028">
 <title>Protmūšis — žaidėjas</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
 <style>
   :root{
     --bg:#0b1028; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14);
@@ -47,11 +48,15 @@
   .bar > div{height:100%;width:100%;background:var(--gold);border-radius:8px;transform-origin:left center}
   .bar.danger > div{background:var(--bad)}
   .qtext{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:14px}
-  .answers{display:flex;flex-direction:column;flex:1}
-  .ans{flex:1;min-height:84px;display:flex;align-items:center;text-align:left;border:0;border-radius:18px;margin-bottom:12px;padding:14px 18px;
-    font:inherit;font-size:19px;font-weight:800;color:#fff;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.25)}
-  .ans:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
-  .ans .l{flex:0 0 52px;height:52px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:26px;margin-right:14px}
+  .answers{display:flex;flex-direction:column}
+  .ans{display:flex;align-items:center;text-align:left;border:0;border-radius:14px;margin-bottom:10px;padding:10px 14px;min-height:56px;
+    font:inherit;font-size:17px;font-weight:800;color:#fff;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.25);line-height:1.2}
+  .ans:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+  .ans .l{flex:0 0 36px;height:36px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:19px;margin-right:12px}
+  .qmedia{margin:0 0 14px;text-align:center}
+  .qmedia img{max-width:100%;max-height:30vh;border-radius:10px;background:#fff}
+  .qmedia .map{height:30vh;border-radius:10px;overflow:hidden}
+  .pin{width:20px;height:20px;border-radius:50%;background:#e2474b;border:3px solid #fff}
   .ans-0{background:var(--a)} .ans-1{background:var(--b)} .ans-2{background:var(--c)}
 
   .big-letter{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:900;color:#fff}
@@ -107,6 +112,7 @@
   <div class="qtop"><span class="num" id="q-num"></span><span class="sec" id="q-sec">60</span></div>
   <div class="bar" id="q-bar"><div id="q-bar-fill"></div></div>
   <div class="qtext" id="q-text"></div>
+  <div class="qmedia" id="q-media"></div>
   <div class="answers" id="q-answers"></div>
 </section>
 
@@ -152,6 +158,7 @@
 </section>
 
 <script src="/socket.io/socket.io.js"></script>
+<script src="/vendor/leaflet/leaflet.js"></script>
 <script>
 (function () {
   var socket = io();
@@ -256,8 +263,35 @@
       html += '<button class="ans ans-' + i + '" data-i="' + i + '"><span class="l">' + LETTERS[i] + '</span><span>' + esc(S.question.options[i]) + '</span></button>';
     }
     $('q-answers').innerHTML = html;
+    renderMedia(S.question);
     var btns = $('q-answers').querySelectorAll('.ans');
     for (var j = 0; j < btns.length; j++) btns[j].onclick = pick;
+  }
+
+  var phoneMap = null;
+  function renderMedia(q) {
+    var box = $('q-media');
+    if (phoneMap) { phoneMap.remove(); phoneMap = null; }
+    box.innerHTML = '';
+    box.style.display = (q.image || q.map) ? '' : 'none';
+    if (q.image) {
+      var img = new Image();
+      img.alt = '';
+      img.src = q.image;
+      box.appendChild(img);
+    } else if (q.map && window.L) {
+      var div = document.createElement('div');
+      div.className = 'map';
+      box.appendChild(div);
+      phoneMap = L.map(div, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false,
+        boxZoom: false, keyboard: false, touchZoom: false });
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
+        subdomains: 'abcd', maxZoom: 18, attribution: '&copy; OpenStreetMap &copy; CARTO'
+      }).addTo(phoneMap);
+      phoneMap.setView([54.6955, 25.2650], 11);
+      L.marker([q.map.lat, q.map.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }) }).addTo(phoneMap);
+      setTimeout(function () { phoneMap.invalidateSize(); }, 50);
+    }
   }
 
   function pick(e) {

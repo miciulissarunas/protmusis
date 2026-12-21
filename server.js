@@ -8,10 +8,16 @@ const express = require('express');
 const http = require('http');
 const os = require('os');
 const path = require('path');
+const fs = require('fs');
+const crypto = require('crypto');
 const QRCode = require('qrcode');
 const { Server } = require('socket.io');
 
 const ALL_QUESTIONS = require('./questions.json');
+// Pastovus kiekvieno klausimo ID (pagal tekstą ir vaizdą)
+ALL_QUESTIONS.forEach((q) => {
+  q.id = crypto.createHash('sha1').update(q.question + '|' + (q.image || '') + '|' + JSON.stringify(q.map || '')).digest('hex').slice(0, 10);
+});
 
 // ---- Nustatymai (galima keisti per aplinkos kintamuosius) ----
 const PORT = Number(process.env.PORT) || 3000;
@@ -22,6 +28,21 @@ const SCORES_TIME = Number(process.env.SCORES_TIME) || 2.5;             // sek. 
 const PUBLIC_URL = (process.env.PUBLIC_URL || '').replace(/\/+$/, '');  // pvz. https://zaidimas.mano.lt
 const MAX_PLAYERS = 50;
 const ROOM_TTL_MS = 30 * 60 * 1000;
+const DATA_DIR = process.env.DATA_DIR || path.join(require('os').homedir(), '.protmusis');
+const USED_FILE = path.join(DATA_DIR, 'used.json');
+
+// ---- Jau užduoti klausimai (bendri visiems žaidimams, išlieka po perkrovimo) ----
+const USED = new Set();
+try { JSON.parse(fs.readFileSync(USED_FILE, 'utf8')).forEach((id) => USED.add(id)); } catch (e) { /* dar nėra */ }
+let saveTimer = null;
+function saveUsed() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    fs.mkdir(DATA_DIR, { recursive: true }, () => {
+      fs.writeFile(USED_FILE, JSON.stringify([...USED]), () => {});
+    });
+  }, 500);
+}
 
 const app = express();
 const server = http.createServer(app);
@@ -68,7 +89,7 @@ function shuffle(arr) {
 }
 
 // Sunkumas didėja: klausimai turi 5 lygius, žaidimas eina nuo lengviausių prie sunkiausių.
-// Kambarys įsimena jau užduotus klausimus, todėl kitame žaidime jie nesikartoja,
+// Jau užduoti klausimai įsimenami (diske ir TV naršyklėje), todėl nesikartoja ir po perkrovimo,
 // kol neišnaudojami visi to lygio klausimai.
 const LEVELS = 5;
 // Kiek klausimų iš kiekvieno lygio: trumpa lengva pradžia, daugiausia sunkių pabaigoje.
@@ -85,7 +106,7 @@ function levelPlan(n) {
 }
 const levelOf = (q) => Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
 function prepareQuestions(room) {
-  const used = room.usedQuestions || (room.usedQuestions = new Set());
+  const used = USED;
   const plan = levelPlan(QUESTIONS_PER_GAME);
   const need = {};
   plan.forEach((lv) => { need[lv] = (need[lv] || 0) + 1; });
@@ -93,9 +114,9 @@ function prepareQuestions(room) {
   const pools = {};
   for (let lv = 1; lv <= LEVELS; lv++) {
     const all = ALL_QUESTIONS.filter((q) => levelOf(q) === lv);
-    let fresh = all.filter((q) => !used.has(q.question));
+    let fresh = all.filter((q) => !used.has(q.id));
     if (fresh.length < (need[lv] || 0)) {        // lygis išnaudotas – pradedam iš naujo
-      all.forEach((q) => used.delete(q.question));
+      all.forEach((q) => used.delete(q.id));
       fresh = all;
     }
     pools[lv] = shuffle(fresh);
@@ -110,15 +131,20 @@ function prepareQuestions(room) {
       }
     }
     if (!q) break;
-    used.add(q.question);
+    used.add(q.id);
     picked.push(q);
   }
+  saveUsed();
   return picked.map((q) => {
     const opts = shuffle(q.options.map((t, i) => ({ t, ok: i === q.answer })));
     return {
       text: q.question,
+      id: q.id,
       category: q.category || '',
       level: Number(q.level) || 1,
+      image: q.image || null,
+      imageType: q.imageType || null,
+      map: q.map || null,
       options: opts.map((o) => o.t),
       correct: opts.findIndex((o) => o.ok),
     };
@@ -178,7 +204,7 @@ function broadcast(room) {
     code: room.code,
     qIndex: room.qIndex,
     total: room.questions.length || QUESTIONS_PER_GAME,
-    question: showQ && q ? { text: q.text, options: q.options, category: q.category, level: q.level } : null,
+    question: showQ && q ? { id: q.id, text: q.text, options: q.options, category: q.category, level: q.level, image: q.image, imageType: q.imageType, map: q.map } : null,
     correct: revealed && q ? q.correct : null,
     remainingMs: room.phaseEnd ? Math.max(0, room.phaseEnd - Date.now()) : 0,
     phaseMs: room.phaseDur,
@@ -298,6 +324,12 @@ function roomOf(socket, needHost) {
 io.on('connection', (socket) => {
   // TV ekranas
   socket.on('tv:hello', async (data, ack) => {
+    // TV naršyklė prisimena, kokie klausimai jau buvo – sujungiam su serverio sąrašu
+    if (data && Array.isArray(data.used)) {
+      const known = new Set(ALL_QUESTIONS.map((q) => q.id));
+      data.used.slice(-3000).forEach((id) => { if (known.has(id)) USED.add(id); });
+      saveUsed();
+    }
     let room = data && data.code ? rooms.get(String(data.code)) : null;
     if (!room) room = await createRoom(socket.handshake.headers);
     socket.data.tvRoom = room.code;

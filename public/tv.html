@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Protmūšis — TV</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
 <style>
   :root{
     --bg:#090d22; --bg2:#141a3d; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.12);
@@ -63,6 +64,17 @@
   .timer-num{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:4.6vw;font-weight:900}
   .timer.danger .timer-num{color:#ff8a8d;animation:pulse 1s infinite}
   .qtext{font-size:3.4vw;line-height:1.2;font-weight:800}
+  .qcol{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;height:100%}
+  #s-question.has-media .qtext{font-size:2.4vw;margin-bottom:1vw}
+  .qmedia{display:none;flex:1;min-height:0;align-items:center;justify-content:center}
+  #s-question.has-media .qmedia{display:flex}
+  .qmedia img{max-width:100%;max-height:100%;border-radius:1vw;box-shadow:0 1vw 3vw rgba(0,0,0,.45);background:#fff}
+  .qmedia img.flag{border:.2vw solid rgba(255,255,255,.25)}
+  .qmedia .map{width:100%;height:100%;border-radius:1vw;overflow:hidden;box-shadow:0 1vw 3vw rgba(0,0,0,.45)}
+  .qmedia .err{color:var(--muted)}
+  #s-question.has-media .qbody{min-height:42vh}
+  .pin{width:28px;height:28px;border-radius:50%;background:#e2474b;border:4px solid #fff;box-shadow:0 0 0 0 rgba(226,71,75,.7);animation:ping 1.4s infinite}
+  @keyframes ping{0%{box-shadow:0 0 0 0 rgba(226,71,75,.7)}100%{box-shadow:0 0 0 26px rgba(226,71,75,0)}}
   .options{display:grid;grid-template-columns:1fr 1fr 1fr;grid-gap:2vw;margin-top:1.5vw}
   .opt{position:relative;border-radius:1.6vw;padding:1.8vw 1.8vw 1.6vw;min-height:12vw;display:flex;flex-direction:column;
     background:var(--card);border:.25vw solid transparent;transition:all .4s ease}
@@ -167,7 +179,10 @@
       <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle id="timer-arc" class="arc" cx="60" cy="60" r="54"/></svg>
       <div class="timer-num" id="timer-num">60</div>
     </div>
-    <h1 class="qtext" id="q-text"></h1>
+    <div class="qcol">
+      <h1 class="qtext" id="q-text"></h1>
+      <div class="qmedia" id="q-media"></div>
+    </div>
   </div>
   <div class="options" id="q-options"></div>
   <div class="qstatus" id="q-status"></div>
@@ -196,6 +211,7 @@
 </div>
 
 <script src="/socket.io/socket.io.js"></script>
+<script src="/vendor/leaflet/leaflet.js"></script>
 <script>
 (function () {
   var socket = io();
@@ -221,7 +237,7 @@
     $('offline').style.display = 'none';
     var code = null;
     try { code = sessionStorage.getItem('pm_tv_room'); } catch (e) {}
-    socket.emit('tv:hello', { code: code }, function (r) {
+    socket.emit('tv:hello', { code: code, used: loadUsed() }, function (r) {
       try { sessionStorage.setItem('pm_tv_room', r.code); } catch (e) {}
     });
   });
@@ -279,6 +295,8 @@
     for (var k = 1; k <= 5; k++) stars += k <= lv ? '★' : '☆';
     $('q-cat').innerHTML = esc(q.category || '') + ' <span class="stars">' + stars + '</span>';
     $('q-text').textContent = q.text;
+    renderMedia(q);
+    if (!isReveal) rememberUsed(q.id);
     $('q-answered').textContent = 'Atsakė ' + S.answeredCount + ' / ' + S.players.length;
 
     var html = '';
@@ -309,6 +327,60 @@
           return '<span class="chip' + (p.answered ? ' done' : '') + (p.connected ? '' : ' off') + '">' + (p.answered ? '✓ ' : '') + esc(p.name) + '</span>';
         }).join('');
     }
+  }
+
+  // ---------- Paveikslai / vėliavos / žemėlapis ----------
+  var mediaFor = null, leafletMap = null;
+  function renderMedia(q) {
+    var box = $('q-media');
+    var has = !!(q.image || q.map);
+    $('s-question').classList.toggle('has-media', has);
+    var key = q.id;
+    if (mediaFor === key) return;
+    mediaFor = key;
+    if (leafletMap) { leafletMap.remove(); leafletMap = null; }
+    box.innerHTML = '';
+    if (q.image) {
+      var img = new Image();
+      img.alt = '';
+      if (q.imageType === 'flag') img.className = 'flag';
+      img.onerror = function () { box.innerHTML = '<p class="err">Paveikslėlio nepavyko įkelti</p>'; };
+      img.src = q.image;
+      box.appendChild(img);
+    } else if (q.map && window.L) {
+      var div = document.createElement('div');
+      div.className = 'map';
+      box.appendChild(div);
+      leafletMap = makeMap(div, q.map);
+    }
+  }
+  function makeMap(el, m) {
+    var map = L.map(el, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false,
+      boxZoom: false, keyboard: false, touchZoom: false, attributionControl: true });
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
+      subdomains: 'abcd', maxZoom: 18,
+      attribution: '&copy; OpenStreetMap &copy; CARTO'
+    }).addTo(map);
+    map.setView([54.6955, 25.2650], 12);
+    L.marker([m.lat, m.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [28, 28], iconAnchor: [14, 14] }) }).addTo(map);
+    setTimeout(function () { map.invalidateSize(); }, 50);
+    return map;
+  }
+
+  // ---------- Panaudotų klausimų atmintis (kad nesikartotų ir po perkrovimo) ----------
+  function loadUsed() {
+    try { return JSON.parse(localStorage.getItem('pm_used') || '[]'); } catch (e) { return []; }
+  }
+  function rememberUsed(id) {
+    if (!id) return;
+    try {
+      var list = loadUsed();
+      if (list.indexOf(id) === -1) {
+        list.push(id);
+        if (list.length > 3000) list = list.slice(-3000);
+        localStorage.setItem('pm_used', JSON.stringify(list));
+      }
+    } catch (e) {}
   }
 
   function rowsHtml(list, withGain, asked) {

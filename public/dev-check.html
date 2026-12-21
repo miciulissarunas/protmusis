@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>check</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<style>body{font-family:sans-serif;margin:8px;background:#fff}.g{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.c{border:1px solid #ccc;font-size:12px}.m{height:230px}.bad{background:#f99}#imgs .c img{height:60px}#imgs{grid-template-columns:repeat(8,1fr)}</style></head><body>
+<div id="sum"></div><div class="g" id="maps"></div><div class="g" id="imgs"></div>
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script>
+fetch('/dev-questions.json').then(r=>r.json()).then(qs=>{
+  var maps=qs.filter(q=>q.map), imgs=qs.filter(q=>q.image), bad=0, done=0;
+  maps.forEach(q=>{var c=document.createElement('div');c.className='c';c.innerHTML='<b>'+q.options[q.answer]+'</b><div class="m"></div>';document.getElementById('maps').appendChild(c);
+    var m=L.map(c.querySelector('.m'),{zoomControl:false,attributionControl:false}).setView([q.map.lat,q.map.lng],14);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(m);L.circleMarker([q.map.lat,q.map.lng],{radius:9,color:'#f00',fillOpacity:.6}).addTo(m);});
+  imgs.forEach(q=>{var c=document.createElement('div');c.className='c';var i=new Image();i.onload=()=>{done++;sum()};i.onerror=()=>{bad++;done++;c.classList.add('bad');c.title='BAD';sum()};i.src=q.image;c.appendChild(i);c.appendChild(document.createTextNode(' '+q.options[q.answer]));document.getElementById('imgs').appendChild(c);});
+  function sum(){document.getElementById('sum').textContent='paveikslai: '+done+'/'+imgs.length+' įkelta, blogų: '+bad+' '+[...document.querySelectorAll('.bad')].map(x=>x.textContent).join('; ');}
+});
+</script></body></html>

@@ -1,0 +1,143 @@
+# lygis|kategorija|klausimas|teisingas|klaidingas|klaidingas|media
+# media: wiki:<Vikipedijos failo vardas> | flag:<šalies kodas> | map:<platuma>,<ilguma>
+2|Menas|Kas nutapė šį paveikslą?|Leonardas da Vinčis|Mikelandželas|Rafaelis|wiki:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
+2|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Klodas Monė|Polis Gogenas|wiki:VanGogh-starry_night_ballance1.jpg
+2|Menas|Kaip vadinasi šis kūrinys?|„Paskutinė vakarienė“|„Atėnų mokykla“|„Adomo sukūrimas“|wiki:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg
+3|Menas|Kas sukūrė šį kūrinį?|Kacušika Hokusajus|Utagava Hirošigė|Kitagava Utamaro|wiki:Tsunami_by_hokusai_19th_century.jpg
+3|Menas|Kas nutapė šį paveikslą?|Johanas Vermejeris|Rembrantas|Francas Halsas|wiki:1665_Girl_with_a_Pearl_Earring.jpg
+3|Menas|Kaip vadinasi šis paveikslas?|„Veneros gimimas“|„Pavasaris“|„Galatėjos triumfas“|wiki:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
+3|Menas|Kas nutapė šį paveikslą?|Edvardas Munkas|Gustavas Klimtas|Egonas Šylė|wiki:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+3|Menas|Kas nutapė šį paveikslą?|Gustavas Klimtas|Edvardas Munkas|Alfonsas Mucha|wiki:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+3|Menas|Kaip vadinasi ši freska?|„Adomo sukūrimas“|„Paskutinis teismas“|„Atėnų mokykla“|wiki:Michelangelo_-_Creation_of_Adam_(cropped).jpg
+3|Menas|Kas nutapė šį paveikslą?|Klodas Monė|Eduardas Manė|Kamilis Pisaro|wiki:Monet_-_Impression,_Sunrise.jpg
+3|Menas|Kas nutapė šį paveikslą?|Mikalojus Konstantinas Čiurlionis|Antanas Žmuidzinavičius|Petras Kalpokas|wiki:Mikalojus_Konstantinas_Ciurlionis_-_REX_-_1909.jpg
+4|Menas|Kaip vadinasi šis paveikslas?|„Naktinė sargyba“|„Anatomijos pamoka“|„Sindikai“|wiki:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg
+4|Menas|Kas nutapė šį paveikslą?|Pyteris Brueghelis vyresnysis|Hieronimas Boschas|Albrechtas Diureris|wiki:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg
+4|Menas|Kas nutapė šį paveikslą?|Kasparas Davidas Frydrichas|Viljamas Tiorneris|Džonas Konsteblis|wiki:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+4|Menas|Kas nutapė šį paveikslą?|Ežénas Delakrua|Žakas Lui Davidas|Teodoras Žeriko|wiki:La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024.jpg
+4|Menas|Kas nutapė šį paveikslą?|Žoržas Sera|Polis Sinjakas|Ogiustas Renuaras|wiki:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg
+4|Menas|Kas nutapė šį paveikslą?|Djegas Velaskesas|Fransiskas Goja|El Grekas|wiki:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg
+4|Menas|Kas nutapė šį paveikslą?|Hieronimas Boschas|Pyteris Brueghelis vyresnysis|Janas van Eikas|wiki:The_Garden_of_earthly_delights.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Polis Gogenas|Anri de Tulūz-Lotrekas|wiki:Van_Gogh_-_Terrace_of_a_Café_at_Night_(Place_du_Forum)_1888.jpg
+4|Menas|Kas nutapė šį paveikslą?|Ogiustas Renuaras|Edgaras Dega|Eduardas Manė|wiki:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg
+4|Menas|Kas nutapė šį paveikslą?|Leonardas da Vinčis|Rafaelis|Ticianas|wiki:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg
+4|Menas|Kaip vadinasi ši freska?|„Atėnų mokykla“|„Paskutinė vakarienė“|„Adomo sukūrimas“|wiki:"The_School_of_Athens"_by_Raffaello_Sanzio_da_Urbino.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Polis Gogenas|Polis Sezanas|wiki:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg
+4|Menas|Kas nutapė šį paveikslą?|Johanas Vermejeris|Pyteris de Hochas|Rembrantas|wiki:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png
+4|Menas|Kas nutapė šį paveikslą?|Klodas Monė|Ogiustas Renuaras|Alfredas Sislėjus|wiki:Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Polis Gogenas|Edvardas Munkas|wiki:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_(1889,_Courtauld_Institute).jpg
+4|Menas|Kas nutapė šį paveikslą?|Mikalojus Konstantinas Čiurlionis|Antanas Žmuidzinavičius|Kazimieras Šimonis|wiki:Biciulyste.jpg
+5|Menas|Kas nutapė šį paveikslą?|Janas van Eikas|Hansas Holbeinas jaunesnysis|Albrechtas Diureris|wiki:The_Arnolfini_portrait_(1434).jpg
+5|Menas|Kas nutapė šį paveikslą?|Džeimsas Vistleris|Džonas Singeris Sardžentas|Eduardas Manė|wiki:Whistlers_Mother_high_res.jpg
+5|Menas|Kas nutapė šį paveikslą?|Ivanas Aivazovskis|Ivanas Šiškinas|Ilja Repinas|wiki:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg
+5|Menas|Kas nutapė šį paveikslą?|Džonas Konsteblis|Viljamas Tiorneris|Tomas Geinsboro|wiki:John_Constable_-_The_Hay_Wain_(1821).jpg
+5|Menas|Kas nutapė šį paveikslą?|Viljamas Tiorneris|Džonas Konsteblis|Kasparas Davidas Frydrichas|wiki:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+5|Menas|Kas nutapė šį paveikslą?|Žanas Fransua Milė|Gustavas Kurbė|Kamilis Koro|wiki:Jean-François_Millet_-_Gleaners_-_Google_Art_Project_2.jpg
+5|Menas|Kas nutapė šį paveikslą?|Fransiskas Goja|Djegas Velaskesas|Ežénas Delakrua|wiki:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg
+5|Menas|Kas nutapė šį paveikslą?|Teodoras Žeriko|Ežénas Delakrua|Žakas Lui Davidas|wiki:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg
+5|Menas|Kas nutapė šį paveikslą?|Pyteris Brueghelis vyresnysis|Pyteris Paulius Rubensas|Hieronimas Boschas|wiki:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+5|Menas|Kas nutapė šį paveikslą?|Ilja Repinas|Ivanas Aivazovskis|Vasilijus Surikovas|wiki:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg
+5|Menas|Kas nutapė šį paveikslą?|Polis Sezanas|Polis Gogenas|Edgaras Dega|wiki:Les_Joueurs_de_cartes,_par_Paul_Cézanne.jpg
+5|Menas|Kas nutapė šį paveikslą?|Žanas Onorė Fragonaras|Fransua Bušė|Antuanas Vato|wiki:The_Swing_(P430).jpg
+5|Menas|Kas nutapė šį paveikslą?|Sandras Botičelis|Rafaelis|Ticianas|wiki:Botticelli-primavera.jpg
+5|Menas|Kas nutapė šį paveikslą?|Anri Ruso|Polis Gogenas|Anri Matisas|wiki:La_Bohémienne_endormie.jpg
+5|Menas|Kas nutapė šį paveikslą?|Hansas Holbeinas jaunesnysis|Albrechtas Diureris|Lukas Kranachas vyresnysis|wiki:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+1|Vėliavos|Kurios šalies vėliava?|Lietuvos|Bolivijos|Ganos|flag:lt
+1|Vėliavos|Kurios šalies vėliava?|Vokietijos|Belgijos|Austrijos|flag:de
+1|Vėliavos|Kurios šalies vėliava?|Prancūzijos|Italijos|Nyderlandų|flag:fr
+1|Vėliavos|Kurios šalies vėliava?|Italijos|Airijos|Meksikos|flag:it
+1|Vėliavos|Kurios šalies vėliava?|Japonijos|Kinijos|Pietų Korėjos|flag:jp
+1|Vėliavos|Kurios šalies vėliava?|Jungtinės Karalystės|Australijos|Naujosios Zelandijos|flag:gb
+1|Vėliavos|Kurios šalies vėliava?|Kanados|JAV|Šveicarijos|flag:ca
+1|Vėliavos|Kurios šalies vėliava?|JAV|Liberijos|Malaizijos|flag:us
+1|Vėliavos|Kurios šalies vėliava?|Ispanijos|Portugalijos|Italijos|flag:es
+1|Vėliavos|Kurios šalies vėliava?|Švedijos|Suomijos|Norvegijos|flag:se
+2|Vėliavos|Kurios šalies vėliava?|Latvijos|Austrijos|Lenkijos|flag:lv
+2|Vėliavos|Kurios šalies vėliava?|Estijos|Latvijos|Suomijos|flag:ee
+2|Vėliavos|Kurios šalies vėliava?|Lenkijos|Austrijos|Latvijos|flag:pl
+2|Vėliavos|Kurios šalies vėliava?|Ukrainos|Švedijos|Kazachstano|flag:ua
+2|Vėliavos|Kurios šalies vėliava?|Suomijos|Švedijos|Islandijos|flag:fi
+2|Vėliavos|Kurios šalies vėliava?|Norvegijos|Danijos|Islandijos|flag:no
+2|Vėliavos|Kurios šalies vėliava?|Danijos|Šveicarijos|Norvegijos|flag:dk
+2|Vėliavos|Kurios šalies vėliava?|Šveicarijos|Danijos|Austrijos|flag:ch
+2|Vėliavos|Kurios šalies vėliava?|Graikijos|Izraelio|Urugvajaus|flag:gr
+2|Vėliavos|Kurios šalies vėliava?|Nyderlandų|Prancūzijos|Rusijos|flag:nl
+2|Vėliavos|Kurios šalies vėliava?|Brazilijos|Portugalijos|Argentinos|flag:br
+2|Vėliavos|Kurios šalies vėliava?|Kinijos|Vietnamo|Šiaurės Korėjos|flag:cn
+2|Vėliavos|Kurios šalies vėliava?|Pietų Korėjos|Japonijos|Mongolijos|flag:kr
+2|Vėliavos|Kurios šalies vėliava?|Airijos|Italijos|Dramblio Kaulo Kranto|flag:ie
+3|Vėliavos|Kurios šalies vėliava?|Belgijos|Vokietijos|Rumunijos|flag:be
+3|Vėliavos|Kurios šalies vėliava?|Austrijos|Latvijos|Peru|flag:at
+3|Vėliavos|Kurios šalies vėliava?|Vengrijos|Italijos|Bulgarijos|flag:hu
+3|Vėliavos|Kurios šalies vėliava?|Portugalijos|Ispanijos|Brazilijos|flag:pt
+3|Vėliavos|Kurios šalies vėliava?|Turkijos|Tuniso|Pakistano|flag:tr
+3|Vėliavos|Kurios šalies vėliava?|Izraelio|Graikijos|Suomijos|flag:il
+3|Vėliavos|Kurios šalies vėliava?|Indijos|Nigerio|Irano|flag:in
+3|Vėliavos|Kurios šalies vėliava?|Meksikos|Italijos|Airijos|flag:mx
+3|Vėliavos|Kurios šalies vėliava?|Argentinos|Urugvajaus|Nikaragvos|flag:ar
+3|Vėliavos|Kurios šalies vėliava?|Pietų Afrikos Respublikos|Jamaikos|Zimbabvės|flag:za
+3|Vėliavos|Kurios šalies vėliava?|Čekijos|Slovakijos|Filipinų|flag:cz
+3|Vėliavos|Kurios šalies vėliava?|Kroatijos|Serbijos|Slovėnijos|flag:hr
+3|Vėliavos|Kurios šalies vėliava?|Rusijos|Serbijos|Slovakijos|flag:ru
+3|Vėliavos|Kurios šalies vėliava?|Islandijos|Norvegijos|Suomijos|flag:is
+4|Vėliavos|Kurios šalies vėliava?|Rumunijos|Moldovos|Andoros|flag:ro
+4|Vėliavos|Kurios šalies vėliava?|Slovakijos|Slovėnijos|Rusijos|flag:sk
+4|Vėliavos|Kurios šalies vėliava?|Slovėnijos|Slovakijos|Kroatijos|flag:si
+4|Vėliavos|Kurios šalies vėliava?|Bulgarijos|Vengrijos|Lietuvos|flag:bg
+4|Vėliavos|Kurios šalies vėliava?|Serbijos|Rusijos|Juodkalnijos|flag:rs
+4|Vėliavos|Kurios šalies vėliava?|Nigerijos|Airijos|Dramblio Kaulo Kranto|flag:ng
+4|Vėliavos|Kurios šalies vėliava?|Jamaikos|Pietų Afrikos Respublikos|Tanzanijos|flag:jm
+4|Vėliavos|Kurios šalies vėliava?|Kubos|Puerto Riko|Čilės|flag:cu
+4|Vėliavos|Kurios šalies vėliava?|Čilės|Kubos|Panamos|flag:cl
+4|Vėliavos|Kurios šalies vėliava?|Kolumbijos|Ekvadoro|Venesuelos|flag:co
+4|Vėliavos|Kurios šalies vėliava?|Peru|Kanados|Austrijos|flag:pe
+4|Vėliavos|Kurios šalies vėliava?|Egipto|Sirijos|Irako|flag:eg
+4|Vėliavos|Kurios šalies vėliava?|Pakistano|Turkijos|Alžyro|flag:pk
+4|Vėliavos|Kurios šalies vėliava?|Vietnamo|Kinijos|Šiaurės Korėjos|flag:vn
+4|Vėliavos|Kurios šalies vėliava?|Tailando|Kosta Rikos|Kambodžos|flag:th
+4|Vėliavos|Kurios šalies vėliava?|Naujosios Zelandijos|Australijos|Fidžio|flag:nz
+4|Vėliavos|Kurios šalies vėliava?|Australijos|Naujosios Zelandijos|Jungtinės Karalystės|flag:au
+4|Vėliavos|Kurios šalies vėliava?|Kenijos|Ugandos|Malavio|flag:ke
+5|Vėliavos|Kurios šalies vėliava?|Mongolijos|Kazachstano|Kirgizijos|flag:mn
+5|Vėliavos|Kurios šalies vėliava?|Kazachstano|Kirgizijos|Uzbekistano|flag:kz
+5|Vėliavos|Kurios šalies vėliava?|Kirgizijos|Turkmėnistano|Kazachstano|flag:kg
+5|Vėliavos|Kurios šalies vėliava?|Butano|Nepalo|Šri Lankos|flag:bt
+5|Vėliavos|Kurios šalies vėliava?|Nepalo|Butano|Laoso|flag:np
+5|Vėliavos|Kurios šalies vėliava?|Šri Lankos|Butano|Indijos|flag:lk
+5|Vėliavos|Kurios šalies vėliava?|Maltos|Monako|Lenkijos|flag:mt
+5|Vėliavos|Kurios šalies vėliava?|Kipro|Maltos|Bosnijos ir Hercegovinos|flag:cy
+5|Vėliavos|Kurios šalies vėliava?|Moldovos|Rumunijos|Andoros|flag:md
+5|Vėliavos|Kurios šalies vėliava?|Sakartvelo (Gruzijos)|Armėnijos|Jungtinės Karalystės|flag:ge
+5|Vėliavos|Kurios šalies vėliava?|Armėnijos|Kolumbijos|Azerbaidžano|flag:am
+5|Vėliavos|Kurios šalies vėliava?|Azerbaidžano|Uzbekistano|Turkmėnistano|flag:az
+5|Vėliavos|Kurios šalies vėliava?|Uzbekistano|Azerbaidžano|Tadžikistano|flag:uz
+5|Vėliavos|Kurios šalies vėliava?|Laoso|Kambodžos|Tailando|flag:la
+5|Vėliavos|Kurios šalies vėliava?|Kambodžos|Laoso|Mianmaro|flag:kh
+5|Vėliavos|Kurios šalies vėliava?|Mianmaro|Lietuvos|Ganos|flag:mm
+5|Vėliavos|Kurios šalies vėliava?|Bolivijos|Ganos|Lietuvos|flag:bo
+5|Vėliavos|Kurios šalies vėliava?|Paragvajaus|Nyderlandų|Kroatijos|flag:py
+5|Vėliavos|Kurios šalies vėliava?|Urugvajaus|Argentinos|Graikijos|flag:uy
+5|Vėliavos|Kurios šalies vėliava?|Etiopijos|Bolivijos|Ganos|flag:et
+5|Vėliavos|Kurios šalies vėliava?|Ganos|Bolivijos|Etiopijos|flag:gh
+5|Vėliavos|Kurios šalies vėliava?|Senegalo|Malio|Gvinėjos|flag:sn
+5|Vėliavos|Kurios šalies vėliava?|Malio|Senegalo|Gvinėjos|flag:ml
+5|Vėliavos|Kurios šalies vėliava?|Gvinėjos|Malio|Senegalo|flag:gn
+5|Vėliavos|Kurios šalies vėliava?|Tanzanijos|Jamaikos|Pietų Afrikos Respublikos|flag:tz
+5|Vėliavos|Kurios šalies vėliava?|Madagaskaro|Mauricijaus|Bangladešo|flag:mg
+5|Vėliavos|Kurios šalies vėliava?|Bangladešo|Japonijos|Palau|flag:bd
+3|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Senamiestis|Naujamiestis|Užupis|map:54.6810,25.2870
+3|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žvėrynas|Šnipiškės|Antakalnis|map:54.6930,25.2510
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Antakalnis|Žirmūnai|Naujininkai|map:54.7010,25.3270
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šnipiškės|Žvėrynas|Žirmūnai|map:54.6970,25.2830
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Užupis|Senamiestis|Antakalnis|map:54.6800,25.3000
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Naujamiestis|Senamiestis|Naujininkai|map:54.6780,25.2620
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žirmūnai|Antakalnis|Šnipiškės|map:54.7110,25.3010
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Lazdynai|Karoliniškės|Pilaitė|map:54.6710,25.2070
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Karoliniškės|Lazdynai|Viršuliškės|map:54.6860,25.2200
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šeškinė|Fabijoniškės|Justiniškės|map:54.7100,25.2470
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Justiniškės|Pašilaičiai|Viršuliškės|map:54.7180,25.2200
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pašilaičiai|Fabijoniškės|Justiniškės|map:54.7310,25.2280
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Fabijoniškės|Šeškinė|Pašilaičiai|map:54.7290,25.2470
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pilaitė|Lazdynai|Justiniškės|map:54.7070,25.1800
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Naujininkai|Rasos|Naujamiestis|map:54.6620,25.2880
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Viršuliškės|Karoliniškės|Šeškinė|map:54.6990,25.2290
