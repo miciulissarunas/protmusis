@@ -28,8 +28,8 @@ Telefonams:  http://192.168.1.23:3000/play
 - Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★). 20 klausimų žaidime: 2×★, 2×★★, 3×★★★, 5×★★★★ ir 8×★★★★★, nuo lengviausių iki sunkiausių.
 - Lentelėse rodomi taškai ir kiek klausimų iš kiek žaidėjas atsakė teisingai.
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
-- Bazėje yra beveik 800 klausimų. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
-- Tame pačiame kambaryje klausimai nesikartoja iš žaidimo į žaidimą, kol neišnaudojami visi to lygio klausimai.
+- Bazėje yra per 900 klausimų, tarp jų – su paveikslais (atpažink paveikslą ar dailininką), šalių vėliavomis ir Vilniaus žemėlapiu. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
+- Klausimai nesikartoja iš žaidimo į žaidimą, net ir perkrovus TV ar serverį, kol neišnaudojami visi to lygio klausimai. Panaudoti klausimai saugomi faile ~/.protmusis/used.json (kelią galima pakeisti kintamuoju DATA_DIR) ir TV naršyklėje.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 
 ## TV valdymas klaviatūra / pulteliu
@@ -49,7 +49,9 @@ Klausimai yra faile `questions.json`. Formatas:
 { "level": 1, "category": "Lietuva", "question": "Kuri upė ilgiausia Lietuvoje?", "options": ["Nemunas", "Neris", "Venta"], "answer": 0 }
 ```
 
-`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). `answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
+`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). Klausimas gali turėti paveikslą: `"image": "https://..."` (arba `/img/flags/lt.svg` vėliavoms), arba žemėlapio tašką: `"map": {"lat": 54.68, "lng": 25.28}` – tada TV rodo Vilniaus žemėlapį be pavadinimų su pažymėtu tašku.
+
+`answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
 
 ## Nustatymai (aplinkos kintamieji)
 
@@ -81,3 +83,9 @@ questions.json     klausimų bazė
 public/tv.html     TV ekranas
 public/play.html   telefono valdiklis
 ```
+
+## Licencijos
+
+- Vėliavos – [flag-icons](https://github.com/lipis/flag-icons) (MIT).
+- Žemėlapis – [Leaflet](https://leafletjs.com) (BSD-2), žemėlapio plytelės © OpenStreetMap, © CARTO.
+- Paveikslai – viešojo domeno kūrinių nuotraukos iš Wikimedia Commons.

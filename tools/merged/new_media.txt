@@ -126,18 +126,18 @@
 5|Vėliavos|Kurios šalies vėliava?|Madagaskaro|Mauricijaus|Bangladešo|flag:mg
 5|Vėliavos|Kurios šalies vėliava?|Bangladešo|Japonijos|Palau|flag:bd
 3|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Senamiestis|Naujamiestis|Užupis|map:54.6810,25.2870
-3|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žvėrynas|Šnipiškės|Antakalnis|map:54.6930,25.2510
-4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Antakalnis|Žirmūnai|Naujininkai|map:54.7010,25.3270
-4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šnipiškės|Žvėrynas|Žirmūnai|map:54.6970,25.2830
-4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Užupis|Senamiestis|Antakalnis|map:54.6800,25.3000
+3|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žvėrynas|Šnipiškės|Antakalnis|map:54.6960,25.2830
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Antakalnis|Žirmūnai|Naujininkai|map:54.7055,25.3150
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šnipiškės|Žvėrynas|Žirmūnai|map:54.6960,25.2830
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Užupis|Senamiestis|Antakalnis|map:54.6812,25.2980
 4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Naujamiestis|Senamiestis|Naujininkai|map:54.6780,25.2620
-4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žirmūnai|Antakalnis|Šnipiškės|map:54.7110,25.3010
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Lazdynai|Karoliniškės|Pilaitė|map:54.6710,25.2070
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Karoliniškės|Lazdynai|Viršuliškės|map:54.6860,25.2200
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šeškinė|Fabijoniškės|Justiniškės|map:54.7100,25.2470
+4|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Žirmūnai|Antakalnis|Šnipiškės|map:54.7055,25.3150
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Lazdynai|Karoliniškės|Pilaitė|map:54.6835,25.2095
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Karoliniškės|Lazdynai|Viršuliškės|map:54.6835,25.2095
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Šeškinė|Fabijoniškės|Justiniškės|map:54.7275,25.2450
 5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Justiniškės|Pašilaičiai|Viršuliškės|map:54.7180,25.2200
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pašilaičiai|Fabijoniškės|Justiniškės|map:54.7310,25.2280
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Fabijoniškės|Šeškinė|Pašilaičiai|map:54.7290,25.2470
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pilaitė|Lazdynai|Justiniškės|map:54.7070,25.1800
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Naujininkai|Rasos|Naujamiestis|map:54.6620,25.2880
-5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Viršuliškės|Karoliniškės|Šeškinė|map:54.6990,25.2290
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pašilaičiai|Fabijoniškės|Justiniškės|map:54.7275,25.2450
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Fabijoniškės|Šeškinė|Pašilaičiai|map:54.7275,25.2450
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Pilaitė|Lazdynai|Justiniškės|map:54.6740,25.2110
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Naujininkai|Rasos|Naujamiestis|map:54.6650,25.2770
+5|Vilnius|Kuri Vilniaus dalis pažymėta žemėlapyje?|Viršuliškės|Karoliniškės|Šeškinė|map:54.7040,25.2240
