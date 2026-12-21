@@ -285,10 +285,10 @@
       box.appendChild(div);
       phoneMap = L.map(div, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false,
         boxZoom: false, keyboard: false, touchZoom: false });
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-        subdomains: 'abcd', maxZoom: 18, attribution: '&copy; OpenStreetMap &copy; CARTO'
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 18, attribution: 'Tiles &copy; Esri'
       }).addTo(phoneMap);
-      phoneMap.setView([54.6955, 25.2650], 11);
+      phoneMap.setView([54.6980, 25.2600], 11);
       L.marker([q.map.lat, q.map.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }) }).addTo(phoneMap);
       setTimeout(function () { phoneMap.invalidateSize(); }, 50);
     }

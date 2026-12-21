@@ -72,7 +72,13 @@
   .qmedia img.flag{border:.2vw solid rgba(255,255,255,.25)}
   .qmedia .map{width:100%;height:100%;border-radius:1vw;overflow:hidden;box-shadow:0 1vw 3vw rgba(0,0,0,.45)}
   .qmedia .err{color:var(--muted)}
-  #s-question.has-media .qbody{min-height:42vh}
+  #s-question.has-media .qbody{min-height:52vh}
+  #s-question.has-media .options{margin-top:1vw}
+  #s-question.has-media .opt{min-height:0;padding:1vw 1.4vw;flex-direction:row;align-items:center}
+  #s-question.has-media .opt .letter{width:2.6vw;height:2.6vw;font-size:1.4vw;margin:0 1vw 0 0;flex:0 0 2.6vw}
+  #s-question.has-media .otext{font-size:1.9vw}
+  #s-question.has-media .voters{margin:0 0 0 1vw}
+  #s-question.has-media .qstatus{margin-top:1vw}
   .pin{width:28px;height:28px;border-radius:50%;background:#e2474b;border:4px solid #fff;box-shadow:0 0 0 0 rgba(226,71,75,.7);animation:ping 1.4s infinite}
   @keyframes ping{0%{box-shadow:0 0 0 0 rgba(226,71,75,.7)}100%{box-shadow:0 0 0 26px rgba(226,71,75,0)}}
   .options{display:grid;grid-template-columns:1fr 1fr 1fr;grid-gap:2vw;margin-top:1.5vw}
@@ -357,11 +363,11 @@
   function makeMap(el, m) {
     var map = L.map(el, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false,
       boxZoom: false, keyboard: false, touchZoom: false, attributionControl: true });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-      subdomains: 'abcd', maxZoom: 18,
-      attribution: '&copy; OpenStreetMap &copy; CARTO'
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 18,
+      attribution: 'Tiles &copy; Esri, Maxar, Earthstar Geographics'
     }).addTo(map);
-    map.setView([54.6955, 25.2650], 12);
+    map.setView([54.6980, 25.2600], 12);
     L.marker([m.lat, m.lng], { icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [28, 28], iconAnchor: [14, 14] }) }).addTo(map);
     setTimeout(function () { map.invalidateSize(); }, 50);
     return map;

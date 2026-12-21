@@ -87,5 +87,5 @@ public/play.html   telefono valdiklis
 ## Licencijos
 
 - Vėliavos – [flag-icons](https://github.com/lipis/flag-icons) (MIT).
-- Žemėlapis – [Leaflet](https://leafletjs.com) (BSD-2), žemėlapio plytelės © OpenStreetMap, © CARTO.
+- Žemėlapis – [Leaflet](https://leafletjs.com) (BSD-2), palydoviniai žemėlapio vaizdai © Esri, Maxar, Earthstar Geographics.
 - Paveikslai – viešojo domeno kūrinių nuotraukos iš Wikimedia Commons.
