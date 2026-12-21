@@ -1,0 +1,156 @@
+5|Lietuva|Kuriais metais Pranciškus Skorina įkūrė pirmąją spaustuvę Vilniuje?|1522|1547|1579
+5|Lietuva|Kas buvo pirmasis Lietuvos ministras pirmininkas (1918 m.)?|Augustinas Voldemaras|Mykolas Sleževičius|Ernestas Galvanauskas
+5|Lietuva|Kurioje Vilniaus gatvėje yra Signatarų namai, kur pasirašytas Vasario 16-osios Aktas?|Pilies|Didžiojoje|Gedimino prospekte
+5|Lietuva|Kiek signatarų pasirašė 1918 m. Vasario 16-osios Aktą?|20|12|24
+5|Lietuva|Kiek signatarų pasirašė 1990 m. Kovo 11-osios Aktą?|124|100|141
+5|Lietuva|Kuriais metais įkurtas Kauno „Žalgirio“ krepšinio klubas?|1944|1958|1922
+5|Lietuva|Kuris yra ilgiausias Nemuno intakas?|Neris|Nevėžis|Šešupė
+5|Lietuva|Kiek apytiksliai ežerų (didesnių nei 0,5 ha) yra Lietuvoje?|Apie 2 800|Apie 800|Apie 12 000
+5|Lietuva|Kuri yra didžiausia Lietuvos giria?|Dainavos|Labanoro|Kazlų Rūdos
+5|Lietuva|Kuriais metais Napoleono armija persikėlė per Nemuną ties Kaunu?|1812|1807|1815
+5|Lietuva|Po kurio sukilimo Lietuvoje uždrausta lietuviška spauda lotyniškais rašmenimis?|1863 m.|1831 m.|1905 m.
+5|Lietuva|Kas parašė devynių tomų „Lietuvos tautos istoriją“ lenkų kalba (1835–1841)?|Teodoras Narbutas|Joachimas Lelevelis|Simonas Daukantas
+5|Lietuva|Kas parašė „Darbus senųjų lietuvių ir žemaičių“ – pirmąją Lietuvos istoriją lietuvių kalba?|Simonas Daukantas|Motiejus Valančius|Teodoras Narbutas
+5|Lietuva|Kas yra „Lietuvos Metrika“?|LDK valdovo kanceliarijos dokumentų archyvas|Pirmasis lietuviškas laikraštis|XIX a. gyventojų surašymas
+5|Lietuva|Koks yra seniausias žinomas lietuviškas rašytinis tekstas (apie 1503 m.)?|Poteriai, įrašyti lotyniškos knygos pabaigoje|Mažvydo „Katekizmas“|Daukšos „Postilė“
+5|Lietuva|Kas parašė istorinę dramą „Mindaugas“ (1968 m.)?|Justinas Marcinkevičius|Balys Sruoga|Kazys Saja
+5|Lietuva|Kas parašė memuarinę knygą „Dievų miškas“?|Balys Sruoga|Vincas Krėvė|Antanas Vienuolis
+5|Lietuva|Kas parašė poemą „Eglė žalčių karalienė“ (1940 m.)?|Salomėja Nėris|Maironis|Justinas Marcinkevičius
+5|Lietuva|Kas sukūrė operą „Pilėnai“?|Vytautas Klova|Jurgis Karnavičius|Vytautas Barkauskas
+5|Lietuva|Kaip vadinamas lietuvių pučiamasis instrumentas – skirtingo ilgio vamzdelių rinkinys, kuriuo groja keli žmonės?|Skudučiai|Birbynė|Lamzdelis
+5|Lietuva|Kas sukūrė Laisvės paminklą Kaune (1928 m.)?|Juozas Zikaras|Bernardas Bučas|Gediminas Jokūbonis
+5|Lietuva|Koks yra aukščiausias Lietuvos valstybės apdovanojimas?|Vytauto Didžiojo ordinas|Vyčio Kryžiaus ordinas|Gedimino ordinas
+5|Lietuva|Kuriais metais tarpukario Lietuvoje įvestas litas?|1922|1918|1926
+5|Lietuva|Kuriais metais Kaune įkurtas Lietuvos universitetas (vėliau VDU)?|1922|1918|1930
+5|Lietuva|Kas suprojektavo Kauno Kristaus Prisikėlimo baziliką?|Karolis Reisonas|Vytautas Landsbergis-Žemkalnis|Feliksas Vizbaras
+5|Lietuva|Kokie Lietuvos objektai, be Vilniaus senamiesčio, Kernavės ir Kuršių nerijos, įrašyti į UNESCO pasaulio paveldo sąrašą?|Struvės geodezinis lankas ir modernistinis Kaunas|Trakų pilis ir Palangos parkas|Biržų pilis ir Rumšiškės
+5|Lietuva|Kokia buvo Lietuvos didžiosios kunigaikštienės Birutės, Vytauto motinos, kilmės vieta pagal tradiciją?|Palanga|Kernavė|Trakai
+5|Lietuva|Kuris Lietuvos valdovas suteikė Vilniui Magdeburgo teises 1387 m.?|Jogaila|Vytautas|Kęstutis
+5|Lietuva|Kaip vadinamas 1918–1920 m. Lietuvos kariuomenės kovų su bermontininkais, bolševikais ir lenkais laikotarpis?|Nepriklausomybės kovos|Baltijos kelias|Didysis karas
+5|Istorija|Kuriais metais įvyko Trafalgaro mūšis?|1805|1815|1798
+5|Istorija|Kas valdė Angliją, kai 1588 m. buvo sutriuškinta Ispanijos Armada?|Elžbieta I|Henrikas VIII|Jokūbas I
+5|Istorija|Kuriame mieste 1914 m. nužudytas erchercogas Pranciškus Ferdinandas?|Sarajeve|Vienoje|Belgrade
+5|Istorija|Kaip vadinosi 1938 m. susitarimas, leidęs Vokietijai prisijungti Sudetų kraštą?|Miuncheno susitarimas|Molotovo–Ribentropo paktas|Lokarno sutartis
+5|Istorija|Kurios dinastijos valdovas pastatė Tadž Mahalą?|Mogolų|Mingų|Osmanų
+5|Istorija|Kuris Osmanų sultonas 1453 m. užėmė Konstantinopolį?|Mehmedas II|Suleimanas Didysis|Osmanas I
+5|Istorija|Kurį Persijos imperijos miestą sudegino Aleksandras Makedonietis?|Persepolį|Babiloną|Ninevę
+5|Istorija|Kuriais metais įvyko Kulikovo mūšis?|1380|1240|1410
+5|Istorija|Kas parašė veikalą „Valdovas“ (Il Principe)?|Nikolas Makiavelis|Tomas Moras|Erazmas Roterdamietis
+5|Istorija|Kokia civilizacija informacijai užrašyti naudojo mazginį raštą kipu?|Inkai|Majai|Actekai
+5|Istorija|Kurioje šalyje XIX a. vyko Meidži restauracija?|Japonijoje|Kinijoje|Korėjoje
+5|Istorija|Kuriais metais Kinijoje Sinhajaus revoliucija nuvertė Čingų dinastiją?|1911|1898|1949
+5|Istorija|Kuris Romos imperatorius pastatė gynybinę sieną Britanijos šiaurėje?|Adrianas|Trajanas|Kaligula
+5|Istorija|Kaip vadinosi Bizantijos imperatorius, išleidęs garsųjį teisės sąvadą VI a.?|Justinianas I|Konstantinas I|Teodosijus II
+5|Istorija|Kuriais metais buvo įkurta NATO?|1949|1945|1955
+5|Istorija|Kuriame mieste 1945 m. vyko Sąjungininkų konferencija su Ruzveltu, Čerčiliu ir Stalinu Kryme?|Jaltoje|Potsdame|Teherane
+5|Geografija|Kokia yra Butano sostinė?|Timpu|Katmandu|Paro
+5|Geografija|Kokia yra Laoso sostinė?|Vientianas|Luang Prabangas|Pnompenis
+5|Geografija|Kokia yra Urugvajaus sostinė?|Montevidėjas|Asunsjonas|Buenos Airės
+5|Geografija|Kokia yra Paragvajaus sostinė?|Asunsjonas|Montevidėjas|La Pasas
+5|Geografija|Kokia yra Ekvadoro sostinė?|Kitas|Gvajakilis|Kuenka
+5|Geografija|Kokia yra oficiali Tanzanijos sostinė?|Dodoma|Dar es Salamas|Arūša
+5|Geografija|Kokia yra Moldovos sostinė?|Kišiniovas|Tiraspolis|Balcis
+5|Geografija|Kokia yra Azerbaidžano sostinė?|Baku|Gandža|Sumgaitas
+5|Geografija|Kokia yra Armėnijos sostinė?|Jerevanas|Giumri|Tbilisis
+5|Geografija|Kokia yra Uzbekistano sostinė?|Taškentas|Samarkandas|Buchara
+5|Geografija|Kokia yra Juodkalnijos sostinė?|Podgorica|Kotoras|Budva
+5|Geografija|Kokia yra Šiaurės Makedonijos sostinė?|Skopjė|Ochridas|Bitola
+5|Geografija|Kokia yra Bosnijos ir Hercegovinos sostinė?|Sarajevas|Mostaras|Banja Luka
+5|Geografija|Kokia yra Kipro sostinė?|Nikosija|Limasolis|Larnaka
+5|Geografija|Kokia yra Maltos sostinė?|Valeta|Mdina|Slima
+5|Geografija|Kurioje šalyje yra Okavango delta?|Botsvanoje|Namibijoje|Zambijoje
+5|Geografija|Kuri upė yra ilgiausia Azijoje?|Jangdzė|Mekongas|Gangas
+5|Geografija|Kaip vadinamas giliausias vandenyno taškas?|Čelendžerio gelmė Marianų įduboje|Puerto Riko įduba|Tongos įduba
+5|Geografija|Koks yra didžiausias pagal plotą ežeras pasaulyje?|Kaspijos jūra|Aukštutinis ežeras|Viktorijos ežeras
+5|Geografija|Kurioje šalyje yra aukščiausias pasaulio krioklys – Andželo?|Venesueloje|Brazilijoje|Kolumbijoje
+5|Geografija|Kaip vadinasi aukščiausia Šiaurės Amerikos viršūnė?|Denalis|Loganas|Vitnis
+5|Geografija|Kaip vadinasi aukščiausia Antarktidos viršūnė?|Vinsono masyvas|Erebo ugnikalnis|Kirkpatriko kalnas
+5|Geografija|Koks yra aukščiausias Europos kalnas, jei įskaičiuojamas Kaukazas?|Elbrusas|Monblanas|Kazbekas
+5|Geografija|Kuri yra didžiausia Viduržemio jūros sala?|Sicilija|Sardinija|Kipras
+5|Geografija|Koks sąsiauris skiria Aziją ir Šiaurės Ameriką?|Beringo|Magelano|Hudsono
+5|Geografija|Koks sąsiauris jungia Juodąją jūrą su Marmuro jūra?|Bosforas|Dardanelai|Kerčės
+5|Geografija|Kurioje šalyje yra Sokotros sala?|Jemene|Omane|Somalyje
+5|Geografija|Kokia yra didžiausia pagal plotą Kanados provincija ar teritorija?|Nunavutas|Kvebekas|Šiaurės Vakarų teritorijos
+5|Geografija|Kiek oficialių kalbų yra Šveicarijoje?|4|3|2
+5|Geografija|Kokia kalba yra vienintelė oficiali Andoroje?|Katalonų|Ispanų|Prancūzų
+5|Mokslas|Kuris metalas turi aukščiausią lydymosi temperatūrą?|Volframas|Titanas|Platina
+5|Mokslas|Koks yra tankiausias natūraliai randamas cheminis elementas?|Osmis|Švinas|Auksas
+5|Mokslas|Kas 1897 m. atrado elektroną?|Džozefas Džonas Tomsonas|Ernestas Rezerfordas|Nilsas Boras
+5|Mokslas|Kas atrado atomo branduolį?|Ernestas Rezerfordas|Džozefas Džonas Tomsonas|Džeimsas Čedvikas
+5|Mokslas|Kas suformulavo neapibrėžtumo principą?|Verneris Heizenbergas|Ervinas Šrėdingeris|Maksas Plankas
+5|Mokslas|Kas atrado rentgeno spindulius?|Vilhelmas Konradas Rentgenas|Henris Bekerelis|Maksas fon Lauė
+5|Mokslas|Kokios dujos sudaro didžiąją gamtinių dujų dalį?|Metanas|Propanas|Butanas
+5|Mokslas|Kuris kaulas yra mažiausias žmogaus kūne?|Kilpa (vidurinėje ausyje)|Plaktukas|Priekalas
+5|Mokslas|Kuri Saulės sistemos planeta yra tankiausia?|Žemė|Jupiteris|Merkurijus
+5|Mokslas|Kuri planeta yra karščiausia Saulės sistemoje?|Venera|Merkurijus|Marsas
+5|Mokslas|Kiek apytiksliai šviesmečių iki Proksimos Kentauro?|4,2|42|0,42
+5|Mokslas|Kuri didelė spiralinė galaktika yra artimiausia Paukščių Takui?|Andromedos|Trikampio|Sombrero
+5|Mokslas|Kokios spalvos žvaigždės yra karščiausios?|Mėlynos|Raudonos|Geltonos
+5|Mokslas|Kas yra vienas astronominis vienetas?|Vidutinis atstumas nuo Žemės iki Saulės|Atstumas, kurį šviesa nueina per metus|Atstumas nuo Žemės iki Mėnulio
+5|Mokslas|Kurioje temperatūroje Celsijaus ir Farenheito skalės sutampa?|−40|0|−32
+5|Mokslas|Kokių atomų žmogaus kūne yra daugiausia pagal skaičių?|Vandenilio|Deguonies|Anglies
+5|Mokslas|Kas sukūrė dvinarę gyvųjų organizmų pavadinimų sistemą?|Karlas Linėjus|Čarlzas Darvinas|Žoržas Kiuvjė
+5|Mokslas|Kuris ląstelės organoidas vadinamas jos „energijos jėgaine“?|Mitochondrija|Ribosoma|Goldžio aparatas
+5|Mokslas|Kas pirmasis pastebėjo ląsteles pro mikroskopą ir pavadino jas „cells“ (1665 m.)?|Robertas Hukas|Antonis van Levenhukas|Isaacas Newtonas
+5|Mokslas|Kokia yra Saturno palydovo Enkelado ypatybė?|Ledo geizeriai|Didžiausi Saulės sistemos ugnikalniai|Tanki azoto atmosfera
+5|Matematika|Kiek bus 23 × 23?|529|519|539
+5|Matematika|Kiek yra 2 dvyliktuoju laipsniu?|4096|2048|8192
+5|Matematika|Kiek briaunų turi ikosaedras?|30|20|12
+5|Matematika|Kam lygu 7! (septynių faktorialas)?|5040|720|40 320
+5|Matematika|Kiek pirminių skaičių yra tarp 1 ir 50?|15|13|17
+5|Matematika|Kam apytiksliai lygi kvadratinė šaknis iš 2?|1,414|1,732|1,618
+5|Matematika|Kiek įstrižainių turi aštuonkampis?|20|16|24
+5|Matematika|Kiek laipsnių yra taisyklingojo šešiakampio vidinis kampas?|120°|108°|135°
+5|Matematika|Kam lygi visų skaičių nuo 1 iki 100 suma?|5050|5000|10 100
+5|Matematika|Kaip romėniškais skaitmenimis užrašomi 2026 metai?|MMXXVI|MMXXIV|MMXVI
+5|Matematika|Kokia tikimybė, metant du kauliukus, gauti sumą 7?|1/6|1/12|1/36
+5|Matematika|Kokia tikimybė, metant monetą tris kartus, visus kartus gauti herbą?|1/8|1/6|1/3
+5|Matematika|Keliais būdais galima sustatyti 5 skirtingas knygas lentynoje?|120|25|60
+5|Matematika|Kokio skaičiaus kvadratas yra 1764?|42|44|38
+5|Matematika|Kas 1994 m. įrodė Didžiąją Ferma teoremą?|Endriu Vailsas|Grigorijus Perelmanas|Terensas Tao
+5|Matematika|Kiek bus 1001 × 7?|7007|7070|7001
+5|Kultūra|Kas parašė romaną „Didysis Getsbis“?|F. Skotas Ficdžeraldas|Ernestas Hemingvėjus|Džonas Steinbekas
+5|Kultūra|Kas parašė romaną „Musių valdovas“?|Viljamas Goldingas|Džordžas Orvelas|Oldosas Hakslis
+5|Kultūra|Kas parašė romaną „Svetimas“ (1942 m.)?|Albertas Kamiu|Žanas Polis Sartras|Andrė Židas
+5|Kultūra|Kas parašė romaną „Lolita“?|Vladimiras Nabokovas|Borisas Pasternakas|Ivanas Buninas
+5|Kultūra|Kas parašė romaną „Mobis Dikas“?|Hermanas Melvilis|Natanielis Hotornas|Markas Tvenas
+5|Kultūra|Kas parašė poemą „Prarastasis rojus“?|Džonas Miltonas|Viljamas Šekspyras|Džefris Čoseris
+5|Kultūra|Kas parašė „Dekameroną“?|Džovanis Bokačas|Dantė Aligjeris|Frančeskas Petrarka
+5|Kultūra|Kas parašė satyrinę apysaką „Kandidas“?|Volteras|Žanas Žakas Ruso|Deni Didro
+5|Kultūra|Kas sukūrė skulptūrą „Mąstytojas“?|Ogiustas Rodenas|Mikelandželas|Antonijus Kanova
+5|Kultūra|Kas sukūrė „Mėnesienos sonatą“?|Liudvikas van Bethovenas|Frederikas Šopenas|Francas Šubertas
+5|Kultūra|Kas sukūrė orkestrinę siuitą „Planetos“?|Gustavas Holstas|Edvardas Elgaras|Bendžaminas Britenas
+5|Kultūra|Kas sukūrė baletą „Ugnies paukštė“?|Igoris Stravinskis|Piotras Čaikovskis|Sergejus Prokofjevas
+5|Kultūra|Kas sukūrė „Rapsodiją mėlyna tema“ (Rhapsody in Blue)?|Džordžas Geršvinas|Leonardas Bernsteinas|Aronas Koplandas
+5|Kultūra|Kurio kompozitoriaus kūrinys yra „Kalnų karaliaus urve“?|Edvardo Grygo|Jano Sibelijaus|Karlo Nilseno
+5|Kultūra|Kiek simfonijų sukūrė Liudvikas van Bethovenas?|9|7|12
+5|Kultūra|Kas nutapė freską „Atėnų mokykla“?|Rafaelis|Mikelandželas|Leonardas da Vinčis
+5|Kultūra|Kuriame mieste yra Ufici galerija?|Florencijoje|Romoje|Venecijoje
+5|Kultūra|Kuriame mieste yra Prado muziejus?|Madride|Barselonoje|Lisabonoje
+5|Kultūra|Kuriame mieste yra Ermitažas?|Sankt Peterburge|Maskvoje|Kyjive
+5|Kultūra|Kuris architektas suprojektavo Guggenheimo muziejų Bilbao?|Frankas Gehry|Zaha Hadid|Renzo Piano
+5|Kultūra|Kuris architektas suprojektavo Sidnėjaus operos teatrą?|Jørnas Utzonas|Alvaras Aaltas|Ludwigas Mies van der Rohe
+5|Kultūra|Iš kurios šalies kilęs styginis instrumentas sitaras?|Indijos|Turkijos|Irano
+5|Sportas|Kurioje šalyje 1930 m. vyko pirmasis FIFA pasaulio futbolo čempionatas?|Urugvajuje|Brazilijoje|Italijoje
+5|Sportas|Kiek sveria vyrų lengvosios atletikos rutulys?|7,26 kg|5 kg|8,5 kg
+5|Sportas|Kiek sveria vyrų lengvosios atletikos diskas?|2 kg|1,5 kg|3 kg
+5|Sportas|Koks yra futbolo vartų plotis?|7,32 m|6,5 m|8 m
+5|Sportas|Kokiame aukštyje kabo vyrų tinklinio tinklo viršus?|2,43 m|2,24 m|2,55 m
+5|Sportas|Ką krepšinyje reiškia „trigubas dublis“?|Bent 10 ženklų trijose statistikos kategorijose|Trys tritaškiai iš eilės|30 taškų per kėlinį
+5|Sportas|Kiek žaidėjų vienos komandos žaidžia kriketą aikštėje?|11|9|13
+5|Technologijos|Kuriais metais iškastas pirmasis „Bitcoin“ blokas?|2009|2011|2006
+5|Technologijos|Kas sukūrė programavimo kalbą „Java“?|Džeimsas Goslingas|Bjarnė Stroustrupas|Gvidas van Rosumas
+5|Technologijos|Ką reiškia santrumpa „HTTP“?|HyperText Transfer Protocol|High Transfer Text Process|Host Terminal Transfer Protocol
+5|Technologijos|Kas kartu su Larry Sangeriu įkūrė „Vikipediją“?|Jimmy Walesas|Larry Page'as|Sergejus Brinas
+4|Lietuva|Į kokias dvi pagrindines tarmes skirstoma lietuvių kalba?|Aukštaičių ir žemaičių|Dzūkų ir suvalkiečių|Rytų ir vakarų
+4|Istorija|Kas buvo paskutinis Rusijos imperatorius?|Nikolajus II|Aleksandras III|Petras I
+4|Istorija|Kuriais metais Ispanijos Armada buvo sutriuškinta prie Anglijos krantų?|1588|1492|1666
+4|Geografija|Kokia yra Kubos sostinė?|Havana|Santjagas de Kuba|Varadero
+4|Geografija|Kokia yra Venesuelos sostinė?|Karakasas|Marakaibas|Valensija
+4|Geografija|Kurios dvi šalys turi ilgiausią bendrą sieną pasaulyje?|Kanada ir JAV|Rusija ir Kazachstanas|Argentina ir Čilė
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Cu“?|Varis|Kalcis|Kobaltas
+4|Mokslas|Kuri dalelė neturi elektros krūvio?|Neutronas|Protonas|Elektronas
+4|Mokslas|Koks vitaminas susidaro odoje veikiant saulės šviesai?|D|C|A
+4|Kultūra|Kas parašė romaną „Ana Karenina“?|Levas Tolstojus|Fiodoras Dostojevskis|Ivanas Turgenevas
+4|Kultūra|Kuriame mieste vyko 1992 m. vasaros olimpinės žaidynės?|Barselonoje|Atlantoje|Seule
+4|Technologijos|Kuri bendrovė valdo „Android“ operacinę sistemą?|Google|Samsung|Apple

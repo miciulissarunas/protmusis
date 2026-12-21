@@ -61,7 +61,7 @@
   .res-icon.none{background:#5a6188}
   .gain{font-size:34px;font-weight:900;color:var(--ok)}
   .stat{display:flex;justify-content:center;margin-top:22px}
-  .stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 6px;min-width:110px}
+  .stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;margin:0 4px;min-width:96px}
   .stat b{display:block;font-size:26px}
   .stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
   .correct-box{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:700}
@@ -130,6 +130,7 @@
     <div class="stat">
       <div><b id="rs-score">0</b><span>Taškai</span></div>
       <div><b id="rs-rank">-</b><span>Vieta</span></div>
+      <div><b id="rs-correct-n">0</b><span>Teisingi</span></div>
     </div>
     <p class="muted small" style="margin-top:18px" id="rs-next"></p>
   </div>
@@ -288,6 +289,7 @@
     $('rs-correct').innerHTML = S.question ? 'Teisingas atsakymas: <b>' + LETTERS[S.correct] + '</b> — ' + esc(S.question.options[S.correct]) : '';
     $('rs-score').textContent = y.score;
     $('rs-rank').textContent = y.rank + ' / ' + S.playerCount;
+    $('rs-correct-n').textContent = y.correctCount + ' / ' + (S.qIndex + 1);
     $('rs-next').textContent = S.qIndex + 1 >= S.total ? 'Tai buvo paskutinis klausimas!' : 'Kitas klausimas tuoj…';
   }
 

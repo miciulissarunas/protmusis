@@ -93,6 +93,7 @@
   .row .rk{width:4vw;font-weight:900;color:var(--muted)}
   .row.top1 .rk{color:var(--gold)}
   .row .nm{flex:1;font-weight:800}
+  .row .acc{width:11vw;text-align:right;color:var(--muted);font-weight:700}
   .row .gain{width:9vw;text-align:right;color:var(--ok);font-weight:800}
   .row .pts{width:10vw;text-align:right;font-weight:900}
   .more{text-align:center;color:var(--muted);margin-top:.8vw}
@@ -101,6 +102,7 @@
   /* Final */
   .podium{display:flex;align-items:flex-end;justify-content:center;height:24vw;margin-bottom:2vw}
   .pod{width:17vw;margin:0 1vw;text-align:center;animation:rise .8s ease-out both}
+  .pod .pscore{white-space:nowrap}
   .pod .pname{font-size:2.2vw;font-weight:900;margin-bottom:.4vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .pod .pscore{color:var(--muted);font-weight:700;margin-bottom:.8vw}
   .pod .block{border-radius:1.2vw 1.2vw 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:1vw;font-size:4vw;font-weight:900}
@@ -309,11 +311,12 @@
     }
   }
 
-  function rowsHtml(list, withGain) {
+  function rowsHtml(list, withGain, asked) {
     return list.map(function (p, i) {
       return '<div class="row' + (p.rank === 1 ? ' top1' : '') + '" style="animation-delay:' + (i * 0.06) + 's">' +
         '<span class="rk">' + p.rank + '.</span><span class="nm">' + esc(p.name) + '</span>' +
-        (withGain ? '<span class="gain">' + (p.gained ? '+' + p.gained : '') + '</span>' : '<span class="gain" style="color:var(--muted)">' + p.correctCount + ' ✓</span>') +
+        '<span class="acc">' + p.correctCount + ' / ' + asked + ' ✓</span>' +
+        (withGain ? '<span class="gain">' + (p.gained ? '+' + p.gained : '') + '</span>' : '') +
         '<span class="pts">' + p.score + '</span></div>';
     }).join('');
   }
@@ -322,7 +325,7 @@
     show('s-scores');
     $('sc-sub').textContent = 'Po ' + (S.qIndex + 1) + ' iš ' + S.total + ' klausimų';
     var max = 8, list = S.players.slice(0, max);
-    $('sc-list').innerHTML = rowsHtml(list, true) +
+    $('sc-list').innerHTML = rowsHtml(list, true, S.qIndex + 1) +
       (S.players.length > max ? '<div class="more">…ir dar ' + (S.players.length - max) + '</div>' : '');
   }
 
@@ -337,10 +340,10 @@
       var x = p[idx];
       if (!x) return;
       var place = Math.min(x.rank, 3);
-      html += '<div class="pod p' + place + '"><div class="pname">' + esc(x.name) + '</div><div class="pscore">' + x.score + ' tšk.</div><div class="block">' + x.rank + '</div></div>';
+      html += '<div class="pod p' + place + '"><div class="pname">' + esc(x.name) + '</div><div class="pscore">' + x.score + ' tšk. · ' + x.correctCount + '/' + S.total + ' ✓</div><div class="block">' + x.rank + '</div></div>';
     });
     $('podium').innerHTML = html;
-    $('final-list').innerHTML = rowsHtml(p.slice(3, 9), false);
+    $('final-list').innerHTML = rowsHtml(p.slice(3, 9), false, S.total);
     if (!prev || prev.state !== 'final') {
       $('btn-again').focus();
       if (!confettiDone) { confetti(); confettiDone = true; }

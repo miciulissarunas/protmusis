@@ -25,9 +25,10 @@ Telefonams:  http://192.168.1.23:3000/play
 ## Taisyklės ir taškai
 
 - Kiekvienam klausimui skiriama 60 s. Jei visi atsako anksčiau, žaidimas iškart pereina toliau.
-- Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★), o 20 klausimų žaidime eina po 4 iš kiekvieno lygio, nuo lengviausių.
+- Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★). 20 klausimų žaidime: 2×★, 2×★★, 3×★★★, 5×★★★★ ir 8×★★★★★, nuo lengviausių iki sunkiausių.
+- Lentelėse rodomi taškai ir kiek klausimų iš kiek žaidėjas atsakė teisingai.
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
-- Bazėje yra daugiau nei 600 klausimų. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
+- Bazėje yra beveik 800 klausimų. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
 - Tame pačiame kambaryje klausimai nesikartoja iš žaidimo į žaidimą, kol neišnaudojami visi to lygio klausimai.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 

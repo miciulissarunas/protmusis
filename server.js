@@ -67,15 +67,26 @@ function shuffle(arr) {
   return a;
 }
 
-// Sunkumas didėja: klausimai dalijami į 5 lygius po lygiai (20 klausimų → po 4 iš kiekvieno lygio).
+// Sunkumas didėja: klausimai turi 5 lygius, žaidimas eina nuo lengviausių prie sunkiausių.
 // Kambarys įsimena jau užduotus klausimus, todėl kitame žaidime jie nesikartoja,
 // kol neišnaudojami visi to lygio klausimai.
 const LEVELS = 5;
+// Kiek klausimų iš kiekvieno lygio: trumpa lengva pradžia, daugiausia sunkių pabaigoje.
+// 20 klausimų: 2×★, 2×★★, 3×★★★, 5×★★★★, 8×★★★★★
+const LEVEL_SHARE = [0.10, 0.10, 0.15, 0.25, 0.40];
+function levelPlan(n) {
+  const plan = [];
+  let acc = 0;
+  LEVEL_SHARE.forEach((share, i) => {
+    const upto = i === LEVEL_SHARE.length - 1 ? n : Math.round((acc += share) * n);
+    while (plan.length < upto) plan.push(i + 1);
+  });
+  return plan;
+}
 const levelOf = (q) => Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
 function prepareQuestions(room) {
   const used = room.usedQuestions || (room.usedQuestions = new Set());
-  const plan = [];
-  for (let i = 0; i < QUESTIONS_PER_GAME; i++) plan.push(1 + Math.floor((i * LEVELS) / QUESTIONS_PER_GAME));
+  const plan = levelPlan(QUESTIONS_PER_GAME);
   const need = {};
   plan.forEach((lv) => { need[lv] = (need[lv] || 0) + 1; });
 
