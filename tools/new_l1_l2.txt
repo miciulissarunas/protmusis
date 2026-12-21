@@ -1,0 +1,173 @@
+1|Geografija|Kokia yra Prancūzijos sostinė?|Paryžius|Lionas|Marselis
+1|Geografija|Kokia yra Italijos sostinė?|Roma|Milanas|Neapolis
+1|Geografija|Kokia yra Ispanijos sostinė?|Madridas|Barselona|Sevilija
+1|Geografija|Kokia yra Vokietijos sostinė?|Berlynas|Miunchenas|Hamburgas
+1|Geografija|Kokia yra Latvijos sostinė?|Ryga|Daugpilis|Liepoja
+1|Geografija|Kokia yra Estijos sostinė?|Talinas|Tartu|Pernu
+1|Geografija|Kokia yra Lenkijos sostinė?|Varšuva|Krokuva|Gdanskas
+1|Geografija|Kokia yra Jungtinės Karalystės sostinė?|Londonas|Mančesteris|Liverpulis
+1|Geografija|Kokia yra Japonijos sostinė?|Tokijas|Osaka|Kiotas
+1|Geografija|Kurios šalies vėliavoje pavaizduotas klevo lapas?|Kanados|Australijos|Šveicarijos
+1|Geografija|Kuriame žemyne yra Brazilija?|Pietų Amerikoje|Afrikoje|Šiaurės Amerikoje
+1|Geografija|Kurioje šalyje stovi Gizos piramidės?|Egipte|Meksikoje|Irake
+1|Geografija|Kokia upė teka per Paryžių?|Sena|Reinas|Luara
+1|Geografija|Kokia upė teka per Londoną?|Temzė|Sena|Dunojus
+1|Geografija|Kurioje šalyje yra Didžioji kinų siena?|Kinijoje|Japonijoje|Indijoje
+1|Geografija|Kurioje šalyje yra Pizos bokštas?|Italijoje|Ispanijoje|Graikijoje
+1|Geografija|Kuris žemynas yra šalčiausias?|Antarktida|Europa|Azija
+1|Geografija|Kurioje šalyje yra Niujorkas?|JAV|Kanadoje|Jungtinėje Karalystėje
+1|Geografija|Kurioje šalyje yra kengūrų gimtinė?|Australijoje|Afrikoje|Brazilijoje
+1|Geografija|Kokia yra Rusijos sostinė?|Maskva|Sankt Peterburgas|Kaliningradas
+1|Lietuva|Kokia yra Lietuvos sostinė?|Vilnius|Kaunas|Klaipėda
+1|Lietuva|Kuris Lietuvos miestas yra uostamiestis?|Klaipėda|Šiauliai|Alytus
+1|Lietuva|Kokia valiuta šiuo metu naudojama Lietuvoje?|Euras|Litas|Zlotas
+1|Lietuva|Kokios spalvos yra viršutinė Lietuvos vėliavos juosta?|Geltona|Raudona|Žalia
+1|Lietuva|Kokia upė teka per Vilnių?|Neris|Nemunas|Dubysa
+1|Lietuva|Kuriame mieste stovi Gedimino pilies bokštas?|Vilniuje|Kaune|Trakuose
+1|Lietuva|Kuriame mieste stovi garsioji salos pilis Galvės ežere?|Trakuose|Biržuose|Kaune
+1|Lietuva|Kaip vadinamas Lietuvos herbas?|Vytis|Erelis|Liūtas
+1|Lietuva|Kuriuo žodžiu sveikinasi lietuviai?|Labas|Tere|Sveiks
+1|Lietuva|Kaip vadinasi tradiciniai lietuviški bulvių kukuliai su mėsos įdaru?|Cepelinai|Pelmeniai|Koldūnai
+1|Lietuva|Kokios spalvos yra šaltibarščiai?|Rožinės|Žalios|Geltonos
+1|Lietuva|Kokia šventė Lietuvoje švenčiama birželio 24 d.?|Joninės|Užgavėnės|Vėlinės
+1|Lietuva|Per kurią šventę deginama Morė?|Per Užgavėnes|Per Jonines|Per Kūčias
+1|Sportas|Kiek žaidėjų vienos futbolo komandos žaidžia aikštėje?|11|10|12
+1|Sportas|Kiek taškų vertas krepšinio metimas iš už tritaškio linijos?|3|2|4
+1|Sportas|Kokioje sporto šakoje žaidžiama ritulio lazda ir rituliu?|Ledo ritulyje|Golfe|Beisbole
+1|Sportas|Kokia sporto šaka išgarsino Arvydą Sabonį?|Krepšinis|Futbolas|Tenisas
+1|Sportas|Kokios sporto šakos lenktynės yra „Tour de France“?|Dviračių|Bėgimo|Automobilių
+1|Sportas|Kokios formos yra regbio kamuolys?|Ovalo|Rutulio|Cilindro
+1|Sportas|Kokioje sporto šakoje naudojamas plunksninis kamuoliukas (volanas)?|Badmintone|Tenise|Skvoše
+1|Sportas|Kas yra „Žalgiris“?|Kauno krepšinio klubas|Vilniaus futbolo klubas|Klaipėdos ledo ritulio klubas
+1|Gamta|Kuris gyvūnas vadinamas žvėrių karaliumi?|Liūtas|Tigras|Lokys
+1|Gamta|Kiek kojų turi vabzdys?|6|8|4
+1|Gamta|Kuris gyvūnas turi ilgiausią kaklą?|Žirafa|Dramblys|Kupranugaris
+1|Gamta|Kam priklauso pingvinas?|Paukščiams|Žuvims|Žinduoliams
+1|Gamta|Kam priklauso banginis?|Žinduoliams|Žuvims|Ropliams
+1|Gamta|Iš ko bitės gamina medų?|Iš gėlių nektaro|Iš medžių sakų|Iš lapų
+1|Gamta|Kaip vadinamas varlės jauniklis?|Buožgalvis|Vikšras|Ikrelis
+1|Gamta|Kuo virsta vikšras?|Drugeliu|Vabalu|Muse
+1|Gamta|Kokios spalvos yra augalų lapus dažantis chlorofilas?|Žalios|Raudonos|Mėlynos
+1|Gamta|Kiek spalvų tradiciškai išskiriama vaivorykštėje?|7|5|9
+1|Gamta|Kuris gyvūnas turi kuprą ir gali ilgai išgyventi be vandens?|Kupranugaris|Arklys|Asilas
+1|Mokslas|Kiek planetų yra Saulės sistemoje?|8|7|9
+1|Mokslas|Koks yra natūralus Žemės palydovas?|Mėnulis|Marsas|Venera
+1|Mokslas|Kokioje temperatūroje užšąla vanduo?|0 °C|−10 °C|4 °C
+1|Mokslas|Kokioje temperatūroje verda vanduo jūros lygyje?|100 °C|90 °C|110 °C
+1|Mokslas|Kokių dujų reikia žmogui kvėpuoti?|Deguonies|Helio|Anglies dioksido
+1|Mokslas|Kokiu prietaisu matuojama temperatūra?|Termometru|Barometru|Spidometru
+1|Mokslas|Kas yra Saulė?|Žvaigždė|Planeta|Kometa
+1|Mokslas|Kokia jėga traukia daiktus žemyn?|Gravitacija|Magnetizmas|Trintis
+1|Matematika|Kiek bus 12 × 12?|144|124|132
+1|Matematika|Kiek bus 7 × 8?|56|54|63
+1|Matematika|Kiek bus 9 × 9?|81|72|91
+1|Matematika|Kiek valandų yra parose?|24|12|48
+1|Matematika|Kiek kraštinių turi šešiakampis?|6|5|8
+1|Matematika|Kiek centimetrų yra metre?|100|10|1000
+1|Matematika|Kiek gramų yra kilograme?|1000|100|10 000
+1|Matematika|Kiek apytiksliai savaičių yra metuose?|52|48|56
+1|Kultūra|Kas parašė pjesę „Romeo ir Džuljeta“?|Williamas Shakespeare'as|Charlesas Dickensas|Oskaras Vaildas
+1|Kultūra|Kiek stygų turi įprasta gitara?|6|4|8
+1|Kultūra|Kuris instrumentas turi juodus ir baltus klavišus?|Fortepijonas|Smuikas|Būgnas
+1|Kultūra|Kuri pasakų herojė pametė stiklinį batelį?|Pelenė|Snieguolė|Raudonkepuraitė
+1|Kultūra|Kaip vadinamas medinis berniukas, kurio nosis ilgėja meluojant?|Pinokis|Piteris Penas|Nilsas
+1|Kultūra|Kokia spalva gaunama sumaišius mėlyną ir geltoną?|Žalia|Violetinė|Oranžinė
+1|Kultūra|Kokia spalva gaunama sumaišius raudoną ir geltoną?|Oranžinė|Žalia|Violetinė
+1|Maistas|Iš ko gaminamas sūris?|Iš pieno|Iš miltų|Iš kiaušinių
+1|Maistas|Kurios šalies patiekalas yra pica?|Italijos|Graikijos|Ispanijos
+1|Maistas|Kurios šalies patiekalas yra suši?|Japonijos|Kinijos|Tailando
+1|Maistas|Iš kokių pupelių gaminamas šokoladas?|Kakavos|Kavos|Sojos
+1|Maistas|Iš kokio grūdo verdama košė „manų kruopos“?|Kviečių|Ryžių|Grikių
+1|Technologijos|Kuri įmonė gamina „iPhone“ telefonus?|Apple|Samsung|Nokia
+1|Technologijos|Kuri kompiuterio dalis atlieka skaičiavimus?|Procesorius|Monitorius|Klaviatūra
+1|Kalba|Kiek raidžių yra lietuvių kalbos abėcėlėje?|32|26|33
+1|Kalba|Kaip angliškai pasakyti „ačiū“?|Thank you|Please|Sorry
+2|Lietuva|Kuriais metais Lietuva tapo NATO nare?|2004|1999|2009
+2|Lietuva|Kurią dieną 1990 m. paskelbtas Lietuvos nepriklausomybės atkūrimas?|Kovo 11-ąją|Sausio 13-ąją|Rugpjūčio 23-iąją
+2|Lietuva|Kas parašė poemą „Anykščių šilelis“?|Antanas Baranauskas|Maironis|Kristijonas Donelaitis
+2|Lietuva|Kuris Lietuvos valdovas kartu su Jogaila vadovavo Žalgirio mūšyje?|Vytautas|Kęstutis|Mindaugas
+2|Lietuva|Koks yra trečias pagal dydį Lietuvos miestas?|Klaipėda|Šiauliai|Panevėžys
+2|Lietuva|Kuriame mieste yra M. K. Čiurlionio dailės muziejus?|Kaune|Vilniuje|Druskininkuose
+2|Lietuva|Kaip vadinasi Lietuvos nacionalinė dainų ir šokių šventė?|Dainų šventė|Joninės|Kaziuko mugė
+2|Lietuva|Kokia mugė kasmet vyksta Vilniuje kovo pradžioje?|Kaziuko mugė|Baltų mugė|Jono mugė
+2|Lietuva|Kuris iš šių yra Lietuvos etnografinis regionas?|Suvalkija|Latgala|Kuršas
+2|Lietuva|Kokia lietuviška šventė švenčiama gruodžio 24 d. vakare?|Kūčios|Vėlinės|Užgavėnės
+2|Lietuva|Kuriame Lietuvos mieste yra Lietuvos jūrų muziejus su delfinariumu?|Klaipėdoje|Palangoje|Kaune
+2|Lietuva|Kaip vadinamas tradicinis lietuviškas pyragas, kepamas ant iešmo?|Šakotis|Tinginys|Skruzdėlynas
+2|Istorija|Kas buvo pirmasis žmogus kosmose?|Jurijus Gagarinas|Neilas Armstrongas|Aleksejus Leonovas
+2|Istorija|Kas pirmasis žengė Mėnulio paviršiumi?|Neilas Armstrongas|Buzzas Aldrinas|Jurijus Gagarinas
+2|Istorija|Kas buvo pirmasis JAV prezidentas?|George'as Washingtonas|Abrahamas Lincolnas|Thomas Jeffersonas
+2|Istorija|Kurioje šalyje kilo olimpinės žaidynės?|Graikijoje|Italijoje|Egipte
+2|Istorija|Kuri šalis išrado popierių?|Kinija|Egiptas|Graikija
+2|Istorija|Kas užpatentavo telefoną 1876 m.?|Alexanderis Grahamas Bellas|Thomas Edisonas|Nikola Tesla
+2|Istorija|Kas atrado Ameriką 1492 m.?|Kristupas Kolumbas|Vaskas da Gama|Ferdinandas Magelanas
+2|Istorija|Kuriais metais prasidėjo Antrasis pasaulinis karas?|1939|1914|1941
+2|Istorija|Kuriais metais prasidėjo Pirmasis pasaulinis karas?|1914|1905|1918
+2|Istorija|Kas buvo Napoleonas Bonapartas?|Prancūzijos imperatorius|Ispanijos karalius|Italijos popiežius
+2|Sportas|Kurioje šalyje kilo dziudo?|Japonijoje|Kinijoje|Korėjoje
+2|Sportas|Kuri šachmatų figūra juda raide „L“?|Žirgas|Rikis|Bokštas
+2|Sportas|Kiek žaidėjų vienos komandos aikštėje žaidžia tinklinį?|6|5|7
+2|Sportas|Kiek kartų per rungtynes paprastai keičiamasi aikštės pusėmis futbole?|1|2|3
+2|Geografija|Kuri šalis yra didžiausia pagal plotą?|Rusija|Kanada|Kinija
+2|Geografija|Kokia yra Australijos sostinė?|Kanbera|Sidnėjus|Melburnas
+2|Geografija|Kurios šalies sostinė yra Otava?|Kanados|Australijos|Naujosios Zelandijos
+2|Geografija|Kokia kalba yra oficiali Brazilijoje?|Portugalų|Ispanų|Prancūzų
+2|Geografija|Kurios šalies sostinė yra Reikjavikas?|Islandijos|Norvegijos|Suomijos
+2|Geografija|Kokia yra Norvegijos sostinė?|Oslas|Bergenas|Stavangeris
+2|Geografija|Kokia yra Švedijos sostinė?|Stokholmas|Geteborgas|Malmė
+2|Geografija|Kokia yra Suomijos sostinė?|Helsinkis|Tamperė|Turku
+2|Geografija|Kokia yra Graikijos sostinė?|Atėnai|Salonikai|Patrai
+2|Geografija|Kokia yra Portugalijos sostinė?|Lisabona|Portas|Koimbra
+2|Geografija|Kokia yra Austrijos sostinė?|Viena|Zalcburgas|Gracas
+2|Geografija|Kokia yra Čekijos sostinė?|Praha|Brno|Ostrava
+2|Geografija|Kokia yra Vengrijos sostinė?|Budapeštas|Debrecenas|Segedas
+2|Geografija|Kokia yra Egipto sostinė?|Kairas|Aleksandrija|Luksoras
+2|Geografija|Kokia yra Lenkijos valiuta?|Zlotas|Krona|Forintas
+2|Geografija|Kokia valiuta naudojama Jungtinėje Karalystėje?|Svaras sterlingų|Euras|Doleris
+2|Geografija|Kokia upė yra ilgiausia Europoje?|Volga|Dunojus|Reinas
+2|Geografija|Kuri šalis garsėja tulpėmis ir vėjo malūnais?|Nyderlandai|Belgija|Danija
+2|Geografija|Kiek valstijų turi JAV?|50|48|52
+2|Mokslas|Kuri planeta yra didžiausia Saulės sistemoje?|Jupiteris|Saturnas|Neptūnas
+2|Mokslas|Kuris cheminis elementas žymimas simboliu „Fe“?|Geležis|Fluoras|Fosforas
+2|Mokslas|Kuris cheminis elementas žymimas simboliu „Au“?|Auksas|Sidabras|Aliuminis
+2|Mokslas|Kuris cheminis elementas žymimas simboliu „O“?|Deguonis|Osmis|Auksas
+2|Mokslas|Kas sukūrė reliatyvumo teoriją?|Albertas Einšteinas|Isaacas Newtonas|Nielsas Bohras
+2|Mokslas|Kas suformulavo visuotinės traukos dėsnį?|Isaacas Newtonas|Galilėjus Galilėjus|Albertas Einšteinas
+2|Mokslas|Kurios dujos sudaro didžiausią Žemės atmosferos dalį?|Azotas|Deguonis|Anglies dioksidas
+2|Mokslas|Koks yra didžiausias žmogaus organas?|Oda|Kepenys|Plaučiai
+2|Mokslas|Kiek kamerų turi žmogaus širdis?|4|2|3
+2|Mokslas|Kuri dalelė turi neigiamą elektros krūvį?|Elektronas|Protonas|Neutronas
+2|Mokslas|Koks yra lengviausias cheminis elementas?|Vandenilis|Helis|Deguonis
+2|Mokslas|Kokias dujas augalai išskiria fotosintezės metu?|Deguonį|Azotą|Anglies dioksidą
+2|Mokslas|Kiek apytiksliai dienų trunka Mėnulio fazių ciklas?|29,5|14|365
+2|Gamta|Kuris gyvūnas yra didžiausias sausumos gyvūnas?|Afrikinis dramblys|Raganosis|Hipopotamas
+2|Gamta|Kuris paukštis yra didžiausias pasaulyje?|Afrikinis strutis|Emu|Kondoras
+2|Gamta|Kuris Lietuvos medis laikomas šventu ir ilgaamžiu?|Ąžuolas|Beržas|Eglė
+2|Gamta|Kaip vadinamas gyvūnas, mintantis tik augalais?|Žolėdis|Plėšrūnas|Visaėdis
+2|Gamta|Kuris žinduolis gali skraidyti?|Šikšnosparnis|Voverė|Ežys
+2|Matematika|Kam lygi kvadratinė šaknis iš 144?|12|11|14
+2|Matematika|Kiek valandų yra savaitėje?|168|148|186
+2|Matematika|Koks yra mažiausias pirminis skaičius?|2|1|3
+2|Matematika|Kiek laipsnių yra trikampio kampų suma?|180|360|90
+2|Matematika|Kiek yra 15 % nuo 200?|30|15|20
+2|Matematika|Kiek mėnesių per metus turi 31 dieną?|7|6|5
+2|Matematika|Kiek laipsnių yra stačiajame kampe?|90|45|180
+2|Matematika|Kiek sekundžių yra valandoje?|3600|360|6000
+2|Kultūra|Kas parašė pasaką „Undinėlė“?|Hansas Kristianas Andersenas|Broliai Grimai|Šarlis Pero
+2|Kultūra|Kiek natų yra gamoje (do–si)?|7|8|5
+2|Kultūra|Kuris kompozitorius apkurto, bet toliau kūrė muziką?|Liudvikas van Bethovenas|Volfgangas Amadėjus Mocartas|Johanas Sebastianas Bachas
+2|Kultūra|Kas nutapė „Žvaigždėtą naktį“?|Vincentas van Gogas|Klodas Monė|Pablas Pikasas
+2|Kultūra|Kuris instrumentas paprastai turi 88 klavišus?|Fortepijonas|Akordeonas|Klavesinas
+2|Kultūra|Kas parašė „Mažąjį princą“?|Antuanas de Sent Egziuperi|Viktoras Hugo|Žiulis Vernas
+2|Kultūra|Kas parašė romaną „Aplink pasaulį per 80 dienų“?|Žiulis Vernas|Aleksandras Diuma|Viktoras Hugo
+2|Kultūra|Kas parašė „Robinzoną Kruzą“?|Danielis Defo|Džonatanas Sviftas|Robertas Luisas Stivensonas
+2|Kultūra|Kokios šalies tradicinis instrumentas yra kanklės?|Lietuvos|Vengrijos|Airijos
+2|Maistas|Kurios šalies patiekalas yra paelija?|Ispanijos|Italijos|Portugalijos
+2|Maistas|Kurios šalies patiekalas yra gulašas?|Vengrijos|Čekijos|Austrijos
+2|Maistas|Iš ko gaminamas humusas?|Iš avinžirnių|Iš lęšių|Iš pupelių
+2|Maistas|Koks prieskonis yra brangiausias pasaulyje?|Šafranas|Vanilė|Cinamonas
+2|Technologijos|Kuri įmonė sukūrė „Windows“ operacinę sistemą?|Microsoft|Apple|Google
+2|Technologijos|Ką reiškia santrumpa „www“?|World Wide Web|Wide World Window|Web World Wide
+2|Technologijos|Kiek bitų yra viename baite?|8|4|16
+2|Kalba|Kiek linksnių turi lietuvių kalba?|7|6|5
+2|Kalba|Kokia kalba kalbama Austrijoje?|Vokiečių|Austrų|Prancūzų

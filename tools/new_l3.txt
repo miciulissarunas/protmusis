@@ -1,0 +1,118 @@
+3|Lietuva|Kuriais metais Lietuva įstojo į Jungtinių Tautų Organizaciją?|1991|1990|1993
+3|Lietuva|Kuriais metais Lietuvoje įvestas euras?|2015|2014|2011
+3|Lietuva|Kuriais metais Lietuvoje įvestas litas po nepriklausomybės atkūrimo?|1993|1991|1995
+3|Lietuva|Kuriame mieste yra Lietuvos Respublikos Seimo rūmai?|Vilniuje|Kaune|Trakuose
+3|Lietuva|Kokia upė įteka į Nemuną Kaune?|Neris|Nevėžis|Šventoji
+3|Lietuva|Kuriame mieste yra Velnių muziejus?|Kaune|Vilniuje|Šiauliuose
+3|Lietuva|Kuriame rajone yra Kernavės archeologinė vietovė?|Širvintų rajone|Ukmergės rajone|Trakų rajone
+3|Lietuva|Kokiais metais Lietuvos krepšininkai pirmą kartą laimėjo Europos čempionatą?|1937|1939|1946
+3|Lietuva|Kuriais metais Darius ir Girėnas skrido per Atlantą?|1933|1927|1939
+3|Lietuva|Kas buvo vadinami knygnešiais?|Draudžiamas lietuviškas knygas gabenę žmonės|Vienuolynų bibliotekininkai|Spaustuvių savininkai
+3|Lietuva|Kuris Lietuvos nacionalinis parkas yra seniausias (įkurtas 1974 m.)?|Aukštaitijos|Dzūkijos|Žemaitijos
+3|Lietuva|Kuriame rajone yra Rumšiškių liaudies buities muziejus?|Kaišiadorių|Kauno|Prienų
+3|Lietuva|Kokia žinoma Lietuvos tvirtovė su fortais supa Kauną?|Kauno tvirtovė|Trakų tvirtovė|Medininkų tvirtovė
+3|Lietuva|Kuris Lietuvos miestas garsėja kurortu ir mineraliniu vandeniu prie Nemuno?|Birštonas|Rokiškis|Mažeikiai
+3|Lietuva|Kas pavaizduota Lietuvos euro monetų nacionalinėje pusėje?|Vytis|Baltasis gandras|Gedimino pilis
+3|Lietuva|Kokiu vardu vadinamas lietuvių mitologijos griaustinio dievas?|Perkūnas|Velnias|Laima
+3|Lietuva|Kaip vadinama lietuvių mitologijos likimo deivė?|Laima|Gabija|Žemyna
+3|Lietuva|Kaip vadinama lietuvių mitologijos ugnies deivė?|Gabija|Laima|Ragutis
+3|Lietuva|Kuriais metais įvyko Sausio 13-osios įvykiai prie Vilniaus televizijos bokšto?|1991|1990|1989
+3|Lietuva|Kaip vadinasi 1989 m. rugpjūčio 23 d. per Baltijos šalis nusidriekusi žmonių grandinė?|Baltijos kelias|Laisvės grandis|Baltų vienybė
+3|Istorija|Kuriais metais Kolumbas pirmą kartą pasiekė Ameriką?|1492|1453|1517
+3|Istorija|Kuriais metais žlugo Vakarų Romos imperija?|476|1453|330
+3|Istorija|Kuriais metais Konstantinopolį užėmė osmanai?|1453|1204|1492
+3|Istorija|Kas išrado spaudos mašiną su kilnojamomis raidėmis Europoje?|Johanas Gutenbergas|Martynas Liuteris|Leonardas da Vinčis
+3|Istorija|Kuriais metais prasidėjo Prancūzijos revoliucija?|1789|1776|1812
+3|Istorija|Kuriais metais JAV paskelbė nepriklausomybę?|1776|1789|1812
+3|Istorija|Kurioje šalyje vyko Napoleono pralaimėjimas prie Vaterlo?|Belgijoje|Prancūzijoje|Olandijoje
+3|Istorija|Kuris laivas nuplukdė piligrimus į Ameriką 1620 m.?|„Mayflower“|„Santa Maria“|„Victoria“
+3|Istorija|Kokia senovės civilizacija statė piramides Gizoje?|Egiptiečiai|Šumerai|Persai
+3|Istorija|Kuriais metais baigėsi Antrasis pasaulinis karas?|1945|1944|1946
+3|Istorija|Kuri šalis pirmoji paleido dirbtinį Žemės palydovą?|SSRS|JAV|Prancūzija
+3|Istorija|Kaip vadinosi pirmasis dirbtinis Žemės palydovas?|Sputnik 1|Vostok 1|Explorer 1
+3|Istorija|Kuriais metais buvo išleistas pirmasis „iPhone“?|2007|2005|2009
+3|Sportas|Kokio ilgio yra standartinis olimpinis plaukimo baseinas?|50 m|25 m|100 m
+3|Sportas|Kiek žaidėjų vienos komandos aikštėje žaidžia ledo ritulį?|6|5|7
+3|Sportas|Kiek žaidėjų vienos komandos aikštėje žaidžia rankinį?|7|6|8
+3|Sportas|Kiek trunka viena krepšinio ketvirtis pagal FIBA taisykles?|10 min|12 min|15 min
+3|Sportas|Kiek trunka viena NBA rungtynių ketvirtis?|12 min|10 min|15 min
+3|Sportas|Kokiame mieste žaidžia NBA komanda „Lakers“?|Los Andžele|Bostone|Čikagoje
+3|Sportas|Kokioje sporto šakoje naudojamas terminas „strike“?|Boulinge|Golfe|Tenise
+3|Sportas|Kiek duobučių žaidžiama standartiniame golfo rate?|18|9|12
+3|Sportas|Kokioje sporto šakoje Virgilijus Alekna du kartus tapo olimpiniu čempionu?|Disko metime|Ieties metime|Rutulio stūmime
+3|Sportas|Kokioje sporto šakoje olimpine čempione tapo Rūta Meilutytė (2012 m.)?|Plaukime|Lengvojoje atletikoje|Irklavime
+3|Sportas|Kokioje šalyje vyko 2018 m. FIFA pasaulio futbolo čempionatas?|Rusijoje|Katare|Brazilijoje
+3|Geografija|Kokia yra Kanados sostinė?|Otava|Torontas|Monrealis
+3|Geografija|Kokia yra Brazilijos sostinė?|Brazilija|Rio de Žaneiras|San Paulas
+3|Geografija|Kokia yra Indijos sostinė?|Naujasis Delis|Mumbajus|Kalkuta
+3|Geografija|Kokia yra Kinijos sostinė?|Pekinas|Šanchajus|Honkongas
+3|Geografija|Kokia yra Pietų Korėjos sostinė?|Seulas|Pusanas|Inčonas
+3|Geografija|Kokia yra Argentinos sostinė?|Buenos Airės|Kordoba|Rosarijas
+3|Geografija|Kokia yra Ukrainos sostinė?|Kyjivas|Lvivas|Odesa
+3|Geografija|Kokia yra Airijos sostinė?|Dublinas|Korkas|Belfastas
+3|Geografija|Kokia yra Danijos sostinė?|Kopenhaga|Orhusas|Odensė
+3|Geografija|Kokia yra Belgijos sostinė?|Briuselis|Antverpenas|Gentas
+3|Geografija|Kokia yra Nyderlandų sostinė?|Amsterdamas|Haga|Roterdamas
+3|Geografija|Kokia yra Rumunijos sostinė?|Bukareštas|Klužas|Temišvaras
+3|Geografija|Kokia yra Bulgarijos sostinė?|Sofija|Varna|Plovdivas
+3|Geografija|Kokia yra Kroatijos sostinė?|Zagrebas|Splitas|Dubrovnikas
+3|Geografija|Kokia upė teka per Budapeštą ir Vieną?|Dunojus|Reinas|Elbė
+3|Geografija|Kuris vandenynas skiria Europą ir Šiaurės Ameriką?|Atlanto|Ramusis|Indijos
+3|Geografija|Kurioje šalyje yra Kilimandžaro kalnas?|Tanzanijoje|Kenijoje|Ugandoje
+3|Geografija|Kurioje šalyje yra Angkor Vato šventykla?|Kambodžoje|Tailande|Vietname
+3|Geografija|Kuri valstija yra didžiausia JAV pagal plotą?|Aliaska|Teksasas|Kalifornija
+3|Geografija|Koks sąsiauris skiria Europą nuo Afrikos ties Ispanija?|Gibraltaro|Bosforo|Magelano
+3|Geografija|Kuriame mieste yra Akropolis?|Atėnuose|Romoje|Stambule
+3|Geografija|Kurioje šalyje yra Fudzijamos kalnas?|Japonijoje|Kinijoje|Pietų Korėjoje
+3|Geografija|Kokia valiuta naudojama Šveicarijoje?|Šveicarijos frankas|Euras|Krona
+3|Geografija|Kokioje šalyje kalbama flamandų kalba (olandų tarme)?|Belgijoje|Šveicarijoje|Danijoje
+3|Geografija|Kurie kalnai skiria Europą ir Aziją?|Uralo|Alpių|Karpatų
+3|Mokslas|Koks yra neutralaus vandens pH?|7|0|14
+3|Mokslas|Kuris cheminis elementas žymimas simboliu „Ag“?|Sidabras|Auksas|Argonas
+3|Mokslas|Kuris cheminis elementas žymimas simboliu „K“?|Kalis|Kalcis|Kriptonas
+3|Mokslas|Kuris cheminis elementas žymimas simboliu „C“?|Anglis|Kalcis|Chloras
+3|Mokslas|Kas pasiūlė heliocentrinį pasaulio modelį XVI amžiuje?|Mikalojus Kopernikas|Klaudijus Ptolemėjas|Johanas Kepleris
+3|Mokslas|Kuri mokslininkė pirmoji gavo dvi Nobelio premijas?|Marie Curie|Lise Meitner|Rosalind Franklin
+3|Mokslas|Koks vienetas naudojamas elektros srovės stipriui matuoti?|Amperas|Voltas|Omas
+3|Mokslas|Koks vienetas naudojamas jėgai matuoti?|Niutonas|Džaulis|Vatas
+3|Mokslas|Kuri planeta garsėja ryškiais žiedais?|Saturnas|Marsas|Merkurijus
+3|Mokslas|Kiek apytiksliai metų yra Žemei?|4,5 milijardo|450 milijonų|45 milijardai
+3|Mokslas|Kuri kraujo dalis perneša deguonį?|Raudonieji kraujo kūneliai|Baltieji kraujo kūneliai|Trombocitai
+3|Mokslas|Kokia yra kiečiausia žmogaus kūno medžiaga?|Dantų emalis|Kaulai|Nagai
+3|Gamta|Kuris medis Lietuvoje rudenį numeta spyglius?|Maumedis|Eglė|Pušis
+3|Gamta|Kiek apytiksliai metų gali gyventi Galapagų vėžlys?|Daugiau nei 100|Apie 30|Apie 10
+3|Gamta|Kaip vadinamas mokslas apie grybus?|Mikologija|Ornitologija|Botanika
+3|Gamta|Kaip vadinamas mokslas apie paukščius?|Ornitologija|Entomologija|Herpetologija
+3|Gamta|Kaip vadinamas mokslas apie vabzdžius?|Entomologija|Ornitologija|Ichtiologija
+3|Gamta|Kuris gyvūnas yra vienintelis žinduolis, dedantis kiaušinius kartu su echidna?|Ančiasnapis|Kengūra|Koala
+3|Gamta|Kurio gyvūno patelė nešioja jauniklius sterblėje?|Kengūros|Ežio|Bebro
+3|Gamta|Koks didžiausias plėšrus paukštis Lietuvoje?|Jūrinis erelis|Vištvanagis|Pelėda
+3|Matematika|Kam lygus skritulio plotas?|πr²|2πr|πd
+3|Matematika|Kiek viršūnių turi kubas?|8|6|12
+3|Matematika|Kiek bus 25 % nuo 80?|20|25|40
+3|Matematika|Koks skaičius yra 3 kubu?|27|9|81
+3|Matematika|Kiek laipsnių sudaro pilnas apskritimas?|360|180|400
+3|Matematika|Kiek nulių turi milijonas?|6|7|9
+3|Matematika|Kiek nulių turi milijardas?|9|6|12
+3|Matematika|Kiek kraštinių turi aštuonkampis?|8|6|10
+3|Kultūra|Kas parašė „Don Kichotą“?|Migelis de Servantesas|Lope de Vega|Federikas Garsija Lorka
+3|Kultūra|Kas parašė „Vargdienius“?|Viktoras Hugo|Onorė de Balzakas|Emilis Zola
+3|Kultūra|Kas parašė „Nusikaltimą ir bausmę“?|Fiodoras Dostojevskis|Levas Tolstojus|Ivanas Turgenevas
+3|Kultūra|Kas nutapė Siksto koplyčios lubas?|Mikelandželas|Leonardas da Vinčis|Rafaelis
+3|Kultūra|Kas sukūrė „Keturis metų laikus“?|Antonijus Vivaldis|Johanas Sebastianas Bachas|Georgas Frydrichas Hendelis
+3|Kultūra|Kuris kompozitorius sukūrė baletą „Gulbių ežeras“?|Piotras Čaikovskis|Sergejus Prokofjevas|Igoris Stravinskis
+3|Kultūra|Kas parašė „Hamletą“?|Williamas Shakespeare'as|Christopheris Marlowe|Johnas Miltonas
+3|Kultūra|Kurio dailininko kūrinys yra „Gernika“?|Pablo Pikaso|Salvadoro Dali|Joano Miro
+3|Kultūra|Kurio dailininko kūrinys yra „Atminties pastovumas“ su tirpstančiais laikrodžiais?|Salvadoro Dali|Renė Magrito|Pablo Pikaso
+3|Kultūra|Kuriame muziejuje saugoma „Mona Liza“?|Luvre|Prado|Ermitaže
+3|Kultūra|Kas parašė „Šerloko Holmso“ istorijas?|Arthuras Conanas Doyle'is|Agatha Christie|Edgaras Allanas Poe
+3|Kultūra|Kas parašė romaną „Puikybė ir prietarai“?|Jane Austen|Charlotte Brontë|Virginia Woolf
+3|Maistas|Kokio grūdo produktas yra „bulguras“?|Kviečių|Ryžių|Kukurūzų
+3|Maistas|Kokios šalies nacionalinis gėrimas yra sakė?|Japonijos|Kinijos|Korėjos
+3|Technologijos|Kas įkūrė „Microsoft“ kartu su Paulu Allenu?|Billas Gatesas|Steve'as Jobsas|Markas Zuckerbergas
+3|Technologijos|Kas įkūrė „Facebook“?|Markas Zuckerbergas|Jackas Dorsey|Larry Page'as
+3|Technologijos|Ką reiškia santrumpa „USB“?|Universal Serial Bus|United System Board|Universal Signal Box
+3|Technologijos|Kuriais metais buvo įkurta „Google“?|1998|1994|2004
+3|Kalba|Kuri kalba artimiausia lietuvių kalbai?|Latvių|Lenkų|Estų
+3|Kalba|Kuriai kalbų grupei priklauso lietuvių kalba?|Baltų|Slavų|Germanų
+3|Kalba|Kuriai kalbų šeimai priklauso estų kalba?|Finougrų|Baltų|Germanų

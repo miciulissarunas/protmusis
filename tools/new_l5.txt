@@ -1,0 +1,102 @@
+5|Lietuva|Kuriais metais Lietuvos Statutas pirmą kartą išleistas (Pirmasis Statutas)?|1529|1566|1588
+5|Lietuva|Kuriais metais išleistas Trečiasis Lietuvos Statutas?|1588|1529|1566
+5|Lietuva|Kuriais metais buvo priimta Gegužės 3-iosios konstitucija?|1791|1772|1795
+5|Lietuva|Kuriais metais vyko Didysis Vilniaus Seimas?|1905|1918|1883
+5|Lietuva|Kas buvo paskutinis Lietuvos didysis kunigaikštis ir Lenkijos karalius (Abiejų Tautų Respublikos valdovas)?|Stanislovas Augustas Poniatovskis|Steponas Batoras|Žygimantas Augustas
+5|Lietuva|Kaip vadinosi garsioji Žygimanto Augusto žmona, mirusi 1551 m.?|Barbora Radvilaitė|Barbora Zápolya|Barbora Celjietė
+5|Lietuva|Kur palaidota Barbora Radvilaitė?|Vilniaus katedroje|Vavelio katedroje Krokuvoje|Trakų bažnyčioje
+5|Lietuva|Kas parašė pirmąją lietuvišką gramatiką (1653 m.)?|Danielius Kleinas|Mikalojus Daukša|Konstantinas Sirvydas
+5|Lietuva|Kas sudarė pirmąjį lietuvių kalbos žodyną „Dictionarium trium linguarum“?|Konstantinas Sirvydas|Danielius Kleinas|Kazimieras Jaunius
+5|Lietuva|Kas išvertė „Postilę“ į lietuvių kalbą ir išleido ją 1599 m.?|Mikalojus Daukša|Martynas Mažvydas|Jonas Bretkūnas
+5|Lietuva|Kas parašė „Anykščių šilelį“ ir vėliau tapo Seinų vyskupu?|Antanas Baranauskas|Motiejus Valančius|Antanas Strazdas
+5|Lietuva|Koks yra Maironio poezijos rinkinys, išleistas 1895 m.?|„Pavasario balsai“|„Tarp skausmų į garbę“|„Jaunoji Lietuva“
+5|Lietuva|Kas parašė romaną „Balta drobulė“?|Antanas Škėma|Jurgis Savickis|Marius Katiliškis
+5|Lietuva|Kokiu slapyvardžiu rašė Sofija Ivanauskaitė-Pšibiliauskienė?|Lazdynų Pelėda|Šatrijos Ragana|Žemaitė
+5|Lietuva|Kuris architektas suprojektavo Vilniaus arkikatedrą bazilikos klasicistinį pavidalą?|Laurynas Gucevičius|Jonas Kristupas Glaubicas|Marcinas Knakfusas
+5|Lietuva|Kuriame mieste yra Šv. Onos bažnyčia, kurią, pasak legendos, Napoleonas norėjo „perkelti į Paryžių“?|Vilniuje|Kaune|Trakuose
+5|Lietuva|Kokiu vardu vadinamas Vilniaus baroko architektas, suprojektavęs Šv. Kotrynos bažnyčią?|Jonas Kristupas Glaubicas|Laurynas Gucevičius|Pietro Perti
+5|Lietuva|Kurioje Lietuvos vietovėje yra Mergelės Marijos apsireiškimo vieta, tapusi piligrimystės centru?|Šiluvoje|Žemaičių Kalvarijoje|Pivašiūnuose
+5|Lietuva|Kiek kilometrų apytiksliai sudaro Kuršių nerijos ilgis?|98 km|58 km|148 km
+5|Lietuva|Kuris Vilniaus kalnas anksčiau vadintas Plikuoju?|Trijų kryžių kalnas|Gedimino kalnas|Tauro kalnas
+5|Istorija|Kuriais metais buvo pasirašyta Magna Carta?|1215|1066|1314
+5|Istorija|Kuriais metais įvyko Hastingso mūšis?|1066|1215|1099
+5|Istorija|Kuriais metais Martynas Liuteris paskelbė 95 tezes?|1517|1492|1555
+5|Istorija|Kuriais metais buvo pasirašyta Vestfalijos taika?|1648|1618|1715
+5|Istorija|Kiek metų truko Šimtametis karas tarp Anglijos ir Prancūzijos?|116|100|99
+5|Istorija|Kas buvo pirmasis Romos imperatorius?|Augustas|Julijus Cezaris|Neronas
+5|Istorija|Kokia kalba parašytas Hamurabio kodeksas?|Akadų|Šumerų|Senovės egiptiečių
+5|Istorija|Kuriame mieste buvo pasirašyta Lietuvos ir Sovietų Rusijos taikos sutartis 1920 m.?|Maskvoje|Rygoje|Varšuvoje
+5|Istorija|Kas atrado jūrų kelią iš Europos į Indiją aplink Afriką?|Vaskas da Gama|Bartolomėjus Diasas|Ferdinandas Magelanas
+5|Istorija|Kieno ekspedicija pirmoji apiplaukė aplink pasaulį?|Ferdinando Magelano|Džeimso Kuko|Frensio Dreiko
+5|Istorija|Kas buvo Sovietų Sąjungos lyderis per Kubos raketų krizę 1962 m.?|Nikita Chruščiovas|Leonidas Brežnevas|Josifas Stalinas
+5|Istorija|Kuriais metais buvo įkurta Jungtinių Tautų Organizacija?|1945|1919|1949
+5|Istorija|Kuriais metais įsigaliojo Europos Sąjungą įkūrusi Mastrichto sutartis?|1993|1957|1986
+5|Istorija|Kuriais metais buvo pasirašyta Romos sutartis, įkūrusi Europos ekonominę bendriją?|1957|1951|1967
+5|Sportas|Kas pirmasis lietuvis žaidė NBA?|Šarūnas Marčiulionis|Arvydas Sabonis|Žydrūnas Ilgauskas
+5|Sportas|Kurioje NBA komandoje žaidė Arvydas Sabonis?|Portlando „Trail Blazers“|Golden State „Warriors“|Klivlando „Cavaliers“
+5|Sportas|Kurioje NBA komandoje ilgiausiai žaidė Žydrūnas Ilgauskas?|Klivlando „Cavaliers“|Majamio „Heat“|Portlando „Trail Blazers“
+5|Sportas|Kas 2000 m. Sidnėjaus olimpinėse žaidynėse laimėjo disko metimo auksą?|Virgilijus Alekna|Romas Ubartas|Gerdas Kanteris
+5|Sportas|Kokioje sporto šakoje Lietuvai olimpinį auksą 2012 m. iškovojo Laura Asadauskaitė?|Šiuolaikinėje penkiakovėje|Irklavime|Dviračių sporte
+5|Sportas|Kiek metrų yra standartinio lengvosios atletikos stadiono vidinis bėgimo takas?|400|300|500
+5|Sportas|Kiek žaidėjų vienos komandos aikštėje žaidžia vandensvydį?|7|6|8
+5|Geografija|Kokia yra Mongolijos sostinė?|Ulanbatoras|Astana|Biškekas
+5|Geografija|Kokia yra Etiopijos sostinė?|Adis Abeba|Asmara|Nairobis
+5|Geografija|Kokia yra Kenijos sostinė?|Nairobis|Mombasa|Kampala
+5|Geografija|Kokia yra Kirgizijos sostinė?|Biškekas|Dušanbė|Ašchabadas
+5|Geografija|Kokia yra Bolivijos administracinė sostinė (vyriausybės būstinė)?|La Pasas|Sukrė|Santa Krusas
+5|Geografija|Kokia yra Mianmaro sostinė nuo 2005 m.?|Neipjidas|Jangonas|Mandalajus
+5|Geografija|Kokia yra Šri Lankos administracinė sostinė?|Šri Džajavardenapura Kotė|Kolombas|Kandis
+2|Geografija|Kokia upė teka per Kairą?|Nilas|Kongas|Nigeris
+5|Geografija|Kuri šalis neturi išėjimo į jūrą?|Bolivija|Peru|Čilė
+5|Geografija|Kuri šalis apsupta vien tik šalių, neturinčių išėjimo į jūrą?|Lichtenšteinas|Šveicarija|Austrija
+5|Geografija|Koks ežeras yra didžiausias Afrikoje?|Viktorijos|Tanganikos|Malavio
+5|Geografija|Kuris kalnas yra aukščiausias Afrikoje?|Kilimandžaras|Kenijos kalnas|Ruvenzoris
+5|Geografija|Kuris kalnas yra aukščiausias Pietų Amerikoje?|Akonkagva|Čimborasas|Ilimanis
+5|Geografija|Kurioje šalyje yra Bajkonūro kosmodromas?|Kazachstane|Rusijoje|Uzbekistane
+5|Geografija|Kokia yra Islandijos valiuta?|Islandijos krona|Euras|Danijos krona
+5|Mokslas|Koks yra cheminio elemento su atominiu numeriu 1 pavadinimas?|Vandenilis|Helis|Litis
+5|Mokslas|Kiek protonų turi anglies atomas?|6|12|8
+5|Mokslas|Kuris cheminis elementas žymimas simboliu „Sn“?|Alavas|Stibis|Siera
+5|Mokslas|Kuris cheminis elementas žymimas simboliu „Sb“?|Stibis|Alavas|Stroncis
+5|Mokslas|Kuris cheminis elementas yra elektriškai laidžiausias metalas?|Sidabras|Varis|Auksas
+5|Mokslas|Kuri planeta turi trumpiausią parą Saulės sistemoje?|Jupiteris|Merkurijus|Neptūnas
+5|Mokslas|Kiek apytiksliai trunka para Veneroje, palyginti su jos metais?|Ilgiau nei metai|Trumpiau nei para Žemėje|Lygiai tiek pat kaip metai
+5|Mokslas|Kuri Jupiterio palydovė yra didžiausia Saulės sistemoje?|Ganimedas|Titanas|Europa
+5|Mokslas|Kuris Saturno palydovas turi tankią atmosferą?|Titanas|Enceladas|Mimas
+5|Mokslas|Koks yra Plutono statusas nuo 2006 m.?|Nykštukinė planeta|Planeta|Asteroidas
+5|Mokslas|Kas atrado DNR dvigubos spiralės struktūrą (1953 m.)?|Watsonas ir Crickas|Mendelis ir Darwinas|Pasteuras ir Kochas
+5|Mokslas|Kokio tipo bangos yra garsas?|Išilginės mechaninės|Elektromagnetinės|Skersinės elektromagnetinės
+5|Mokslas|Koks yra laisvojo kritimo pagreitis Žemėje (apytiksliai)?|9,8 m/s²|8,9 m/s²|10,8 m/s²
+5|Mokslas|Kokioje Kelvino temperatūroje verda vanduo esant normaliam slėgiui?|373,15 K|273,15 K|100 K
+5|Gamta|Kuris gyvūnas turi didžiausias akis gyvūnų karalystėje?|Milžiniškasis kalmaras|Mėlynasis banginis|Pelėda
+5|Gamta|Kiek apytiksliai kartų per minutę plaka kolibrio širdis ramybės būsenoje?|Apie 250 ir daugiau|Apie 60|Apie 20
+5|Gamta|Koks gyvūnas yra aksolotlis?|Varliagyvis|Žuvis|Roplys
+5|Gamta|Kuris Lietuvos paukštis yra mažiausias?|Nykštukas (auksagalvis nykštukas)|Zylė|Karetaitė
+5|Gamta|Kuris augalas yra greičiausiai augantis pasaulyje?|Bambukas|Eukaliptas|Saulėgrąža
+5|Matematika|Kiek bus 2 penkioliktuoju laipsniu?|32 768|16 384|65 536
+5|Matematika|Kiek įstrižainių turi šešiakampis?|9|6|12
+5|Matematika|Kam lygi kampų suma penkiakampyje?|540°|360°|720°
+5|Matematika|Kiek yra skaičiaus 360 daliklių?|24|12|18
+5|Matematika|Kiek sienų turi oktaedras?|8|6|12
+5|Matematika|Kiek bus 111 111 111 × 9?|999 999 999|1 000 000 000|888 888 888
+5|Matematika|Koks yra natūrinio logaritmo pagrindas e (apytiksliai)?|2,718|3,141|1,618
+5|Matematika|Kam apytiksliai lygus aukso pjūvio skaičius φ?|1,618|2,718|1,414
+5|Kultūra|Kas parašė poemą „Ponas Tadas“, prasidedančią žodžiais „Lietuva, tėvyne mano“?|Adomas Mickevičius|Juliuszas Słowackis|Henrykas Sienkiewiczius
+5|Kultūra|Kuris kompozitorius parašė operą „Užburtoji fleita“?|Volfgangas Amadėjus Mocartas|Johanas Štrausas|Richardas Vagneris
+5|Kultūra|Kuris kompozitorius sukūrė operų ciklą „Nybelungo žiedas“?|Richardas Vagneris|Ludvigas van Bethovenas|Johanesas Bramsas
+5|Kultūra|Kas parašė „Brolius Karamazovus“?|Fiodoras Dostojevskis|Levas Tolstojus|Nikolajus Gogolis
+5|Kultūra|Kas parašė „Mirusias sielas“?|Nikolajus Gogolis|Aleksandras Puškinas|Michailas Lermontovas
+5|Kultūra|Kas parašė „Procesą“?|Francas Kafka|Tomas Manas|Hermanas Hesė
+5|Kultūra|Kas parašė romaną „Užburtas kalnas“?|Tomas Manas|Hermanas Hesė|Francas Kafka
+5|Kultūra|Kas nutapė „Veneros gimimą“?|Sandras Botičelis|Ticianas|Džordžonė
+5|Kultūra|Kurio dailininko kūrinys yra „Pusryčiai ant žolės“ (1863 m.)?|Eduardo Manė|Klodo Monė|Ogiusto Renuaro
+5|Kultūra|Kuris dailininkas nutapė „Įspūdis. Tekanti saulė“, davusį pavadinimą impresionizmui?|Klodas Monė|Eduardas Manė|Kamilis Pisaro
+5|Kultūra|Kas buvo „Fluxus“ judėjimo įkūrėjas, kilęs iš Lietuvos?|Jurgis Mačiūnas|Jonas Mekas|Vytautas Kašuba
+5|Kultūra|Kuris lietuvių kilmės kino režisierius vadinamas „avangardinio kino krikštatėviu“?|Jonas Mekas|Šarūnas Bartas|Vytautas Žalakevičius
+5|Kultūra|Kuri lietuvių archeologė išgarsėjo „Senosios Europos“ deivių kultūros tyrimais?|Marija Gimbutienė|Danutė Krištopaitė|Elena Kuraitytė
+5|Technologijos|Kas laikomas kompiuterių mokslo tėvu ir sukūrė Tiuringo mašinos sąvoką?|Alanas Tiuringas|Johnas von Neumannas|Charlesas Babbage'as
+5|Technologijos|Kuriais metais buvo išsiųstas pirmasis elektroninis laiškas (ARPANET)?|1971|1983|1965
+5|Technologijos|Ką reiškia santrumpa „GPS“?|Global Positioning System|General Path Service|Geo Position Satellite
+5|Technologijos|Kas sukūrė programavimo kalbą C?|Dennisas Ritchie|Bjarne Stroustrupas|Jamesas Goslingas
+5|Kalba|Kokia sena kalba lingvistikoje dažnai lyginama su lietuvių kalba dėl archajiškumo?|Sanskritas|Lotynų|Hebrajų
+5|Kalba|Kuri kalba turi daugiausia gimtakalbių Europos Sąjungoje?|Vokiečių|Prancūzų|Italų

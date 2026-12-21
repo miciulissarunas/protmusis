@@ -1,0 +1,110 @@
+4|Lietuva|Kuriais metais Mindaugas buvo karūnuotas Lietuvos karaliumi?|1253|1236|1263
+4|Lietuva|Kuriame mūšyje 1236 m. žemaičiai sumušė Kalavijuočių ordiną?|Saulės mūšyje|Durbės mūšyje|Žalgirio mūšyje
+4|Lietuva|Kuriame mūšyje 1260 m. žemaičiai ir kuršiai sumušė Livonijos ordiną?|Durbės mūšyje|Saulės mūšyje|Mėlynųjų Vandenų mūšyje
+4|Lietuva|Kuriais metais Lietuva oficialiai priėmė krikštą (Aukštaitija)?|1387|1253|1413
+4|Lietuva|Kuriais metais buvo pakrikštyta Žemaitija?|1413|1387|1253
+4|Lietuva|Kuris Lietuvos didysis kunigaikštis buvo Vytauto tėvas?|Kęstutis|Algirdas|Gediminas
+4|Lietuva|Kuris Lietuvos didysis kunigaikštis buvo Jogailos tėvas?|Algirdas|Kęstutis|Vytenis
+4|Lietuva|Kuriais metais mirė Vytautas Didysis?|1430|1410|1440
+4|Lietuva|Kas buvo Lietuvos Nepriklausomybės Akto (1918 m.) signatarų pirmininkas?|Jonas Basanavičius|Antanas Smetona|Steponas Kairys
+4|Lietuva|Kaip vadinosi pirmasis lietuviškas laikraštis, leistas nuo 1883 m.?|„Aušra“|„Varpas“|„Lietuvos aidas“
+4|Lietuva|Kas redagavo laikraštį „Varpas“?|Vincas Kudirka|Jonas Basanavičius|Maironis
+4|Lietuva|Kuriais metais Klaipėdos kraštas prijungtas prie Lietuvos?|1923|1920|1939
+4|Lietuva|Kokia lietuvių liaudies dainavimo tradicija įtraukta į UNESCO nematerialaus paveldo sąrašą?|Sutartinės|Raudos|Rateliai
+4|Lietuva|Kurie Lietuvos objektai įtraukti į UNESCO pasaulio paveldo sąrašą kartu su Vilniaus senamiesčiu?|Kernavė ir Kuršių nerija|Trakai ir Palanga|Biržai ir Rokiškis
+4|Lietuva|Kokio aukščio yra Aukštojo kalnas (apytiksliai)?|294 m|194 m|394 m
+4|Lietuva|Koks Lietuvos plotas apytiksliai?|65 tūkst. km²|45 tūkst. km²|95 tūkst. km²
+4|Lietuva|Kuris Lietuvos dailininkas sukūrė paveikslą „Rex“?|M. K. Čiurlionis|Justinas Vienožinskis|Antanas Gudaitis
+4|Lietuva|Kas sukūrė Lietuvos himno muziką?|Vincas Kudirka|Mikas Petrauskas|Česlovas Sasnauskas
+4|Istorija|Kuriais metais įvyko Spalio revoliucija Rusijoje?|1917|1905|1921
+4|Istorija|Kuris JAV prezidentas paskelbė vergų išlaisvinimą?|Abrahamas Lincolnas|George'as Washingtonas|Thomas Jeffersonas
+4|Istorija|Kas buvo paskutinė Egipto faraonė?|Kleopatra VII|Nefertitė|Hatšepsut
+4|Istorija|Kuri imperija pastatė Machu Pikču?|Inkų|Majų|Actekų
+4|Istorija|Kuriais metais įvyko Černobylio atominės elektrinės avarija?|1986|1979|1991
+4|Istorija|Kaip vadinosi taikos sutartis, pasirašyta po Pirmojo pasaulinio karo su Vokietija?|Versalio|Vestfalijos|Utrechto
+4|Istorija|Kuris karvedys perėjo Alpes su drambliais?|Hanibalas|Julijus Cezaris|Aleksandras Makedonietis
+4|Istorija|Kuriame mieste buvo nužudytas Julijus Cezaris?|Romoje|Aleksandrijoje|Kartaginoje
+4|Istorija|Kas buvo Aleksandro Makedoniečio mokytojas?|Aristotelis|Platonas|Sokratas
+4|Istorija|Kokia senovės septynių pasaulio stebuklų dalis išliko iki šių dienų?|Gizos piramidė|Rodo kolosas|Aleksandrijos švyturys
+4|Istorija|Kaip vadinosi misija, kurios metu žmonės pirmą kartą nusileido Mėnulyje?|„Apollo 11“|„Apollo 13“|„Gemini 4“
+4|Istorija|Kuri šalis pirmoji suteikė moterims balsavimo teisę nacionaliniuose rinkimuose (1893 m.)?|Naujoji Zelandija|Suomija|Norvegija
+4|Istorija|Kuriais metais Kolumbas mirė?|1506|1492|1520
+4|Sportas|Kiek kartų Kauno „Žalgiris“ iki 2026 m. laimėjo Eurolygą?|1|2|3
+4|Sportas|Kokiais metais Lietuva pirmą kartą po nepriklausomybės atkūrimo dalyvavo olimpinėse žaidynėse?|1992|1988|1996
+4|Sportas|Kas 1992 m. Barselonoje laimėjo disko metimo olimpinį auksą?|Romas Ubartas|Virgilijus Alekna|Gerardas Kemkė
+4|Sportas|Kiek trunka viena regbio rungtynių pusė?|40 min|45 min|35 min
+4|Sportas|Kokiame mieste vyko 1980 m. vasaros olimpinės žaidynės?|Maskvoje|Los Andžele|Monrealyje
+4|Sportas|Kiek žaidėjų vienos komandos aikštėje žaidžia beisbolą?|9|10|11
+4|Sportas|Kiek kėglių stovi boulinge?|10|9|12
+4|Sportas|Kokio aukščio yra krepšinio lankas nuo grindų?|3,05 m|2,85 m|3,25 m
+4|Geografija|Kokia yra Kanados provincija, kurioje daugiausia kalbama prancūziškai?|Kvebekas|Ontarijas|Albera
+4|Geografija|Kokia yra Maroko sostinė?|Rabatas|Kasablanka|Marakešas
+4|Geografija|Kokia yra Vietnamo sostinė?|Hanojus|Hošiminas|Danangas
+4|Geografija|Kokia yra Pakistano sostinė?|Islamabadas|Karačis|Lahoras
+4|Geografija|Kokia yra Nigerijos sostinė?|Abudža|Lagosas|Kanas
+4|Geografija|Kokia yra Pietų Afrikos Respublikos administracinė sostinė?|Pretorija|Johanesburgas|Durbanas
+4|Geografija|Kokia yra Tailando sostinė?|Bankokas|Puketas|Čiang Majus
+4|Geografija|Kokia yra Kolumbijos sostinė?|Bogota|Medeljinas|Kalis
+4|Geografija|Kokia yra Peru sostinė?|Lima|Kuskas|Arekipa
+4|Geografija|Kokia yra Čilės sostinė?|Santjagas|Valparaisas|Konsepsjonas
+4|Geografija|Kokia yra Slovėnijos sostinė?|Liubliana|Mariboras|Kopras
+4|Geografija|Kokia yra Slovakijos sostinė?|Bratislava|Košicė|Žilina
+4|Geografija|Kokia yra Gruzijos sostinė?|Tbilisis|Batumis|Kutaisis
+4|Geografija|Kokia yra Albanijos sostinė?|Tirana|Duresas|Skadaras
+4|Geografija|Kuri upė teka per Bagdadą?|Tigras|Eufratas|Nilas
+4|Geografija|Kurioje šalyje yra Viktorijos krioklys (pasienyje su Zambija)?|Zimbabvėje|Kenijoje|Tanzanijoje
+4|Geografija|Kuriame vandenyne yra Madagaskaras?|Indijos|Atlanto|Ramiajame
+4|Geografija|Kur yra Monblanas – aukščiausias Alpių kalnas?|Prancūzijos ir Italijos pasienyje|Šveicarijoje|Austrijoje
+4|Geografija|Kurios jūros krantas yra žemiausia sausumos vieta Žemėje?|Negyvoji jūra|Kaspijos jūra|Aralo jūra
+4|Geografija|Kuris kanalas jungia Viduržemio jūrą su Raudonąja jūra?|Sueco|Panamos|Kylio
+4|Geografija|Kuris kanalas jungia Atlanto ir Ramųjį vandenynus?|Panamos|Sueco|Korinto
+4|Mokslas|Koks yra greitis, kuriuo apytiksliai sklinda šviesa vakuume?|300 000 km/s|30 000 km/s|3 000 000 km/s
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Pb“?|Švinas|Platina|Fosforas
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „Hg“?|Gyvsidabris|Vandenilis|Hafnis
+4|Mokslas|Kuris cheminis elementas žymimas simboliu „W“?|Volframas|Vanadis|Kalis
+4|Mokslas|Kuri planeta turi didžiausią žinomą ugnikalnį Olimpo kalną?|Marsas|Venera|Jupiteris
+4|Mokslas|Koks vienetas naudojamas elektrinei varžai matuoti?|Omas|Amperas|Vatas
+4|Mokslas|Koks vienetas naudojamas dažniui matuoti?|Hercas|Paskalis|Kulonas
+4|Mokslas|Koks vienetas naudojamas slėgiui matuoti SI sistemoje?|Paskalis|Niutonas|Džaulis
+4|Mokslas|Kas atrado elektromagnetinę indukciją?|Michaelas Faradėjus|Alessandro Volta|Georgas Omas
+4|Mokslas|Kas suformulavo evoliucijos per natūraliąją atranką teoriją?|Charlesas Darwinas|Gregoras Mendelis|Jeanas-Baptiste'as Lamarkas
+4|Mokslas|Kas laikomas genetikos pradininku, tyręs žirnius?|Gregoras Mendelis|Charlesas Darwinas|Louisas Pasteuras
+4|Mokslas|Kiek dienų apytiksliai trunka metai Marse?|687|365|225
+4|Mokslas|Kokią reikšmę turi Avogadro skaičius (apytiksliai)?|6,02 × 10²³|3,14 × 10⁸|9,81 × 10³
+4|Mokslas|Kiek apytiksliai sveria 1 litras vandens?|1 kg|0,5 kg|2 kg
+4|Gamta|Kuris gyvūnas yra greičiausias pasaulyje nardydamas iš aukščio?|Sakalas keleivis|Jūrinis erelis|Kregždė
+4|Gamta|Iš kiek skyrių sudarytas karvės skrandis?|4|2|3
+4|Gamta|Koks yra didžiausias pasaulio roplys?|Sūrių vandenų krokodilas|Komodo varanas|Anakonda
+4|Gamta|Kuri yra didžiausia pasaulio gyvatė pagal ilgį?|Tinkliškasis pitonas|Žalioji anakonda|Karališkoji kobra
+4|Gamta|Kuris gyvūnas Lietuvoje yra didžiausias kanopinis?|Stumbras|Briedis|Elnias
+4|Gamta|Koks medis yra seniausias Lietuvoje (Stelmužėje)?|Ąžuolas|Liepa|Uosis
+4|Matematika|Kiek bus 13 × 17?|221|211|231
+4|Matematika|Kiek pirminių skaičių yra tarp 1 ir 10?|4|3|5
+4|Matematika|Kokia yra 1000 kvadratinė šaknis apytiksliai?|31,6|10|100
+4|Matematika|Kiek viršūnių turi taisyklingasis dodekaedras?|20|12|30
+4|Matematika|Kiek sienų turi taisyklingas ikosaedras?|20|12|8
+4|Matematika|Kam lygi aritmetinės progresijos 2, 5, 8, 11, … dešimtasis narys?|29|30|32
+4|Matematika|Kokia yra π reikšmė iki keturių skaitmenų po kablelio?|3,1416|3,1428|3,1406
+4|Matematika|Kam lygus dvejetainis skaičius 1010 dešimtainėje sistemoje?|10|8|12
+4|Kultūra|Kas parašė romaną „Meistras ir Margarita“?|Michailas Bulgakovas|Borisas Pasternakas|Vladimiras Nabokovas
+4|Kultūra|Kas parašė „Odisėją“?|Homeras|Vergilijus|Sofoklis
+4|Kultūra|Kas parašė „Faustą“?|Johanas Volfgangas Gėtė|Frydrichas Šileris|Heinrichas Heinė
+4|Kultūra|Kas sukūrė operą „Traviata“?|Džuzepė Verdis|Džakomas Pučinis|Gaetanas Donicetis
+4|Kultūra|Kas sukūrė operą „Bohema“?|Džakomas Pučinis|Džuzepė Verdis|Džoakinas Rosinis
+4|Kultūra|Kas sukūrė „Bolero“?|Morisas Ravelis|Klodas Debiusi|Erikas Sati
+4|Kultūra|Kurio dailininko kūrinys yra „Klyksmas“?|Edvardo Muncho|Gustavo Klimto|Egono Šylės
+4|Kultūra|Kurio dailininko kūrinys yra „Bučinys“ (aukso fonu)?|Gustavo Klimto|Edvardo Muncho|Augusto Rodeno
+4|Kultūra|Kas nutapė „Naktinę sargybą“?|Rembrantas|Vermejeris|Rubensas
+4|Kultūra|Kas nutapė „Mergaitę su perliniu auskaru“?|Johanas Vermejeris|Rembrantas|Francas Halsas
+4|Kultūra|Kuris architektas suprojektavo Barselonos Sagrada Familia baziliką?|Antonis Gaudi|Le Korbiuzjė|Frankas Lloydas Wrightas
+4|Kultūra|Kas parašė „Ulisą“ (1922 m.)?|Džeimsas Džoisas|Virdžinija Vulf|Ernestas Hemingvėjus
+4|Kultūra|Kas parašė romaną „Senis ir jūra“?|Ernestas Hemingvėjus|Džonas Steinbekas|Viljamas Folkneris
+4|Maistas|Iš kokio pieno tradiciškai gaminama mocarela?|Iš buivolių|Iš ožkų|Iš avių
+4|Maistas|Kurios šalies kilmės yra sūris „Roquefort“?|Prancūzijos|Italijos|Šveicarijos
+4|Maistas|Koks vaisius yra pagrindinis gvakamolės ingredientas?|Avokadas|Pomidoras|Agurkas
+4|Technologijos|Ką reiškia santrumpa „HTML“?|HyperText Markup Language|High Tech Modern Language|Home Tool Markup Language
+4|Technologijos|Kas laikoma pirmąja programuotoja istorijoje?|Ada Lovelace|Grace Hopper|Marie Curie
+4|Technologijos|Kas sukūrė „Linux“ branduolį?|Linusas Torvaldsas|Richardas Stallmanas|Dennisas Ritchie
+4|Technologijos|Kokia programavimo kalba sukurta Guido van Rossumo?|Python|Java|Ruby
+4|Kalba|Kokia kalba yra oficiali Irane?|Persų|Arabų|Turkų
+4|Kalba|Kiek apytiksliai žmonių pasaulyje kalba lietuviškai?|Apie 3 milijonus|Apie 10 milijonų|Apie 1 milijoną

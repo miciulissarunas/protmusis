@@ -67,18 +67,31 @@ function shuffle(arr) {
   return a;
 }
 
-// Sunkumas didėja: klausimai dalijami į 5 lygius po lygiai (20 klausimų → po 4 iš kiekvieno lygio)
+// Sunkumas didėja: klausimai dalijami į 5 lygius po lygiai (20 klausimų → po 4 iš kiekvieno lygio).
+// Kambarys įsimena jau užduotus klausimus, todėl kitame žaidime jie nesikartoja,
+// kol neišnaudojami visi to lygio klausimai.
 const LEVELS = 5;
-function prepareQuestions() {
+const levelOf = (q) => Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
+function prepareQuestions(room) {
+  const used = room.usedQuestions || (room.usedQuestions = new Set());
+  const plan = [];
+  for (let i = 0; i < QUESTIONS_PER_GAME; i++) plan.push(1 + Math.floor((i * LEVELS) / QUESTIONS_PER_GAME));
+  const need = {};
+  plan.forEach((lv) => { need[lv] = (need[lv] || 0) + 1; });
+
   const pools = {};
-  shuffle(ALL_QUESTIONS).forEach((q) => {
-    const lv = Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
-    (pools[lv] = pools[lv] || []).push(q);
-  });
+  for (let lv = 1; lv <= LEVELS; lv++) {
+    const all = ALL_QUESTIONS.filter((q) => levelOf(q) === lv);
+    let fresh = all.filter((q) => !used.has(q.question));
+    if (fresh.length < (need[lv] || 0)) {        // lygis išnaudotas – pradedam iš naujo
+      all.forEach((q) => used.delete(q.question));
+      fresh = all;
+    }
+    pools[lv] = shuffle(fresh);
+  }
   const picked = [];
-  for (let i = 0; i < QUESTIONS_PER_GAME; i++) {
-    const want = 1 + Math.floor((i * LEVELS) / QUESTIONS_PER_GAME);
-    // jei norimo lygio klausimų pritrūko – imam artimiausią lygį
+  for (const want of plan) {
+    // jei norimo lygio klausimų nėra – imam artimiausią lygį
     let q = null;
     for (let d = 0; d < LEVELS && !q; d++) {
       for (const lv of [want + d, want - d]) {
@@ -86,6 +99,7 @@ function prepareQuestions() {
       }
     }
     if (!q) break;
+    used.add(q.question);
     picked.push(q);
   }
   return picked.map((q) => {
@@ -203,7 +217,7 @@ function setPhase(room, state, durMs, next) {
 
 function startGame(room) {
   if (room.players.size === 0) return;
-  room.questions = prepareQuestions();
+  room.questions = prepareQuestions(room);
   room.qIndex = -1;
   room.players.forEach((p) => { p.score = 0; p.correctCount = 0; p.answer = null; p.gained = 0; });
   nextQuestion(room);
