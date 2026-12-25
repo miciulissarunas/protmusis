@@ -28,7 +28,9 @@ Telefonams:  http://192.168.1.23:3000/play
 - Sunkumas didėja: klausimai turi 5 lygius (★ – ★★★★★). 20 klausimų žaidime: 2×★, 2×★★, 3×★★★, 5×★★★★ ir 8×★★★★★, nuo lengviausių iki sunkiausių.
 - Lentelėse rodomi taškai ir kiek klausimų iš kiek žaidėjas atsakė teisingai.
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
-- Bazėje yra per 1200 klausimų, tarp jų – su paveikslais (atpažink paveikslą ar dailininką), šalių vėliavomis ir Vilniaus žemėlapiu. Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
+- Bazėje yra beveik 1400 klausimų: istorija, geografija, mokslas, muzika (rokas, popmuzika, lietuvių muzika), sveikata, sportas ir kt., taip pat klausimai su paveikslais ir šalių vėliavomis.
+- Žaidime klausimai subalansuoti: 2 paveikslai, ne daugiau kaip 2 vėliavos ir ne daugiau kaip 4 vienos kategorijos klausimai.
+- Viename kambaryje gali žaisti iki 15 žaidėjų (keičiama kintamuoju `MAX_PLAYERS`). Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
 - Klausimai nesikartoja iš žaidimo į žaidimą, net ir perkrovus TV ar serverį, kol neišnaudojami visi to lygio klausimai. Panaudoti klausimai saugomi faile ~/.protmusis/used.json (kelią galima pakeisti kintamuoju DATA_DIR) ir TV naršyklėje.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 
@@ -49,7 +51,7 @@ Klausimai yra faile `questions.json`. Formatas:
 { "level": 1, "category": "Lietuva", "question": "Kuri upė ilgiausia Lietuvoje?", "options": ["Nemunas", "Neris", "Venta"], "answer": 0 }
 ```
 
-`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). Klausimas gali turėti paveikslą: `"image": "https://..."` (arba `/img/flags/lt.svg` vėliavoms), arba žemėlapio tašką: `"map": {"lat": 54.68, "lng": 25.28}` – tada TV rodo palydovinį žemėlapį be pavadinimų, priartintą prie pažymėto taško.
+`level` – sunkumas nuo 1 (lengviausias) iki 5 (sunkiausias). Klausimas gali turėti paveikslą: `"image": "https://..."` (arba `/img/flags/lt.svg` vėliavoms).
 
 `answer` – teisingo varianto numeris, skaičiuojant nuo 0 (0 = pirmas, 1 = antras, 2 = trečias). Rodymo metu variantai vis tiek sumaišomi.
 
@@ -62,6 +64,7 @@ Klausimai yra faile `questions.json`. Formatas:
 | `QUESTIONS_PER_GAME` | 20 | Klausimų skaičius žaidime |
 | `REVEAL_TIME` | 3.5 | Kiek sekundžių rodomas teisingas atsakymas |
 | `SCORES_TIME` | 2.5 | Kiek sekundžių rodoma lyderių lentelė |
+| `MAX_PLAYERS` | 15 | Daugiausia žaidėjų viename kambaryje |
 | `PUBLIC_URL` | – | Viešas adresas QR kodui, pvz. `https://protmusis.tavodomenas.lt` |
 
 Pvz.: `QUESTION_TIME=30 QUESTIONS_PER_GAME=10 npm start`

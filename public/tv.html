@@ -125,6 +125,11 @@
   .row .pts{width:10vw;text-align:right;font-weight:900}
   .more{text-align:center;color:var(--muted);margin-top:.8vw}
   .board.small .row{font-size:1.5vw;padding:.6vw 1.4vw}
+  .board.two{width:92vw;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(8,auto);grid-column-gap:2vw}
+  .board.two .row{font-size:1.55vw;padding:.65vw 1.3vw;margin-bottom:.6vw}
+  .board.two .row .rk{width:3vw}.board.two .row .acc{width:8vw}.board.two .row .gain{width:7vw}.board.two .row .pts{width:7vw}
+  .board.small.two{grid-template-rows:repeat(6,auto)}
+  .board.small.two .row{font-size:1.3vw;padding:.45vw 1.2vw;margin-bottom:.4vw}
 
   /* Final */
   .podium{display:flex;align-items:flex-end;justify-content:center;height:24vw;margin-bottom:2vw}
@@ -138,6 +143,15 @@
   .pod.p3 .block{height:7vw;background:linear-gradient(180deg,#e7a46b,#9b5d2c);color:#3a1d06}
   .pod.p1{animation-delay:.6s} .pod.p2{animation-delay:.3s}
   .final-actions{text-align:center;margin-top:auto}
+  #s-final.many{padding-top:2vw}
+  #s-final.many .screen-title{margin-bottom:1vw}
+  #s-final.many .podium{height:16vw;margin-bottom:1.2vw}
+  #s-final.many .pod .pname{font-size:1.8vw}
+  #s-final.many .pod .pscore{margin-bottom:.4vw;font-size:1.3vw}
+  #s-final.many .pod.p1 .block{height:8.5vw;font-size:3vw}
+  #s-final.many .pod.p2 .block{height:6vw;font-size:3vw}
+  #s-final.many .pod.p3 .block{height:4.5vw;font-size:3vw}
+  #s-final.many .final-actions .btn{padding:.8vw 2.2vw;font-size:1.5vw}
   .final-actions .btn{margin:0 .6vw}
   .btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
 
@@ -285,7 +299,7 @@
 
   function renderLobby() {
     show('s-lobby');
-    $('tagline').textContent = S.total + ' klausimų · ' + S.questionTime + ' sekundžių · 3 variantai';
+    $('tagline').textContent = S.total + ' klausimų · ' + S.questionTime + ' sekundžių · iki 15 žaidėjų';
     if ($('qr').getAttribute('src') !== S.qr) $('qr').setAttribute('src', S.qr);
     $('join-base').textContent = S.joinBase.replace(/^https?:\/\//, '');
     $('room-code').textContent = S.code;
@@ -411,9 +425,9 @@
   function renderScores() {
     show('s-scores');
     $('sc-sub').textContent = 'Po ' + (S.qIndex + 1) + ' iš ' + S.total + ' klausimų';
-    var max = 8, list = S.players.slice(0, max);
-    $('sc-list').innerHTML = rowsHtml(list, true, S.qIndex + 1) +
-      (S.players.length > max ? '<div class="more">…ir dar ' + (S.players.length - max) + '</div>' : '');
+    var list = S.players.slice(0, 15);
+    $('sc-list').classList.toggle('two', list.length > 8);
+    $('sc-list').innerHTML = rowsHtml(list, true, S.qIndex + 1);
   }
 
   function renderFinal(prev) {
@@ -430,7 +444,9 @@
       html += '<div class="pod p' + place + '"><div class="pname">' + esc(x.name) + '</div><div class="pscore">' + x.score + ' tšk. · ' + x.correctCount + '/' + S.total + ' ✓</div><div class="block">' + x.rank + '</div></div>';
     });
     $('podium').innerHTML = html;
-    $('final-list').innerHTML = rowsHtml(p.slice(3, 9), false, S.total);
+    $('final-list').classList.toggle('two', p.length > 9);
+    $('s-final').classList.toggle('many', p.length > 9);
+    $('final-list').innerHTML = rowsHtml(p.slice(3, 15), false, S.total);
     if (!prev || prev.state !== 'final') {
       $('btn-again').focus();
       if (!confettiDone) { confetti(); confettiDone = true; }

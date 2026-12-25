@@ -1,0 +1,176 @@
+# lygis|kategorija|klausimas|teisingas|klaidingas|klaidingas[|media]
+3|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Polis Gogenas|Klodas Monė|wiki:Irises-Vincent_van_Gogh.jpg
+3|Menas|Kas nutapė šį paveikslą?|Klodas Monė|Ogiustas Renuaras|Edgaras Dega|wiki:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg
+3|Menas|Kas nutapė šį paveikslą?|Johanas Vermejeris|Rembrantas|Janas Stenas|wiki:Vermeer-view-of-delft.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Anri de Tulūz-Lotrekas|Polis Sezanas|wiki:Van_Gogh_-_The_Night_Café_(1888).jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Žanas Fransua Milė|Gustavas Kurbė|wiki:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vincentas van Gogas|Polis Gogenas|Edvardas Munkas|wiki:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg
+4|Menas|Kas nutapė šį paveikslą?|Ogiustas Renuaras|Eduardas Manė|Klodas Monė|wiki:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg
+4|Menas|Kas nutapė šį paveikslą?|Žakas Lui Davidas|Ežénas Delakrua|Žanas Ogiustas Dominikas Engras|wiki:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg
+4|Menas|Kas nutapė šį paveikslą?|Rafaelis|Leonardas da Vinčis|Ticianas|wiki:RAFAEL_-_Madonna_Sixtina_(Gemäldegalerie_Alter_Meister,_Dresden,_1513-14._Óleo_sobre_lienzo,_265_x_196_cm).jpg
+4|Menas|Kas nutapė šį paveikslą?|Pyteris Brueghelis vyresnysis|Hieronimas Boschas|Pyteris Paulius Rubensas|wiki:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg
+4|Menas|Kas nutapė šį paveikslą?|Klodas Monė|Kamilis Pisaro|Alfredas Sislėjus|wiki:RouenCathedral_Monet_1894.jpg
+4|Menas|Kas nutapė šį paveikslą?|Polis Sezanas|Vincentas van Gogas|Polis Gogenas|wiki:Paul_Cézanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg
+4|Menas|Kas nutapė šį paveikslą?|Vasilijus Kandinskis|Kazimiras Malevičius|Pitas Mondrianas|wiki:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg
+5|Menas|Kas nutapė šį paveikslą?|Karavadžas|Ticianas|Rafaelis|wiki:Caravaggio_—_The_Calling_of_Saint_Matthew.jpg
+5|Menas|Kas nutapė šį paveikslą?|Tomas Geinsboro|Džošua Reinoldsas|Džonas Konsteblis|wiki:The_Blue_Boy.jpg
+5|Menas|Kas nutapė šį paveikslą?|Tomas Geinsboro|Viljamas Hogartas|Džošua Reinoldsas|wiki:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg
+5|Menas|Kas nutapė šį paveikslą?|Gustavas Kaibotas|Eduardas Manė|Kamilis Pisaro|wiki:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg
+5|Menas|Kas nutapė šį paveikslą?|Žoržas Sera|Polis Sinjakas|Anri Ruso|wiki:Baigneurs_a_Asnieres.jpg
+5|Menas|Kas nutapė šį paveikslą?|Pyteris Brueghelis vyresnysis|Hieronimas Boschas|Janas van Eikas|wiki:Pieter_Bruegel_the_Elder_-_Children’s_Games_-_Google_Art_Project.jpg
+5|Menas|Kas nutapė šį paveikslą?|Viljamas Tiorneris|Džonas Konsteblis|Kasparas Davidas Frydrichas|wiki:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg
+5|Menas|Kas nutapė šį paveikslą?|Merė Kasat|Berta Morizo|Ogiustas Renuaras|wiki:Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg
+1|Muzika|Kokiai grupei priklausė Džonas Lenonas ir Polas Makartnis?|„The Beatles“|„The Rolling Stones“|„Queen“
+1|Muzika|Kas vadinamas „popmuzikos karaliumi“?|Maiklas Džeksonas|Elvis Preslis|Princas
+1|Muzika|Kas vadinamas „rokenrolo karaliumi“?|Elvis Preslis|Čakas Beris|Litl Ričardas
+1|Muzika|Kiek narių turėjo „The Beatles“?|4|3|5
+1|Muzika|Kokioje šalyje susikūrė grupė ABBA?|Švedijoje|Norvegijoje|Danijoje
+1|Muzika|Koks muzikos stilius labiausiai siejamas su Bobu Marliu?|Regis|Džiazas|Kantri
+2|Muzika|Kas buvo grupės „Queen“ vokalistas?|Fredis Merkuris|Mikas Džageris|Robertas Plantas
+2|Muzika|Kokios grupės vokalistas yra Mikas Džageris?|„The Rolling Stones“|„The Who“|„Led Zeppelin“
+2|Muzika|Kokios šalies grupė yra „U2“?|Airijos|Jungtinės Karalystės|JAV
+2|Muzika|Kokios grupės vokalistas buvo Kurtas Kobeinas?|„Nirvana“|„Pearl Jam“|„Soundgarden“
+2|Muzika|Kokios šalies grupė yra „Rammstein“?|Vokietijos|Austrijos|Šveicarijos
+2|Muzika|Kokios šalies grupė yra „Metallica“?|JAV|Jungtinės Karalystės|Kanados
+2|Muzika|Kuriame mieste susikūrė „The Beatles“?|Liverpulyje|Londone|Mančesteryje
+2|Muzika|Kas atliko dainą „Thriller“?|Maiklas Džeksonas|Princas|Madona
+2|Muzika|Kas atliko dainą „Billie Jean“?|Maiklas Džeksonas|Lionelis Ričis|Stivis Vonderis
+2|Muzika|Kokios grupės daina yra „Bohemian Rhapsody“?|„Queen“|„Pink Floyd“|„Led Zeppelin“
+2|Muzika|Kokios grupės vokalistas yra Bono?|„U2“|„Coldplay“|„Oasis“
+2|Muzika|Kuris būgnininkas grojo grupėje „The Beatles“?|Ringas Staras|Čarlis Vatsas|Kitas Munas
+2|Muzika|Kokios grupės lyderis yra Andrius Mamontovas?|„Foje“|„Antis“|„Bix“
+2|Muzika|Kuri grupė 2021 m. „Eurovizijoje“ atstovavo Lietuvai su daina „Discoteque“?|„The Roop“|„LT United“|„Skamp“
+2|Muzika|Iš kurios šalies kilęs K-pop?|Pietų Korėjos|Japonijos|Kinijos
+2|Muzika|Iš kurios šalies kilęs flamenkas?|Ispanijos|Portugalijos|Meksikos
+2|Muzika|Kokios šalies dainininkė yra Šakira?|Kolumbijos|Meksikos|Ispanijos
+2|Muzika|Kuri dainininkė atlieka dainą „Shake It Off“?|Teilor Svift|Keitė Peri|Ariana Grande
+2|Muzika|Su kokia daina ABBA 1974 m. laimėjo „Euroviziją“?|„Waterloo“|„Dancing Queen“|„Mamma Mia“
+3|Muzika|Kokios grupės lyderis yra Algirdas Kaušpėdas?|„Antis“|„Foje“|„Bix“
+3|Muzika|Kuri grupė 2006 m. „Eurovizijoje“ dainavo „We Are the Winners“?|„LT United“|„The Roop“|„Skamp“
+3|Muzika|Kas atlieka krepšinio himnu tapusią dainą „Trys milijonai“?|Marijonas Mikutavičius|Andrius Mamontovas|Stano
+3|Muzika|Kuriame mieste atsirado džiazas?|Naujajame Orleane|Čikagoje|Niujorke
+3|Muzika|Kokios grupės albumas yra „The Dark Side of the Moon“?|„Pink Floyd“|„Genesis“|„Yes“
+3|Muzika|Kokios grupės daina yra „Stairway to Heaven“?|„Led Zeppelin“|„Deep Purple“|„Black Sabbath“
+3|Muzika|Kokios grupės daina yra „Smoke on the Water“?|„Deep Purple“|„Led Zeppelin“|„Uriah Heep“
+3|Muzika|Kokios grupės daina yra „Hotel California“?|„Eagles“|„Fleetwood Mac“|„The Doors“
+3|Muzika|Kokios grupės vokalistas buvo Džimas Morisonas?|„The Doors“|„The Byrds“|„Jefferson Airplane“
+3|Muzika|Kokios grupės vokalistas buvo Ozis Osbornas?|„Black Sabbath“|„Iron Maiden“|„Judas Priest“
+3|Muzika|Kokios grupės nariai buvo broliai Liamas ir Noelis Galageriai?|„Oasis“|„Blur“|„Pulp“
+3|Muzika|Kokios grupės vokalistas yra Krisas Martinas?|„Coldplay“|„Keane“|„Radiohead“
+3|Muzika|Kokios šalies grupė yra „Roxette“?|Švedijos|Norvegijos|Danijos
+3|Muzika|Kokios šalies grupė yra „a-ha“?|Norvegijos|Švedijos|Suomijos
+3|Muzika|Kokios šalies grupė yra „AC/DC“?|Australijos|JAV|Jungtinės Karalystės
+3|Muzika|Kas atliko dainą „Purple Rain“?|Princas|Maiklas Džeksonas|Deividas Bouvis
+3|Muzika|Kokios grupės daina yra „Smells Like Teen Spirit“?|„Nirvana“|„Pearl Jam“|„Green Day“
+3|Muzika|Kas parašė ir atliko dainą „Imagine“?|Džonas Lenonas|Polas Makartnis|Bobas Dilanas
+3|Muzika|Kuri dainininkė atlieka dainą „Rolling in the Deep“?|Adelė|Eimė Vainhaus|Dafi
+3|Muzika|Kokios šalies dainininkė yra Bjork?|Islandijos|Norvegijos|Suomijos
+3|Muzika|Kokios šalies atlikėja yra Selin Dion?|Kanados|Prancūzijos|Belgijos
+3|Muzika|Kuri daina skamba filme „Titanikas“?|„My Heart Will Go On“|„I Will Always Love You“|„Because You Loved Me“
+3|Muzika|Kas filme „Asmens sargybinis“ atliko dainą „I Will Always Love You“?|Vitnė Hiuston|Marija Kerei|Selin Dion
+3|Muzika|Kokios grupės gitaristas yra Kitas Ričardsas?|„The Rolling Stones“|„The Beatles“|„The Kinks“
+3|Muzika|Kokios grupės daina yra „Wind of Change“?|„Scorpions“|„Europe“|„Bon Jovi“
+3|Muzika|Kokios grupės daina yra „The Final Countdown“?|„Europe“|„Scorpions“|„Bon Jovi“
+3|Muzika|Kokios grupės daina yra „Livin' on a Prayer“?|„Bon Jovi“|„Aerosmith“|„Def Leppard“
+3|Muzika|Kokios grupės daina yra „Sweet Child o' Mine“?|„Guns N' Roses“|„Mötley Crüe“|„Bon Jovi“
+3|Muzika|Kokios grupės daina yra „Nothing Else Matters“?|„Metallica“|„Megadeth“|„Guns N' Roses“
+3|Muzika|Kokios grupės daina yra „Highway to Hell“?|„AC/DC“|„Motörhead“|„Kiss“
+3|Muzika|Kokios grupės daina yra „Wonderwall“?|„Oasis“|„Blur“|„The Verve“
+3|Muzika|Kas atliko dainą „Gangnam Style“?|PSY|BTS|„Big Bang“
+3|Muzika|Kokios šalies grupė „Måneskin“ 2021 m. laimėjo „Euroviziją“?|Italijos|Švedijos|Nyderlandų
+3|Muzika|Kiek stygų turi standartinė bosinė gitara?|4|5|6
+4|Muzika|Kokios grupės lyderis yra Saulius Urbonavičius-Samas?|„Bix“|„Foje“|„Antis“
+4|Muzika|Kokios grupės vokalistas yra Tomas Jorkas?|„Radiohead“|„Muse“|„Coldplay“
+4|Muzika|Kokios grupės vokalistas buvo Česteris Beningtonas?|„Linkin Park“|„Limp Bizkit“|„Papa Roach“
+4|Muzika|Kokios grupės vokalistas yra Džeimsas Hetfildas?|„Metallica“|„Megadeth“|„Slayer“
+4|Muzika|Kokios šalies grupė yra „Scorpions“?|Vokietijos|Švedijos|Nyderlandų
+4|Muzika|Kokios šalies grupė yra „Nightwish“?|Suomijos|Švedijos|Norvegijos
+4|Muzika|Kas sukūrė sceninį personažą Zigį Stardastą?|Deividas Bouvis|Eltonas Džonas|Markas Bolanas
+4|Muzika|Kuriame Niujorko rajone 8-ajame dešimtmetyje atsirado hiphopas?|Bronkse|Bruklyne|Manhatane
+4|Muzika|Kuriais metais vyko Vudstoko festivalis?|1969|1967|1972
+4|Muzika|Kokiame koncerte 1985 m. „Queen“ surengė garsųjį pasirodymą Vemblio stadione?|„Live Aid“|„Woodstock“|„Glastonbury“
+4|Muzika|Kiek stygų turi ukulelė?|4|5|6
+4|Muzika|Iš kurios šalies kilęs fado?|Portugalijos|Ispanijos|Brazilijos
+4|Muzika|Kiek narių yra grupėje BTS?|7|5|9
+4|Muzika|Kuris muzikantas 2016 m. gavo Nobelio literatūros premiją?|Bobas Dilanas|Leonardas Koenas|Polas Makartnis
+4|Muzika|Kuri dainininkė vadinama „soul karaliene“?|Areta Franklin|Vitnė Hiuston|Tina Terner
+4|Muzika|Kokios grupės gitaristas yra Braianas Mėjus?|„Queen“|„Deep Purple“|„Whitesnake“
+4|Muzika|Kas parašė dainą „Yesterday“?|Polas Makartnis|Džonas Lenonas|Džordžas Harisonas
+4|Muzika|Kuriam „Pink Floyd“ albumui priklauso daina „Another Brick in the Wall“?|„The Wall“|„Animals“|„Meddle“
+4|Muzika|Kuriais metais nužudytas Džonas Lenonas?|1980|1975|1984
+4|Muzika|Kuriais metais mirė Maiklas Džeksonas?|2009|2004|2012
+4|Muzika|Kokie instrumentai sudaro roko grupės ritmo sekciją?|Bosinė gitara ir būgnai|Klavišiniai ir saksofonas|Dvi elektrinės gitaros
+4|Muzika|Kokio žanro pradininkais laikomi „Black Sabbath“?|Sunkiojo metalo|Panko|Grandžo
+4|Muzika|Kokios grupės daina yra „Paint It Black“?|„The Rolling Stones“|„The Doors“|„The Animals“
+4|Muzika|Kokios grupės pankroko himnas yra „Anarchy in the U.K.“?|„Sex Pistols“|„The Clash“|„Ramones“
+4|Muzika|Kokios airių grupės daina yra „Zombie“?|„The Cranberries“|„U2“|„The Corrs“
+4|Muzika|Kokios grupės daina yra „Losing My Religion“?|„R.E.M.“|„U2“|„Pixies“
+4|Muzika|Kokios grupės daina yra „Creep“?|„Radiohead“|„Muse“|„Placebo“
+4|Muzika|Kokios grupės daina yra „Seven Nation Army“?|„The White Stripes“|„The Strokes“|„The Black Keys“
+5|Muzika|Kas pirmasis atstovavo Lietuvai „Eurovizijoje“ 1994 m.?|Ovidijus Vyšniauskas|Marijonas Mikutavičius|Andrius Mamontovas
+5|Muzika|Koks tikrasis Eltono Džono vardas?|Reginaldas Dvaitas|Gordonas Samneris|Farokhas Bulsara
+5|Muzika|Koks tikrasis Fredžio Merkurio vardas?|Farokhas Bulsara|Reginaldas Dvaitas|Gordonas Samneris
+5|Muzika|Kur gimė Fredis Merkuris?|Zanzibare|Indijoje|Londone
+5|Muzika|Kurioje grupėje būgnininku grojo „Foo Fighters“ įkūrėjas Deivas Grolas?|„Nirvana“|„Soundgarden“|„Pearl Jam“
+5|Muzika|Kuriais metais mirė Elvis Preslis?|1977|1970|1985
+5|Muzika|Kuriais metais mirė Fredis Merkuris?|1991|1987|1995
+5|Muzika|Kaip vadinasi Elvio Preslio namai-muziejus Memfyje?|Greislendas|Neverlendas|Peislio parkas
+5|Muzika|Kokio miesto pravardė davė pavadinimą įrašų kompanijai ir muzikos stiliui „Motown“?|Detroito|Čikagos|Memfio
+2|Sveikata|Už ką žmogaus organizme labiausiai atsakingas kalcis?|Kaulų ir dantų tvirtumą|Odos pigmentaciją|Virškinimo fermentų gamybą
+2|Sveikata|Kuris mineralas būtinas hemoglobinui, pernešančiam deguonį kraujyje?|Geležis|Kalcis|Cinkas
+2|Sveikata|Kuris vitaminas gausus citrusiniuose vaisiuose?|Vitaminas C|Vitaminas D|Vitaminas K
+2|Sveikata|Kuris vitaminas svarbus regėjimui, ypač prieblandoje?|Vitaminas A|Vitaminas C|Vitaminas B12
+2|Sveikata|Kiek dantų turi suaugęs žmogus, įskaitant protinius?|32|28|36
+2|Sveikata|Kuris organas filtruoja kraują ir gamina šlapimą?|Inkstai|Kepenys|Blužnis
+2|Sveikata|Kuriame organe deguonis patenka į kraują?|Plaučiuose|Širdyje|Kepenyse
+2|Sveikata|Kokia maistinė medžiaga yra pagrindinis greitos energijos šaltinis organizmui?|Angliavandeniai|Vitaminai|Mineralai
+2|Sveikata|Kiek valandų miego per parą dažniausiai rekomenduojama suaugusiajam?|7–9|4–5|11–12
+2|Sveikata|Kokia ląstelienos (maistinių skaidulų) nauda?|Gerina virškinimą|Suteikia daug kalorijų|Didina cholesterolio kiekį
+2|Sveikata|Kuri iš šių organizmo sistemų kovoja su ligų sukėlėjais?|Imuninė|Endokrininė|Skeleto
+2|Sveikata|Kokia medžiaga kavoje skatina budrumą?|Kofeinas|Taurinas|Teobrominas
+2|Sveikata|Kuris iš šių produktų yra geriausias kalcio šaltinis?|Varškė|Agurkas|Obuolys
+2|Sveikata|Kiek apytiksliai skysčių per dieną rekomenduojama išgerti suaugusiajam?|1,5–2 litrus|0,3–0,5 litro|6–8 litrus
+3|Sveikata|Trūkstant kurio mineralo dažniausiai išsivysto mažakraujystė?|Geležies|Natrio|Kalio
+3|Sveikata|Kuris vitaminas būtinas kraujo krešėjimui?|Vitaminas K|Vitaminas C|Vitaminas E
+3|Sveikata|Kokia liga išsivysto ilgai trūkstant vitamino C?|Skorbutas|Rachitas|Beriberis
+3|Sveikata|Kuris mineralas reikalingas skydliaukės hormonams gaminti?|Jodas|Fluoras|Magnis
+3|Sveikata|Kuris mineralas dedamas į dantų pastą emaliui stiprinti?|Fluoras|Kalcis|Geležis
+3|Sveikata|Kuris mineralas, gausus bananuose, svarbus širdies ritmui ir raumenų darbui?|Kalis|Kalcis|Jodas
+3|Sveikata|Iš ko sudaryti baltymai?|Iš aminorūgščių|Iš riebalų rūgščių|Iš gliukozės
+3|Sveikata|Kuriame organe gaminama tulžis?|Kepenyse|Kasoje|Skrandyje
+3|Sveikata|Kuris organas gamina insuliną, reguliuojantį cukraus kiekį kraujyje?|Kasa|Kepenys|Skydliaukė
+3|Sveikata|Kokie kraujo kūneliai kovoja su infekcijomis?|Baltieji kraujo kūneliai|Raudonieji kraujo kūneliai|Trombocitai
+3|Sveikata|Kiek apytiksliai litrų kraujo yra suaugusio žmogaus kūne?|5|2|10
+3|Sveikata|Kiek apytiksliai procentų suaugusio žmogaus kūno sudaro vanduo?|60 %|30 %|85 %
+3|Sveikata|Koks yra ilgiausias žmogaus kūno kaulas?|Šlaunikaulis|Blauzdikaulis|Žastikaulis
+3|Sveikata|Kiek šonkaulių porų turi žmogus?|12|10|14
+3|Sveikata|Kokią funkciją atlieka hormonas melatoninas?|Reguliuoja miego ir budrumo ciklą|Skaido riebalus|Didina raumenų masę
+3|Sveikata|Koks hormonas išsiskiria staigaus išgąsčio metu ir paruošia kūną „kovoti arba bėgti“?|Adrenalinas|Melatoninas|Insulinas
+3|Sveikata|Kuri medžiaga dažnai vadinama „laimės hormonu“?|Serotoninas|Kortizolis|Adrenalinas
+3|Sveikata|Kurie riebalai laikomi sveikiausiais?|Nesotieji (pvz. alyvuogių aliejus)|Transriebalai|Sotieji gyvuliniai riebalai
+3|Sveikata|Kokių riebalų rūgščių ypač gausu riebioje žuvyje, pvz. lašišoje?|Omega-3|Omega-9|Transriebalų
+3|Sveikata|Koks yra įprastas suaugusio žmogaus ramybės pulsas (dūžių per minutę)?|60–100|30–50|120–160
+3|Sveikata|Kokia yra laikoma normali suaugusio žmogaus kraujospūdžio reikšmė?|Apie 120/80 mm Hg|Apie 160/100 mm Hg|Apie 90/40 mm Hg
+3|Sveikata|Kuriuose produktuose daug geležies?|Raudonoje mėsoje ir ankštiniuose|Cukruje ir meduje|Svieste ir grietinėje
+3|Sveikata|Į kokį vitaminą organizme virsta morkose esantis beta karotenas?|A|C|D
+3|Sveikata|Koks yra didžiausias žmogaus vidaus organas?|Kepenys|Plaučiai|Širdis
+4|Sveikata|Kokia liga vaikams išsivysto trūkstant vitamino D?|Rachitas|Skorbutas|Pelagra
+4|Sveikata|Kodėl į valgomąją druską dedama jodo?|Kad būtų išvengta skydliaukės sutrikimų|Kad druska nesukietėtų|Kad būtų sūresnė
+4|Sveikata|Kuris mineralas dalyvauja šimtuose fermentinių reakcijų ir padeda raumenims atsipalaiduoti?|Magnis|Natris|Geležis
+4|Sveikata|Kiek apytiksliai kilokalorijų suteikia 1 gramas riebalų?|9|4|7
+4|Sveikata|Kuris vitaminas gaunamas beveik vien iš gyvūninės kilmės produktų ir svarbus nervų sistemai?|B12|C|K
+4|Sveikata|Kaip vadinamos plaučių pūslelės, kuriose vyksta dujų apykaita?|Alveolės|Bronchai|Kapiliarai
+4|Sveikata|Kokie kraujo kūneliai padeda kraujui krešėti?|Trombocitai|Leukocitai|Eritrocitai
+4|Sveikata|Koks yra didžiausias žmogaus kūno raumuo?|Didysis sėdmens raumuo|Keturgalvis šlaunies raumuo|Plačiausiasis nugaros raumuo
+4|Sveikata|Koks hormonas dažnai vadinamas „streso hormonu“?|Kortizolis|Melatoninas|Insulinas
+4|Sveikata|Kiek mažiausiai minučių vidutinio intensyvumo fizinio aktyvumo per savaitę PSO rekomenduoja suaugusiesiems?|150|60|300
+4|Sveikata|Kuris vitaminas yra stiprus antioksidantas, gausus riešutuose ir augaliniuose aliejuose?|Vitaminas E|Vitaminas K|Vitaminas B12
+4|Sveikata|Kokią funkciją organizme atlieka kolagenas?|Suteikia odai, sausgyslėms ir kaulams tvirtumo|Perneša deguonį|Gamina energiją
+4|Sveikata|Kokios liaukos hormonai (pvz. tiroksinas) reguliuoja medžiagų apykaitą?|Skydliaukės|Antinksčių|Kasos
+4|Sveikata|Kiek kartų per minutę apytiksliai kvėpuoja ramybėje esantis suaugęs žmogus?|12–20|4–6|40–50
+5|Sveikata|Trūkstant kurio vitamino išsivysto beriberio liga?|B1 (tiamino)|C|D
+5|Sveikata|Kiek apytiksliai kilokalorijų suteikia 1 gramas baltymų?|4|9|7
+5|Sveikata|Kokia kofeinui giminiška medžiaga yra šokolade?|Teobrominas|Taurinas|Nikotinas
+5|Sveikata|Kokio ilgio apytiksliai yra suaugusio žmogaus plonoji žarna?|Apie 6 m|Apie 1 m|Apie 20 m
+5|Sveikata|Kuris vitaminas dar vadinamas folio rūgštimi?|B9|B12|B6
+5|Sveikata|Kokiai vitaminų grupei priklauso A, D, E ir K?|Riebaluose tirpiems|Vandenyje tirpiems|Mineralams

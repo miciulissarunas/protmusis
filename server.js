@@ -26,7 +26,7 @@ const QUESTIONS_PER_GAME = Number(process.env.QUESTIONS_PER_GAME) || 20;
 const REVEAL_TIME = Number(process.env.REVEAL_TIME) || 3.5;             // sek. rodomas teisingas atsakymas
 const SCORES_TIME = Number(process.env.SCORES_TIME) || 2.5;             // sek. rodoma lentelė
 const PUBLIC_URL = (process.env.PUBLIC_URL || '').replace(/\/+$/, '');  // pvz. https://zaidimas.mano.lt
-const MAX_PLAYERS = 50;
+const MAX_PLAYERS = Number(process.env.MAX_PLAYERS) || 15;
 const ROOM_TTL_MS = 30 * 60 * 1000;
 const DATA_DIR = process.env.DATA_DIR || path.join(require('os').homedir(), '.protmusis');
 const USED_FILE = path.join(DATA_DIR, 'used.json');
@@ -104,6 +104,10 @@ function levelPlan(n) {
   });
   return plan;
 }
+// Kiek daugiausia vienos kategorijos klausimų gali būti viename žaidime, ir kiek mažiausiai
+const CATEGORY_MAX = { 'Vėliavos': 2, 'Menas': 2 };
+const CATEGORY_MIN = { 'Menas': 2 };
+const DEFAULT_CATEGORY_MAX = 4;
 const levelOf = (q) => Math.min(LEVELS, Math.max(1, Number(q.level) || 1));
 function prepareQuestions(room) {
   const used = USED;
@@ -121,19 +125,50 @@ function prepareQuestions(room) {
     }
     pools[lv] = shuffle(fresh);
   }
+  // Kategorijų balansas: ne per daug vėliavų, bent keli paveikslai, jokios kategorijos per daug
+  const count = {};
+  const cat = (q) => q.category || '';
+  const canTake = (q) => (count[cat(q)] || 0) < (CATEGORY_MAX[cat(q)] || DEFAULT_CATEGORY_MAX);
   const picked = [];
   for (const want of plan) {
-    // jei norimo lygio klausimų nėra – imam artimiausią lygį
+    // imam norimo lygio klausimą, kurio kategorija dar neviršijo limito; jei tokio nėra – artimiausią lygį
     let q = null;
-    for (let d = 0; d < LEVELS && !q; d++) {
-      for (const lv of [want + d, want - d]) {
-        if (pools[lv] && pools[lv].length) { q = pools[lv].pop(); break; }
+    for (const strict of [true, false]) {
+      for (let d = 0; d < LEVELS && !q; d++) {
+        for (const lv of [want + d, want - d]) {
+          const pool = pools[lv];
+          if (!pool || !pool.length) continue;
+          const i = strict ? pool.findIndex(canTake) : pool.length - 1;
+          if (i >= 0) { q = pool.splice(i, 1)[0]; break; }
+        }
       }
+      if (q) break;
     }
     if (!q) break;
-    used.add(q.id);
+    count[cat(q)] = (count[cat(q)] || 0) + 1;
     picked.push(q);
   }
+  // Užtikrinam minimalų kiekį (pvz. bent 2 paveikslai): keičiam to paties lygio kitos kategorijos klausimą
+  Object.keys(CATEGORY_MIN).forEach((c) => {
+    for (let lv = LEVELS; lv >= 1 && (count[c] || 0) < CATEGORY_MIN[c]; lv--) {
+      const pool = pools[lv] || [];
+      let pi;
+      while ((count[c] || 0) < CATEGORY_MIN[c] && (pi = pool.findIndex((q) => cat(q) === c)) >= 0) {
+        const slot = picked.findIndex((q) => levelOf(q) === lv && cat(q) !== c && !CATEGORY_MIN[cat(q)]);
+        if (slot < 0) break;
+        const [repl] = pool.splice(pi, 1);
+        count[cat(picked[slot])]--;
+        picked[slot] = repl;
+        count[c] = (count[c] || 0) + 1;
+      }
+    }
+  });
+  // tame pačiame lygyje klausimus sumaišom, kad paveikslai nebūtų vis tose pačiose vietose
+  const order = [];
+  for (let lv = 1; lv <= LEVELS; lv++) order.push(...shuffle(picked.filter((q) => levelOf(q) === lv)));
+  picked.length = 0;
+  picked.push(...order);
+  picked.forEach((q) => used.add(q.id));
   saveUsed();
   return picked.map((q) => {
     const opts = shuffle(q.options.map((t, i) => ({ t, ok: i === q.answer })));
@@ -379,7 +414,7 @@ io.on('connection', (socket) => {
 
     let p = room.players.get(pid);
     if (!p) {
-      if (room.players.size >= MAX_PLAYERS) return reply({ ok: false, error: 'Kambarys pilnas.' });
+      if (room.players.size >= MAX_PLAYERS) return reply({ ok: false, error: `Kambarys pilnas – daugiausia ${MAX_PLAYERS} žaidėjų.` });
       const taken = (n) => [...room.players.values()].some((x) => x.name.toLowerCase() === n.toLowerCase());
       const baseName = name; let i = 2;
       while (taken(name)) name = `${baseName.slice(0, 13)} ${i++}`;
