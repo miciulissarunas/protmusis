@@ -30,7 +30,8 @@ Telefonams:  http://192.168.1.23:3000/play
 - Už teisingą atsakymą gauni **500 taškų + iki 500 už greitį**: kuo greičiau atsakai, tuo daugiau taškų.
 - Bazėje yra beveik 1400 klausimų: istorija, geografija, mokslas, muzika (rokas, popmuzika, lietuvių muzika), sveikata, sportas ir kt., taip pat klausimai su paveikslais ir šalių vėliavomis.
 - Žaidime klausimai subalansuoti: 2 paveikslai, ne daugiau kaip 2 vėliavos ir ne daugiau kaip 4 vienos kategorijos klausimai.
-- Viename kambaryje gali žaisti iki 15 žaidėjų (keičiama kintamuoju `MAX_PLAYERS`). Kiekvienam žaidimui jie parenkami atsitiktinai, o atsakymų variantai sumaišomi.
+- Viename kambaryje gali žaisti iki 15 žaidėjų (keičiama kintamuoju `MAX_PLAYERS`).
+- Kiekvienam žaidimui klausimai parenkami atsitiktinai, o atsakymų variantai sumaišomi.
 - Klausimai nesikartoja iš žaidimo į žaidimą, net ir perkrovus TV ar serverį, kol neišnaudojami visi to lygio klausimai. Panaudoti klausimai saugomi faile ~/.protmusis/used.json (kelią galima pakeisti kintamuoju DATA_DIR) ir TV naršyklėje.
 - Telefonui užsirakinus ar perkrovus puslapį, žaidėjas grąžinamas į žaidimą su visais taškais.
 
